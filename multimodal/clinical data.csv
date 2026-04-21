@@ -1,0 +1,505 @@
+demographic.age_at_index,demographic.gender,demographic.race,demographic.ethnicity,demographic.vital_status,cases.disease_type,cases.lost_to_followup,diagnoses.age_at_diagnosis,diagnoses.ajcc_pathologic_stage,diagnoses.morphology,diagnoses.residual_disease,treatments.treatment_type,treatments.treatment_intent_type,cases.case_id,has_cancer
+70,male,not reported,not reported,Dead,Squamous Cell Neoplasms,No,25654,Stage IIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,005669e5-1a31-45fb-ae97-9d450e74e7cb,1
+59,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,21730,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,00fd9306-4a68-49ab-a768-e5fed126a765,1
+50,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,18353,Stage IIA,8070/3,R0,'--,'--,01417822-b608-4934-8fe0-594315212be5,1
+67,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,'--,'--,Not Reported,'--,"Pharmaceutical Therapy, NOS",'--,02ba8600-9d3d-489d-9f0b-f1c59085ecd6,0
+65,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,23868,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,02eb85cc-a597-4eaa-9614-c94c0f035929,1
+64,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,23480,Stage IB,8070/3,R1,"Pharmaceutical Therapy, NOS",Adjuvant,03016c31-a2eb-4a04-9e98-f10e0c64fe9e,1
+66,male,black or african american,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,24319,Stage IIIB,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,0366c911-3267-41a0-af4b-5e74577ae16a,1
+65,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,24078,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,037c57d1-b4a5-45dc-bda4-0550461d321b,1
+75,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,27708,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,0398eae1-7216-4595-80a5-6b117d96e070,1
+73,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,26813,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,03fa3310-406d-4c12-a409-136fc47d996d,1
+71,male,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,26353,'--,8070/3,'--,"Radiation Therapy, NOS",'--,0425cb44-66af-4e25-afcb-cacccc2f1179,1
+62,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22913,Stage IIIA,8070/3,R0,Chemotherapy,'--,059212b3-9e71-4d00-863f-3639c4e30ed1,1
+68,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,05d4d9c7-fb6f-439a-bb97-f0e2737a7773,1
+67,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,24756,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,06b70dee-14d2-45c7-b6f0-4d1d29c575ea,1
+73,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,27725,'--,8070/3,'--,"Radiation Therapy, NOS",'--,06f36fce-f20f-4e37-8222-81a642c7bba0,1
+89,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,32872,'--,Not Reported,'--,"Surgery, NOS",'--,07083473-8835-4bf9-9f52-b15bba59d932,0
+62,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22805,Stage IIIA,8070/3,R0,Chemotherapy,Adjuvant,0806923c-2dee-403d-a2e9-771722873b0d,1
+'--,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,'--,Not Reported,'--,"Pharmaceutical Therapy, NOS",'--,08ce6fee-2e8b-4398-8c99-aa426d03f523,0
+61,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22520,Stage IV,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,09d08a43-4dcb-46d6-b2bd-f6245a6fff21,1
+77,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,28382,'--,Not Reported,'--,"Pharmaceutical Therapy, NOS",'--,0ab8d063-62b4-4d47-82aa-e3351a60029d,0
+73,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,26952,Stage IIA,8070/3,R0,"Radiation, External Beam",Palliative,0c80ab20-7e33-4f1d-b136-07782b68e98b,1
+78,female,asian,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,28686,Stage IIA,8070/3,R0,Chemotherapy,'--,0cca2b84-62bb-41c6-a65d-c27e4e98af78,1
+55,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,20402,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,0d3c11b5-856e-4d41-b94a-b2e32f9c5792,1
+74,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,27225,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,0d6a7cdf-daf5-4181-864f-430952e6fdb3,1
+78,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,28520,Stage I,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,0df0d6b6-66aa-4e76-8675-aa93787b93e3,1
+72,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26406,Stage IIA,8070/3,R0,Chemotherapy,'--,0e084325-ba97-4c0a-9d00-12d01b4bc0bb,1
+61,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,22492,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,0e2ee54a-51c9-4868-842d-a2a1c1cfb016,1
+64,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,23511,Stage IIB,8070/3,R0,Chemotherapy,'--,0e515ab8-99f9-43d9-a621-8fe9ede828ec,1
+80,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,29440,Stage IIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,0e91d7b5-ce35-4671-ab9f-cfd5369b557c,1
+67,male,white,hispanic or latino,Dead,Squamous Cell Neoplasms,No,24782,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,0f5cebb3-a37b-471f-bbd3-b03ce171812a,1
+73,female,black or african american,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26998,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,0f8a76a1-4c3e-42e1-9df3-95aa3ae8e676,0
+69,female,white,not reported,Dead,Squamous Cell Neoplasms,'--,'--,'--,8090/3,'--,"Pharmaceutical Therapy, NOS",'--,107f6b9a-2883-4499-a40a-ec25bc834a06,1
+75,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27738,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,10c3acc1-5c0b-4312-9521-2e4104396c24,1
+71,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26141,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,10d8e6ad-f7ef-4acf-a9c2-25834bea71c9,1
+68,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25199,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,12b44011-90c0-4a70-8ea4-a216ec0c0860,1
+62,female,not reported,not reported,Alive,Squamous Cell Neoplasms,No,22919,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,12bd70f5-2542-48cb-b296-ae9241b38f7f,1
+75,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,27455,Stage IV,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,14313474-376f-4606-9ed9-25ed2acff411,1
+70,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25756,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,14a4a93a-e24d-46f2-bee3-18bd792ef95a,1
+68,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25132,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,14b159f8-c31b-4e2a-a76d-fe32026e85bb,1
+60,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,22219,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,1535c8ab-100d-4886-8598-12a94483d010,1
+67,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,24788,Stage IIIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,159b96ab-2eb9-4604-be8c-e38f6aae103f,1
+65,male,asian,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,24035,Stage IIA,8052/3,RX,"Radiation, External Beam",'--,15b0bfd4-2068-4ac8-aaa8-a2a6797253d8,1
+75,female,white,not reported,Alive,Squamous Cell Neoplasms,No,25039,Stage I,8317/3,'--,"Pharmaceutical Therapy, NOS",'--,169b32f1-4371-464c-ac94-22b7d7389403,1
+66,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,24215,Stage IIIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,17104d99-8838-4e1c-bd6a-7f1ee7a94bd8,1
+62,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,22888,Stage IIIB,8070/3,R0,'--,'--,174cdc32-e94a-4829-b6b7-df560de55be2,1
+44,male,white,not reported,Alive,Squamous Cell Neoplasms,No,16306,Stage IIA,8083/3,R0,"Radiation Therapy, NOS",Adjuvant,17919a6e-3106-49fa-9fea-8f06c595d617,1
+73,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,26732,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,18058bfb-a008-410f-8e04-7c2b45a856b7,1
+83,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,30548,Stage IIB,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,185923c0-e642-41c4-a22e-0dae102b0a40,1
+70,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,25629,Stage IIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,186ca7d6-8354-43a2-b8a5-9ac79627331f,1
+58,male,white,not reported,Alive,Squamous Cell Neoplasms,No,21548,Stage IIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,188fe74b-a62b-47a0-9069-5c3a2837ee05,1
+70,female,white,not reported,Alive,Squamous Cell Neoplasms,No,26102,'--,8070/3,'--,"Radiation Therapy, NOS",'--,18f18672-2a23-4e26-987b-38c454ff46c7,1
+74,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27076,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,19f0cb8c-2e57-4310-967f-a9890f1605db,1
+65,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IIIA,8070/3,R0,Immunotherapy (Including Vaccines),'--,1a02b991-39f7-4c52-9f6e-bf0f7c7bde8d,1
+63,male,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,23156,Stage I,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,1a49a131-d714-40d7-85b6-c4822c0c6264,1
+67,male,white,not reported,Alive,Squamous Cell Neoplasms,No,24745,Stage IIIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,1aeabf26-ac51-4173-ab8b-5d439ceca9f4,1
+73,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26685,Stage IIIA,8083/3,R0,Chemotherapy,'--,1ba4e70c-692c-487a-abc5-36e5f0a03286,1
+49,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,18011,Stage II,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,1cbf2cad-75c3-4615-9734-0fcdc00dcee5,1
+61,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,22781,'--,8070/3,'--,"Surgery, NOS",'--,1ccd29c1-cf30-4701-9b50-5d34cae2f4b3,1
+79,male,white,not reported,Alive,Squamous Cell Neoplasms,No,28873,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,1dba835e-cbe9-41e0-883d-50bf86bc7821,1
+63,female,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,23315,Stage IB,8070/3,R0,'--,'--,1e3eb77c-d85b-437e-8b8c-12e5bd0e93dc,1
+71,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,26084,Stage IIB,8070/3,R0,'--,'--,1ee543d5-b8c0-4f79-8373-6bb6319f2ee2,1
+63,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,23346,Stage IIA,8070/3,R0,Chemotherapy,'--,1f084d72-fbf9-4787-b107-815b481b1a6e,1
+64,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,23651,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,1f11de87-a5fe-49fd-80c1-e279b2bc69de,1
+68,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,25041,Stage IB,8070/3,R0,'--,'--,1f6b2aca-7357-40d1-ba7a-99227d9900a2,1
+72,male,not reported,not reported,Alive,Squamous Cell Neoplasms,Yes,26464,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,1fdbeb6a-8c73-46db-9d21-c56a834064f6,1
+68,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,25304,'--,8071/3,'--,"Radiation Therapy, NOS",'--,20765a71-fa13-4d5a-9e66-9ffe961f72ad,1
+78,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,28805,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,20d3e9b8-c399-46d2-8367-c4e228cea17c,1
+80,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,29693,'--,Not Reported,'--,"Surgery, NOS",'--,211bb982-16f4-4f07-b24f-e633703f24c4,0
+54,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,21438,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,220be009-8f1e-4a77-ab04-3220b5f87ea6,0
+71,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,26134,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,23421041-fc75-4610-8a59-3246fb6df7e8,1
+66,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,24188,Stage IIIA,8070/3,RX,Chemotherapy,'--,234c7de4-ce5b-4a2f-ac46-9da61cff1680,1
+71,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,26085,Stage IB,8070/3,R0,'--,'--,23e65963-d9f3-4cec-953c-4dd06f7d8668,1
+81,male,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,30461,'--,Not Reported,'--,"Surgery, NOS",'--,257650bd-2e2b-4680-b77b-f9268b3af4ee,0
+62,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,22880,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,25f64b80-0672-4980-9875-956b1699309b,1
+74,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27315,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,264b3066-b77b-4375-9847-adcf22dbc438,1
+66,male,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,24183,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,26556020-3daf-4b8b-a3de-c0532c96aca0,1
+77,male,Unknown,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,28126,Stage IB,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,26b3a62a-132e-401f-bb7f-e9cb9eff71c4,1
+78,female,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,28623,Stage IB,8072/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,28346e70-c18b-4572-922f-c7b7fa8af40d,1
+74,male,not reported,not reported,Dead,Squamous Cell Neoplasms,No,27514,'--,8070/3,'--,"Surgery, NOS",'--,283af87a-f962-47ab-8a7b-4fcd7e45cdf6,1
+60,female,black or african american,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,22273,Stage IIIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,28f899c5-ea17-4df6-83e6-e744e04d0ea1,1
+81,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,29828,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,2a0b4559-5ece-4b79-9c89-2ebe7cf82905,1
+69,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,25440,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,2afa2fd8-e4d9-4e7b-b387-7e2451764d5d,1
+73,female,white,not reported,Dead,Squamous Cell Neoplasms,'--,26722,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,2c8877f9-ee7f-4216-97ad-d2939a13daa4,1
+57,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,21020,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,2c89b366-c394-4067-bbb0-f24f5920ecaa,1
+64,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,23691,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,2ca47049-bc12-4992-b9cf-1c01dda639be,1
+84,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,30798,Stage IIB,8070/3,R0,Chemotherapy,'--,2cc8743a-e759-4250-82be-893376933930,1
+'--,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,2d25094f-dc1f-4013-bc6b-54c64a666faa,1
+70,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,25782,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,2d2a3e24-8e1c-4409-a803-fe8d475f9248,1
+63,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,23228,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,2e007464-f3f4-4eb2-bab8-91b8272c96d1,1
+71,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25991,Stage IA,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,2e1d5e59-357d-42f3-8898-cc03839cf958,1
+75,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,27601,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,2e7cd434-0440-47a2-bc59-8805b8324ec4,1
+74,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,'--,'--,Not Reported,'--,"Pharmaceutical Therapy, NOS",'--,2f39441b-e69f-488c-b5d0-cbd88447ad60,0
+67,male,white,hispanic or latino,Dead,Squamous Cell Neoplasms,'--,25204,'--,Not Reported,'--,"Surgery, NOS",'--,2f39e89c-a8f7-4df8-a0f5-ef9990c2133c,0
+75,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,27520,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,2f4c473d-7a1a-4004-936c-8d4a7a24e212,1
+73,female,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,26899,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,2f586b38-5be6-4ffa-8a0f-c870fdf3dad3,1
+58,female,white,not reported,Dead,Squamous Cell Neoplasms,'--,21488,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,305f72a8-069b-410b-bbe4-4ecb761c748d,1
+60,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,21935,Stage IIB,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,31798d61-fb34-49dc-a20e-091c1a20eb6a,1
+'--,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,31d8591b-9d80-406c-b61a-7a6544c73466,1
+64,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,23465,Stage IB,8070/3,R0,'--,'--,32c86f17-34c3-406b-85c5-4f5965619247,1
+77,female,not reported,not reported,Alive,Squamous Cell Neoplasms,No,28253,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,3336ee77-a6f6-4d3a-93f9-585ebc48ffba,1
+73,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26948,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,3351b902-9b7e-4b90-bf6b-bcf74be00bc1,1
+74,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27031,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,3374e5d9-b627-4d4c-b66b-422f9564695e,1
+60,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,22238,Stage IB,8070/3,R0,Chemotherapy,Adjuvant,337e77b3-7f58-4f92-96a4-c764b1ebfa56,1
+63,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,23083,Stage IIIA,8070/3,R0,'--,'--,34193c52-837c-4cf8-850a-00ae55be28ec,1
+64,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,23399,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,3429df57-5aae-41aa-8247-6a2ea935a934,1
+71,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26072,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,349e01b0-0c88-4321-839e-0a84edf11a73,1
+76,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,34ac236d-942b-4b82-885f-26f174dbc29e,1
+65,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,23972,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,34d5d8b7-9737-43fa-86fe-7c2885c787cf,1
+65,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,23906,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,34f7b63b-7a49-4b29-ab72-d880d87fb7b3,1
+75,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27558,Stage IIA,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,3602e21d-0c65-43a9-ab8d-95bbf20ceba7,1
+60,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,21936,Stage IIA,8070/3,'--,Chemotherapy,Adjuvant,3666bc65-8e40-409e-9a1f-41583dd6d978,1
+60,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,22524,'--,Not Reported,'--,"Surgery, NOS",'--,3768cf73-e389-449a-bde3-29eb20c9e249,0
+57,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,21317,'--,8070/3,'--,"Radiation Therapy, NOS",'--,376dfd27-68e8-4a1a-9c4f-5064279b2a9e,1
+59,female,white,not reported,Alive,Squamous Cell Neoplasms,No,21796,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,37a0ab12-44af-4815-b7cc-961d44851470,1
+59,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,'--,'--,8140/3,'--,"Radiation Therapy, NOS",'--,37f5457e-21d9-4b79-95d5-ded6f2e43087,1
+66,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,24420,'--,8070/3,'--,"Surgery, NOS",'--,38007506-4865-41d4-83a9-1aa13648f459,1
+59,female,black or african american,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,21683,Stage IB,8070/3,RX,Immunotherapy (Including Vaccines),'--,381edbe7-f391-4154-b16e-ac91d550582e,1
+53,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,19671,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,395babb3-3f5d-4e71-a675-af4443f23028,1
+66,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,26024,'--,Not Reported,'--,"Surgery, NOS",'--,396932ab-c4b3-4526-9201-9222f5f062a5,0
+79,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,29139,Stage IIB,8070/3,R1,Chemotherapy,'--,399c936e-ba68-4040-98d4-917a87dad603,1
+65,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,23975,Stage IIIA,8070/3,R0,Chemotherapy,Adjuvant,3a74420c-9ee6-4131-8aff-7265b047e6a8,1
+62,female,white,hispanic or latino,Alive,Squamous Cell Neoplasms,'--,22807,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,3a756d00-b24a-4646-ae1a-587bd141fc05,1
+72,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,26523,Stage I,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,3b195845-0050-49cb-b639-1fe85a131ebe,1
+63,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,3b25aff2-9b5f-491a-8eff-d71a9cc8666b,1
+41,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,14984,Stage IIA,8070/3,RX,Chemotherapy,Neoadjuvant,3c112114-6a8b-4aea-9349-6dffbaad078d,1
+63,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,23322,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,3c56a43a-91f1-4a66-9cfe-d2e26b86a936,1
+56,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,20618,Stage IIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,3d1f4059-2220-45b4-a4d2-b14f76cec96a,1
+56,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,20696,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,3d5a904a-3834-45bf-9212-c06d46d917f9,1
+72,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,26390,Stage IIB,8070/3,R0,'--,'--,3d6a027b-dfda-42b3-9323-407e42cf6d10,1
+73,male,white,not reported,Alive,Squamous Cell Neoplasms,No,26963,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,3ebd3dcd-b4f1-449c-8b2f-86f90643676b,1
+58,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,21371,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,3edf933a-be1a-46e8-bfb0-acdff30e64a0,1
+'--,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,'--,Stage IIIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,3f1b4356-0b53-48cd-8938-96fc786c9b63,1
+55,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,20261,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,3f43c83e-c2a2-4224-9da0-0757b9c7d4ca,1
+66,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,24354,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,3fdf941e-40ec-43b6-b6e3-31a0861bd5b8,1
+77,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,28485,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,400c8d1e-c12b-4d3b-a8ea-85e6be1cec4f,1
+58,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,21428,Stage IIB,8070/3,R0,Chemotherapy,'--,40dc2edc-4bde-441d-8fc5-8ce1bd42f267,1
+69,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25378,Stage IIB,8070/3,RX,"Radiation Therapy, NOS",Adjuvant,40e928e8-bedd-4b86-81bc-b581bfc897d4,1
+52,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,19193,Stage IIIA,8070/3,RX,Chemotherapy,'--,418a004e-d5a9-461b-8764-4b581b6b8223,1
+73,female,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,26838,Stage IIIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,422a46b2-a67c-4a7e-923f-9b651ced96f8,1
+70,female,white,not reported,Alive,Squamous Cell Neoplasms,No,25694,Stage IIIA,8071/3,'--,"Radiation Therapy, NOS",Adjuvant,42f86ec9-85a0-4015-990c-be445f532197,1
+68,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,24929,Stage IIIB,8070/3,R0,'--,'--,43abe847-4ba7-466e-8283-5d7b80b999a7,1
+68,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,24948,Stage IB,8071/3,R0,"Radiation Therapy, NOS",Adjuvant,43ea8913-abfe-495d-a909-d57da13d1a27,1
+61,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22299,Stage IIA,8070/3,RX,"Radiation Therapy, NOS",Adjuvant,442c412d-6cc5-4ffd-810c-c94c8e643bd6,1
+68,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25056,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,44b1d457-3a50-404e-b54c-ca619262bc2f,1
+84,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,30958,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,44c56277-37e5-47a9-b476-d8475ef477ca,1
+70,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,25710,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,45aa07c3-cea4-456e-8000-b4572a2163a8,1
+75,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,29058,'--,8070/3,'--,"Surgery, NOS",'--,4631400b-1c96-4074-b779-7cbc77a49d99,1
+66,female,not reported,not reported,Dead,Squamous Cell Neoplasms,No,24415,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,463e921c-ec20-4263-ad24-bdc2d56edb56,1
+73,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,26927,Stage IIB,8070/3,R0,Chemotherapy,'--,469eba45-5046-4d8a-9f9a-dfbd1e7cf560,1
+63,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,23062,Stage IB,8073/3,R0,Chemotherapy,Adjuvant,46cc3a2b-91c9-4a74-8989-992585634b87,1
+66,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,24234,Stage IB,8070/3,R0,Chemotherapy,Adjuvant,46f35964-bd43-47e6-83fe-40da33828c94,1
+69,male,black or african american,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,25453,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,4718e180-c166-4826-b5a1-945f4a56eb16,1
+81,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,29844,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,47cbb242-a356-43ba-95c3-0b0c9ef90fbf,1
+72,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,26401,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,484c6114-ea0b-4c00-9f50-74fd413bd6dc,1
+62,female,white,hispanic or latino,Dead,Squamous Cell Neoplasms,No,22754,Stage IIB,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,49f975ea-a1cf-4a9b-bf13-030c68cc99e4,1
+69,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,25502,Stage IB,8070/3,R0,'--,'--,4a81f496-bf8e-43e8-8332-9aaef09f485f,1
+69,male,white,not reported,Dead,Squamous Cell Neoplasms,No,25709,'--,8071/3,'--,"Surgery, NOS",'--,4a95ce25-d06a-499d-b7ee-aff5ee94d4f1,1
+80,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,29362,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,4add88b7-169a-448f-b063-c7e6402628f1,1
+70,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,25781,Stage IIIA,8071/3,R0,"Radiation, External Beam",'--,4b185183-7e94-4aab-b19d-6a2e48b85a5d,1
+64,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,23731,Stage IB,8070/3,R0,'--,'--,4c806d29-1674-4542-9f30-5c9a0fc184c4,1
+73,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,'--,'--,8140/3,'--,"Radiation Therapy, NOS",'--,4ca13c92-84b4-4edf-842a-b20b7e713415,1
+84,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,30942,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,4cdac0cf-6598-4d33-92e6-730fbdc88a61,1
+74,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,27145,Stage IA,8070/3,R0,'--,'--,4cdeafe4-a6db-498f-a019-6e3a9dc35b2f,1
+70,male,not reported,hispanic or latino,Dead,Squamous Cell Neoplasms,'--,26337,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,4d687740-96ca-4d78-8c78-1a2024ce6b6c,0
+76,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27847,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,4d6b5b30-0dea-4745-bc46-34ebd98f7418,1
+79,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,28978,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,4daf4a91-bc36-40c8-8fca-ea61b6706775,1
+72,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,26549,Stage IIIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,4db53b4c-2e5c-45ea-8577-4360c114e0c1,1
+72,male,asian,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,'--,Stage IIIA,8070/3,'--,"Pharmaceutical Therapy, NOS",'--,4e1ad82e-23c8-44bb-b74e-a3d0b1126b96,1
+80,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,29391,Stage IIB,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,4eaf5d63-9b33-4c7f-871e-45daa735f972,1
+70,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,25810,Stage IIIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,4fbf2497-0774-4599-8c90-1961612b8e3a,1
+71,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,26876,'--,Not Reported,'--,"Pharmaceutical Therapy, NOS",'--,513c5f34-dc6e-4caa-81cc-907fd6a825b1,0
+64,male,white,not reported,Alive,Squamous Cell Neoplasms,Yes,23584,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,5144fc75-b89e-47d8-96b4-aadd3f0da4e5,1
+68,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,51f0b1cb-4315-4acd-a9c1-5353e0ff9d46,0
+71,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,26081,Stage IIA,8052/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,52924e27-7b36-4e25-83b2-abc51dd72668,1
+74,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,'--,Stage IIB,8070/3,R0,Chemotherapy,'--,531d1248-76ae-46a1-8f65-cdecf9bcb0d8,1
+60,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,21949,Stage IB,8083/3,R0,"Radiation Therapy, NOS",Adjuvant,5489b76d-68d9-48c3-8961-4a147bb23216,1
+70,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25732,Stage IIIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,553f810b-e917-4935-a875-dc9b902d0789,1
+65,female,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,23965,Stage IIB,8070/3,RX,Chemotherapy,'--,55bafaad-323b-4b92-813e-52d18d70fc3e,1
+67,male,not reported,Unknown,Alive,Squamous Cell Neoplasms,No,24640,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,569691a3-15b4-4b1c-b8b7-b3ad17d0996e,1
+70,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25788,Stage IA,8070/3,R0,"Radiation, External Beam",'--,5845fe49-f2cc-436b-9ec8-65e775eae111,1
+83,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,30379,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,585e6487-b0a3-4828-8a06-46bee01dff74,1
+55,female,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,20150,Stage IB,8070/3,R0,'--,'--,5860a9f1-30e8-4833-99bb-a6863e78914b,1
+57,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,21017,'--,8070/3,'--,"Pharmaceutical Therapy, NOS",'--,59b006b0-4a81-41c8-9574-29a732428e29,1
+73,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,26879,Stage IIA,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,5b3cb83b-cfde-42dc-a6ec-0127bd0e6685,1
+74,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,27038,Stage IIIB,8071/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,5b6c3188-5d33-4473-bdd4-0cb9671e9047,1
+65,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,24048,Stage IA,8070/3,R0,'--,'--,5d3d3918-7da8-4147-90a3-dc015be1dfbe,1
+77,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,28146,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,5d7a6807-e024-479d-a4df-1d44af41fa66,1
+78,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,5f29578a-7606-4625-bd24-a194b3287024,1
+73,female,white,not reported,Dead,Squamous Cell Neoplasms,'--,27462,'--,Not Reported,'--,"Surgery, NOS",'--,5f99343b-e8ea-4b41-b36d-cd5c8fd918d0,0
+79,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,29098,Stage IB,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,6013a4fd-89cf-48a7-a465-c7b644afb4a5,1
+71,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,26168,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,6020ec67-8f3b-409f-a0ed-2af849b4d76f,1
+65,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,'--,'--,8120/3,'--,"Radiation Therapy, NOS",'--,613adbb3-c2d1-4992-9953-c4fadd249001,1
+52,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,19301,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,6205bb0d-f5ad-4181-a62b-5cb21415ff8e,1
+50,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,18611,Stage IB,8070/3,R0,'--,'--,628b1bc3-825b-4d0e-a4cd-57eeaf98e798,1
+72,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,26533,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,636d0804-8a63-4bd0-86b4-dc1dc71da8b7,1
+66,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,24471,Stage IIIA,8070/3,R0,'--,'--,637e900e-64ab-4bff-82b9-3ba6b5632f35,1
+75,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,27397,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,6394fe4a-6034-4c79-b28f-aa43e3753730,1
+54,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IIB,8070/3,R0,Chemotherapy,'--,63d2a48d-50ec-4e84-86e7-c4b74c49d08f,1
+62,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22949,Stage IIB,8070/3,RX,Chemotherapy,'--,644f0c64-c710-4faa-ada5-cbb9a52acf93,1
+69,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25441,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,6467bc69-4e89-49f6-8912-fa86d513cf51,1
+79,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,29062,'--,Not Reported,'--,"Pharmaceutical Therapy, NOS",'--,64925b54-c354-4290-a5c4-117fcdbf1ebb,0
+56,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,20490,Stage IIB,8070/3,R0,Chemotherapy,'--,67e92755-396e-4d9a-b737-979eadc743f9,1
+71,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26183,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,67f40b3a-882c-4ac9-9038-0e7b10a5ccdc,1
+'--,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,'--,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,68107725-a883-4b33-a366-d9b4adb18028,1
+75,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,27515,Stage IIIB,8070/3,R1,'--,'--,69e43922-e028-4090-8724-1fb2f018c7f2,1
+75,female,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,27449,Stage II,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,6a2ce004-8a2d-419f-9738-e352d298a315,1
+80,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,29273,Stage IB,8070/3,R0,'--,'--,6ab57144-16ea-4844-b737-e726787d23b9,1
+61,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22614,Stage IB,8072/3,R0,"Radiation Therapy, NOS",Adjuvant,6acdb5e1-4f4d-4512-a41b-ceec94b82744,1
+76,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27912,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,6b0b6fc0-d808-49c3-8f2a-e122bc3142f5,1
+72,male,not reported,not reported,Dead,Squamous Cell Neoplasms,Yes,26611,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,6d7803fd-cf8f-43dc-8b2d-fd129cdd2b3d,1
+47,male,asian,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,17429,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,6d991de7-8bfb-40a6-9070-edea041bd782,1
+70,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,'--,'--,8140/3,'--,"Radiation Therapy, NOS",'--,6e6b8596-76aa-49f5-a997-46ebc0e43934,1
+64,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,23726,Stage IIIA,8070/3,R0,'--,'--,6eae9623-b4f2-440c-8283-46c7016f953a,1
+83,male,not reported,not reported,Dead,Squamous Cell Neoplasms,No,31375,'--,8070/3,'--,"Pharmaceutical Therapy, NOS",'--,6eb61cab-8e83-4c18-a59a-ae0985ec9d2e,1
+68,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,24009,'--,8083/3,'--,"Surgery, NOS",'--,6ee6ca0a-8702-480d-b2d1-9224e7dd9211,1
+70,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,25921,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,6f068c19-62a6-46ef-8c54-701fd19a6416,1
+66,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,25118,'--,Not Reported,'--,"Surgery, NOS",'--,6fd72426-f6c8-47ca-a500-d5d3600b9b15,0
+66,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,24169,Stage IIB,8070/3,R0,Chemotherapy,Neoadjuvant,705a4688-f10f-4e6a-aed9-6efc3b3b9989,1
+70,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25629,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,7224cb42-6799-405f-819d-d45b1cef075e,1
+74,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,27233,Stage IB,8083/3,R0,"Radiation Therapy, NOS",Adjuvant,72c49014-f949-4d02-ae71-26a243e0b102,1
+70,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,25588,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,74c4b266-a08d-4882-b96e-28d2a4db0a9b,1
+69,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25453,Stage IB,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,75ab9203-30fa-4f1a-b8f2-aa61e02111f5,1
+55,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,20276,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,761d1c28-d5f5-497c-b9a0-86263ec62979,1
+48,male,not reported,not reported,Dead,Squamous Cell Neoplasms,No,'--,Stage IIB,8070/3,R0,Chemotherapy,'--,7625a27d-a012-4f4d-b637-5f85d7cdae8c,1
+73,female,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,'--,Stage IB,8070/3,RX,"Radiation Therapy, NOS",Adjuvant,7639fddb-86b5-45a1-bac3-ff6a575e0cf5,1
+78,male,black or african american,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,28522,Stage IIA,8070/3,R1,Chemotherapy,'--,76618cf5-f6e0-46ef-a1c0-acc0ad9fdccb,1
+64,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,23436,Stage IIIB,8052/3,R0,"Radiation Therapy, NOS",Adjuvant,775808ab-4b30-4473-a9ee-4ed2c18cfc2b,1
+73,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,26977,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,77bd82a6-a859-4b8e-accc-c343ce9f4d38,1
+69,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,25355,Stage IB,8070/3,R0,'--,'--,791f1b21-695e-4db1-b41d-80590c09d257,1
+83,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,30334,Stage IIB,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,7abb4883-60b7-4882-b946-1a4665889257,1
+58,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,21344,Stage IIA,8070/3,'--,Chemotherapy,'--,7b236171-2e7a-4018-b297-560ea8279ec0,1
+60,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,21952,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,7b599ce3-6aed-4333-8ba5-2b1bf7ec7aab,1
+66,male,black or african american,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,'--,'--,8070/3,'--,"Pharmaceutical Therapy, NOS",'--,7b982d5e-3a7d-40ac-bd25-6044c62879b6,1
+64,male,not reported,not reported,Dead,Squamous Cell Neoplasms,No,24752,'--,8070/3,'--,"Radiation Therapy, NOS",'--,7cc8892e-4ba5-4cf5-be76-9e5cb4891d25,1
+65,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,23955,Stage IB,8070/3,R0,'--,'--,7ccce724-d401-487d-b444-6edbbd032303,1
+70,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,25574,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,7d3e77cc-9603-4722-8e39-1912b678871b,1
+71,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26183,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,7d8d5dff-bdc1-4000-bc52-1fc3be3f6da4,1
+70,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25652,Stage IIA,8070/3,'--,Chemotherapy,Adjuvant,7d905f8f-3967-4ea8-96c8-17b1b03fbec3,1
+71,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,26272,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",'--,7ddd36fd-9e6a-4a46-a799-82998786cb36,1
+39,male,not reported,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,14345,Stage IIB,8070/3,R0,Chemotherapy,Adjuvant,7e691df8-8ea6-472c-86bf-504c7ba6983d,1
+60,female,asian,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,21967,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,7f8130d2-f169-451b-a263-547adc2fcb2c,1
+60,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,22268,Stage IB,8070/3,R0,'--,'--,7fa49ecb-74a2-42cb-9bc9-1cbbfdde0d28,1
+69,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,25260,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,7fe0e47a-07e1-467b-b5dc-63e2a25ba6dd,1
+73,male,not reported,not reported,Dead,Squamous Cell Neoplasms,Yes,'--,'--,8070/3,'--,"Radiation Therapy, NOS",'--,7ff92b3b-e810-42e2-9aa3-3e2335bb0f4a,1
+61,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,22420,Stage IIA,8070/3,R0,Chemotherapy,'--,80242454-84b3-4fba-a64b-7d1714cdecde,1
+66,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,24350,Stage IA,8052/3,R0,"Radiation Therapy, NOS",Adjuvant,806e9c81-a76f-42d1-bc4d-8687b950b980,1
+57,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,'--,'--,8084/3,'--,"Pharmaceutical Therapy, NOS",'--,80aa8e99-41d5-422f-a1bb-69599aa8236f,1
+70,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25827,Stage IIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,80b5ef6b-6b2d-4f87-b4a9-5c22f7bfda7c,1
+68,male,white,hispanic or latino,Dead,Squamous Cell Neoplasms,No,25678,'--,8070/3,'--,"Surgery, NOS",'--,81b7cbc1-c037-426f-95b0-d729a30697da,1
+65,male,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,24054,Stage IIIB,8083/3,R0,"Radiation Therapy, NOS",Adjuvant,8479ec58-f5e7-4d9d-a382-2688ed93ca8e,1
+73,female,white,Unknown,Alive,Squamous Cell Neoplasms,Yes,26803,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,861d45aa-b15d-4e7e-b751-f55a64c4cac3,1
+81,female,asian,not reported,Dead,Squamous Cell Neoplasms,'--,29893,Stage IIIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,865a1b5a-6d94-4e06-b5a0-ac11e2221679,1
+65,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,24005,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,86958f1d-f10b-403e-b204-061e1932a793,1
+45,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,16447,Stage IIA,8070/3,R1,Chemotherapy,Adjuvant,86b165c2-d0e6-4a4f-84ed-aa95e3133627,1
+70,male,not reported,not reported,Alive,Squamous Cell Neoplasms,Yes,25796,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,86be9147-65f6-43f4-a3e9-5e5f422bd0ff,1
+59,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,21768,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,870fb708-7631-4578-a470-3c7bd5228e5a,1
+58,female,white,not reported,Alive,Squamous Cell Neoplasms,Yes,21531,Stage IIB,8070/3,R0,Chemotherapy,'--,87410c09-5b61-4f61-85a5-93c288aeca03,1
+73,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,26753,Stage IIIB,8070/3,R0,'--,'--,87ac0ad4-8c9d-409e-9a86-1d201d01769d,1
+57,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,20941,Stage IIA,8070/3,R0,Chemotherapy,'--,8a0f8d00-86a0-4c63-a8d5-43bd2e13bd96,1
+51,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,18728,Stage IIIA,8070/3,R0,'--,'--,8a235eb8-d67d-49fe-a473-1777eb7e7c60,1
+63,male,asian,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,23065,Stage IIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,8a933b93-87b3-4f1f-8ef1-1d095cea032e,1
+68,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,24918,Stage IIIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,8b55baf0-2d34-4cae-896d-641b1dd40785,1
+69,male,white,not reported,Alive,Squamous Cell Neoplasms,No,25669,'--,8070/3,'--,"Pharmaceutical Therapy, NOS",'--,8ba2cf7b-e474-4aba-8c6d-9fd36f5c6759,1
+73,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,26699,Stage IIA,8070/3,R1,"Radiation, External Beam",'--,8bb3ed57-6e48-4c90-bcf2-baf9a843398f,1
+71,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,26464,'--,8070/3,'--,"Pharmaceutical Therapy, NOS",'--,8be10ce9-220d-4816-a575-8e8e7f041114,1
+69,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IIA,8070/3,R0,Chemotherapy,'--,8d18e026-668b-4513-9c68-9e03b18592e3,1
+64,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,23710,Stage IIIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,8d20352a-6180-40d0-adc0-c87fef854dfa,1
+67,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,24586,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,8d32bea5-51ef-4ab0-83ae-1de31e7d4b43,1
+70,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,25793,Stage IIIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,8e6020a1-68df-4d57-ad4e-33acc0861fb3,1
+77,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,28385,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,8fbe1f9e-f2a6-4550-aabf-b06607b821f0,1
+62,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22907,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,90648a49-997b-418c-9724-bd1d216eb861,1
+71,male,not reported,not reported,Dead,Squamous Cell Neoplasms,No,26237,Stage IIB,8070/3,R0,Chemotherapy,'--,90b02be3-5496-40a2-8c6e-460d2898aadb,1
+74,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,27271,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,9101d953-1eb6-4808-aa44-a7b04e0ef412,1
+53,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,19692,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,921daff1-65e7-4182-9822-04f48f0a178d,1
+71,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26059,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,9293e197-e38a-4e19-a7d0-1b45d1ad48bd,1
+76,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,28227,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,9335e4df-9974-47ec-84c4-256cd33522f2,0
+63,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,23090,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,947b20ae-f6e3-497d-96d6-db0b9cab3c5a,1
+44,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,16429,Stage III,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,94c795d3-e8f9-4d0f-8071-adc08a37f6fc,1
+67,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,24834,'--,8070/3,'--,"Radiation Therapy, NOS",'--,95b83006-02c9-4c4d-bf84-a45115f7d86d,1
+52,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,19154,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,95c4c851-6ca3-4416-90ed-73f46f211583,1
+69,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,25359,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,96006f5e-5922-4e55-afa5-5e43773d72f2,1
+64,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,23502,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,96533d5b-6e44-4d8f-8fd7-270dd4f0362e,1
+74,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,27272,Stage IA,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,9665b02f-970d-41fc-a07c-f01c8e3fe5a8,1
+60,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,22198,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,96e31ca7-b917-4d04-804f-489243f6ee2b,1
+76,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,27901,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,972476b7-d7f3-4865-b978-0c13f29457cb,1
+60,female,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,22115,Stage IIIA,8070/3,R0,'--,'--,986ced10-52b9-43b4-84ad-96013a657f1b,1
+60,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22241,Stage IIB,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,98b86f94-9ede-45ab-ba09-19a6ec6d9494,1
+81,male,not reported,not reported,Dead,Squamous Cell Neoplasms,No,29827,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,99599b60-4f5c-456b-8755-371b1aa7074e,1
+70,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25893,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,99daa971-31d0-4c37-9c12-b0dc42ddd19b,1
+48,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,17651,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,9a13a742-ff9a-4432-a7ce-7fcbb753be01,1
+77,male,not reported,not reported,Dead,Squamous Cell Neoplasms,No,28430,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,9a874b64-d0d6-416e-97bc-e9071ed0b16b,1
+68,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,25111,Stage IIIB,8070/3,R0,'--,'--,9af6ed4e-8cdc-4f49-84e9-ba1053b5b3ca,1
+62,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,9b07ef0c-1329-4341-a5a4-42abe7a6737c,1
+73,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26790,Stage IA,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,9b4c86f2-6811-4e11-8104-fc020edbe1e2,1
+76,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,27904,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,9b4fa1c2-ac5a-4e23-8d25-28e1446e7d8f,1
+64,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,23649,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,9d841e6a-b292-45be-8a7a-50d54606592b,1
+56,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,20534,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,9dff11cd-0784-4a60-9c77-43f8957d3dfa,1
+68,male,not reported,not reported,Dead,Squamous Cell Neoplasms,No,25037,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,9ea119ff-e5d9-49ec-b0a2-b21173c48044,1
+71,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25991,Stage IA,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,9eb34055-0e33-4b3a-827b-d7108b5b0629,1
+76,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,29304,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,9eb9e06f-bdfd-47f0-b5be-472a1e276f2c,0
+57,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,21102,Stage IIIA,8070/3,R0,"Radiation, External Beam",'--,9ed5c6fe-24d2-4ee6-88ba-7319c9cfa05e,1
+74,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27210,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,9ee64a87-7224-461c-94da-29710d73164f,1
+76,female,not reported,not reported,Dead,Squamous Cell Neoplasms,No,28106,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,9f20b4bc-ee09-42ef-9392-68054a7a2cfe,1
+54,male,white,Unknown,Dead,Squamous Cell Neoplasms,No,20051,Stage IB,8071/3,'--,Chemotherapy,'--,9f247eef-9c0a-4e7a-a2e8-2a84225ba307,1
+59,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,21790,Stage IA,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,9f55bb37-4211-4e91-88ea-7b1d4f286598,1
+65,female,not reported,not reported,Dead,Squamous Cell Neoplasms,No,24926,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,a02932f3-5606-42a5-aee4-e5b9f5aa1aaa,0
+71,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,26176,Stage IIIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,a0b3fab8-7817-429b-aa34-7ef03e813313,1
+'--,female,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,a296ca7c-eb11-4d8a-92a0-d549b5c0951a,1
+81,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,29843,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,a2cd5b01-a1f6-46d0-9f05-9dc3df9019f7,1
+70,female,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,a2d7c06b-efa9-4b7e-9ea6-b47c9ad6ef38,1
+63,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,23125,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,a33f0741-2161-4818-89f2-ec8ccae57949,1
+70,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,25688,Stage IV,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,a355bad1-bb49-4de5-892b-691ed0022d91,1
+76,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,28036,Stage IIB,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,a3583ffc-adb9-40f5-8ec5-8a4f6f432220,1
+47,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,17462,Stage IIIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,a3e1ac67-a1f2-44fb-8343-a7e8239fc24a,1
+58,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,Yes,21307,Stage IIIA,8070/3,R0,Chemotherapy,Adjuvant,a402e786-132c-4095-bb75-22be04b5d835,1
+59,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,21908,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,a4495428-39cc-49f6-bc41-1becdd94113f,1
+59,female,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,21675,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,a57414a5-fcdb-47b5-b07e-edc7dc460783,1
+75,female,white,not reported,Dead,Squamous Cell Neoplasms,No,30039,'--,8070/3,'--,"Radiation Therapy, NOS",'--,a6ec75d4-1c90-4527-bfae-aa91d2dae082,1
+76,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,28039,Stage IB,8070/3,R1,"Radiation Therapy, NOS",Adjuvant,a77675bd-ed25-45f4-b418-cb8fc979c780,1
+77,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,28374,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,a7cd7b0f-ab76-4f3f-a2d5-5ec04fe6c4f3,1
+70,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25820,Stage IB,8083/3,RX,"Radiation Therapy, NOS",Adjuvant,a8764401-d2a5-45dd-941d-2ffb2e7a4664,1
+66,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,24138,Stage IIIB,8070/3,R1,'--,'--,a8e79b70-76c4-4d4f-8e1d-37daebf2a921,1
+68,female,not reported,not reported,Alive,Squamous Cell Neoplasms,No,25051,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,a9d7adec-3849-40e2-a2a2-f43443ec43bb,1
+61,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22526,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,aa00283a-4a9e-4600-8046-43adc6833218,1
+53,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,19676,Stage IIA,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,aa02aa9b-5786-463f-9db4-a9c20d31dc73,1
+57,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,21730,'--,Not Reported,'--,"Surgery, NOS",'--,aa53c701-4b65-4c26-a6f0-02a4498717a8,0
+68,female,not reported,not reported,Alive,Squamous Cell Neoplasms,No,25080,Stage IIIB,8070/3,R2,Chemotherapy,'--,aabc43bb-485a-49bc-b48a-d4e4ecd46d33,1
+69,female,not reported,not reported,Dead,Squamous Cell Neoplasms,No,25566,'--,8070/3,'--,"Radiation Therapy, NOS",'--,abc753f0-5ae2-4bec-96b8-6a05d84bf1c1,1
+76,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,28095,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,ac274a44-de25-4bc6-8699-472576892c62,1
+56,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,20652,Stage IA,8070/3,R0,'--,'--,ac89e063-a288-4516-9d9e-92cc0ed2bc24,1
+74,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,27211,Stage IB,8083/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,acae4e48-57de-40c5-9ae5-4386144ebaea,1
+47,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,17447,Stage IIIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,ad112acb-d241-48a0-8e48-d69cdc3feba8,1
+55,female,white,not hispanic or latino,Dead,Adenomas and Adenocarcinomas,No,20258,Stage IIA,8140/3,'--,"Pharmaceutical Therapy, NOS",'--,ad98977b-e159-410a-b8c2-f4e8a07f9784,1
+61,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,22487,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,adc853b1-b8bf-488c-a1e2-e95603459b55,1
+66,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,24286,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,ae2c650c-600b-4c58-893b-7fd73d44af47,1
+73,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26827,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,ae343aae-7273-4c46-826d-01377bed5a75,1
+73,male,white,Unknown,Alive,Squamous Cell Neoplasms,No,26698,Stage IIA,8070/3,'--,Chemotherapy,'--,aeb67cc2-1573-4782-a6f8-baef7c2c5c47,1
+53,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,19371,Stage IIB,8070/3,'--,"Radiation, External Beam",'--,aecd6689-f203-4519-afab-3f46ee9d3e2c,1
+80,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,29282,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,aecf85cc-058c-46f3-9cdc-3573ac3b8438,1
+62,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22707,Stage IIA,8070/3,R0,Chemotherapy,'--,aef2cf2f-2067-4d77-9bbe-0f6801826c31,1
+60,male,not reported,not reported,Dead,Squamous Cell Neoplasms,No,21986,Stage IIIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,af008b10-38c1-40f2-a924-66c554813c50,1
+77,female,white,not reported,Alive,Squamous Cell Neoplasms,No,28400,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,af02050f-ebc4-4171-b63b-3b3faa279f2b,1
+73,male,asian,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,26938,Stage IV,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,af1d9d69-0a45-4ad3-9873-57fbe4a4b895,1
+71,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,'--,'--,9940/3,'--,"Radiation Therapy, NOS",'--,afedf3fb-fc77-45a7-bdcd-2c78706a0f8a,1
+85,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,31052,Stage IB,8070/3,RX,"Pharmaceutical Therapy, NOS",Adjuvant,b0818bee-c32c-405c-ba09-956091fbe09b,1
+74,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,29445,'--,Not Reported,'--,"Pharmaceutical Therapy, NOS",'--,b09e872a-e837-49ec-8a27-84dcdcabf347,0
+74,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,27677,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,b162b3bf-8097-4466-b08f-6434f541038f,0
+62,female,white,not reported,Dead,Squamous Cell Neoplasms,'--,22863,Stage IIIB,8071/3,R0,"Radiation Therapy, NOS",Adjuvant,b206617b-90a7-4467-b2ba-2000b2c6992d,1
+67,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,24669,Stage IIA,8070/3,'--,Chemotherapy,Neoadjuvant,b28e3be1-9843-4204-b999-b3e2a909c7bd,1
+74,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27118,Stage IA,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,b3a6edcd-6592-44fb-9ec1-037138bfbdaf,1
+49,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,18168,Stage IA,8071/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,b4dc4f02-ef59-4c23-bfea-815255bb6427,1
+76,female,black or african american,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,28001,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,b4ff0f49-b787-48ec-91cc-ee26786ff1bf,1
+53,male,white,not reported,Alive,Squamous Cell Neoplasms,Yes,19485,Stage IA,8083/3,R0,"Radiation Therapy, NOS",Adjuvant,b5865f1e-604d-487d-8a19-dc0c887203ed,1
+83,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,30678,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,b5e2cbda-bbfa-4ef8-a9c4-cb978bef9b23,1
+63,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,23171,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,b80ced5e-36b1-48d0-a8a9-0245aeb5f368,1
+72,female,white,not reported,Dead,Squamous Cell Neoplasms,'--,26419,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,b80ea411-c8ca-4414-ad1b-82af11df11c2,1
+55,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,20301,Stage IIA,8070/3,R0,Chemotherapy,'--,b838706d-01e9-45aa-869d-a94168773bcd,1
+64,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,23413,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,b89eaf49-b80b-4730-b928-3fbc4385b64c,1
+54,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,19814,Stage IIIA,8070/3,R0,'--,'--,b913d254-8307-4b8a-8313-d978e32bb38f,1
+55,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,20411,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,b9817e22-ec5f-4a66-bf24-0f9fd9d3231e,1
+66,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,24253,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,b9a81947-0348-4fe6-a0ac-d674cd13aa99,1
+57,female,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,21089,'--,8070/3,'--,"Radiation Therapy, NOS",'--,b9fc1fcf-17dc-496c-a072-7664382bc9bb,1
+72,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26383,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,ba10f90b-66e1-44cd-b6c0-08c448a9d688,1
+76,male,not reported,not reported,Dead,Squamous Cell Neoplasms,No,27772,Stage IIIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,ba42da22-44c2-488f-91f0-e274948b5cef,1
+67,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,24680,Stage IIB,8070/3,R1,Chemotherapy,'--,ba7b9b84-c227-4ad0-9e71-88ee3309162c,1
+61,male,black or african american,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22830,'--,8070/3,'--,"Pharmaceutical Therapy, NOS",'--,bb2a7057-6df5-4eb9-ad0f-9ac47314889e,1
+46,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,16811,Stage IIA,8070/3,R0,Chemotherapy,'--,bcb6447f-3e4c-44fe-afc3-100d5dbe9ba2,1
+73,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,'--,'--,8120/3,'--,"Pharmaceutical Therapy, NOS",'--,bcd78677-98d5-4403-8313-e1fbd76e8ef7,1
+65,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,24055,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,bd15f523-45c4-4d7c-a3cc-4fb56abb0e54,1
+67,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,25384,'--,Not Reported,'--,"Surgery, NOS",'--,bd3bf142-7c14-4538-8a76-3c6e140fa01a,0
+73,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,27034,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,be5dcf02-8097-4a97-af32-6a9b02c079d3,0
+74,male,not reported,not reported,Dead,Squamous Cell Neoplasms,Yes,27139,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,becc8bb8-bdbf-426c-b9b6-a23558eb13c1,1
+75,male,white,not reported,Alive,Squamous Cell Neoplasms,Yes,27749,Stage IB,8070/3,R2,"Pharmaceutical Therapy, NOS",Adjuvant,bece6b8e-5d6c-4dd6-85a3-9b3a9c670aa7,1
+70,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,25677,Stage II,8070/3,'--,'--,'--,bef26f5e-a17e-49b7-8eb4-2bc079983764,1
+63,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,23098,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,bf2f1b1b-9de9-41ba-8e0d-00e00e39e51d,1
+74,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27067,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,bf57d48c-ed43-4c3d-a689-8f60ef023372,1
+75,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,27555,Stage IIIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,bf6bab32-98bb-4e09-a7fe-c5c1779a5f60,1
+76,female,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,'--,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,bff77f70-973a-4b49-8fd9-4a767f5df2c0,0
+66,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,24445,Stage IB,8071/3,RX,"Pharmaceutical Therapy, NOS",Adjuvant,c0bb1051-09b2-46f3-a22b-fe313b1a6a4e,1
+59,male,white,not reported,Alive,Squamous Cell Neoplasms,No,21608,Stage IIIA,8083/3,R0,Chemotherapy,'--,c179d6b1-6182-48b8-a376-3133e0dec278,1
+58,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,21477,Stage IA,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,c1cac0d3-8074-4636-a0b9-47eeede6503b,1
+74,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,27291,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,c2598334-f866-4cc3-93ec-2d2e8b85d319,1
+66,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,24441,Stage IB,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,c32e04c5-2760-4a11-a7a9-ded1f4eb3a8c,1
+74,female,not reported,not reported,Dead,Squamous Cell Neoplasms,Yes,27494,'--,8070/3,'--,"Radiation Therapy, NOS",'--,c4ca7861-2fcc-4ed7-a240-bea9c43d5fb1,1
+52,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,19158,Stage IIA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,c652350b-9e6c-421d-8027-8b8819e4ac6c,1
+84,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,30763,Stage IIIA,8070/3,'--,Chemotherapy,Adjuvant,c6debfbb-de60-4d0d-aec2-d8d514c1f313,1
+66,male,white,hispanic or latino,Dead,Squamous Cell Neoplasms,No,24174,Stage IIIA,8070/3,RX,"Radiation Therapy, NOS",Adjuvant,c70a5975-c37b-47cc-9113-427a754807d8,1
+68,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,25102,Stage IIB,8070/3,R0,'--,'--,c7b23a5a-c49a-4426-bd4e-b191f4227ac6,1
+52,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,19298,'--,8070/3,'--,"Surgery, NOS",'--,c8802713-b814-4b55-993f-3ffebf8c3ab8,1
+72,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26437,Stage IIA,8070/3,R0,Chemotherapy,'--,c935a05d-0bd5-4fad-8e06-950afe022bca,1
+75,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,'--,'--,8010/3,'--,"Surgery, NOS",'--,c9439a80-abf5-4ede-b552-7784bb14213a,1
+73,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,28760,'--,Not Reported,'--,"Surgery, NOS",'--,ca191cb3-1a0b-4192-860f-2fde7f9b2105,0
+49,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,17921,Stage IIB,8070/3,R0,Chemotherapy,'--,caa36b5c-852b-4259-8db9-1091b1f02edd,1
+80,male,white,not reported,Alive,Squamous Cell Neoplasms,No,29368,Stage IIIA,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,cb6065de-0fc2-40e6-9609-179dfc54943f,1
+65,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,24065,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,cdab8ae1-d0e5-4a85-901e-2b05c63fa2b9,1
+76,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,22708,'--,8742/2,'--,"Surgery, NOS",'--,ce137f49-d12b-4112-825a-e673545f54e5,1
+68,female,white,not reported,Alive,Squamous Cell Neoplasms,No,25051,'--,Not Reported,'--,"Pharmaceutical Therapy, NOS",'--,ce7dcb92-13aa-4496-82d2-873b53647bfd,0
+52,male,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,19862,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,ce8612ab-3149-4a6a-b424-29c0c21c9b8b,0
+65,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,23772,Stage IB,8070/3,R0,'--,'--,ce94e544-8887-479f-83cd-27b1c740e4c2,1
+81,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,29827,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,cee6e9f6-6d7e-4096-a9bc-2cce004fb218,1
+63,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,23227,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,cf3cdd9e-43fc-44c7-90c8-e4e13deed9c6,1
+84,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,30740,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,cf9d5813-da70-4d7f-8185-d29d1b86b578,1
+59,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,21600,Stage IIIB,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,d00d93d5-8d6b-4e5b-816c-f3d726d65d3d,1
+75,female,black or african american,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27633,Stage IIA,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,d04bf59d-3429-4641-9f9e-81d8cde15295,1
+65,male,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,24174,'--,Not Reported,'--,"Surgery, NOS",'--,d11c4976-ba19-4616-be79-d1e321c26d07,0
+58,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,21450,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,d1cea7b9-9ba9-4461-ba9e-9b45b6f5af66,1
+57,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,20941,'--,8070/3,R1,"Radiation, External Beam",Adjuvant,d38dbe20-bd5a-45d5-8db3-d5f777b454b6,1
+67,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,24698,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,d3e604d1-f8e3-47f7-86fb-104035590af8,1
+57,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,20970,Stage IIB,8070/3,R0,'--,'--,d3f8c35d-5197-43fa-a243-2baf9c44cf74,1
+62,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,22759,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,d40b3520-708d-430b-a302-d4dc6970adbf,1
+69,female,white,not reported,Dead,Squamous Cell Neoplasms,'--,25448,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,d4608593-20cb-4b53-b037-39aa8ddd05b7,1
+78,male,white,hispanic or latino,Alive,Squamous Cell Neoplasms,No,28739,Stage IB,8070/3,'--,Chemotherapy,'--,d484c95f-5128-4239-a6e5-1496de39ba4b,1
+66,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,24471,Stage IB,8070/3,R0,'--,'--,d49b0369-905c-4608-96a9-cc854980fc4c,1
+77,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,29964,'--,8070/3,'--,"Pharmaceutical Therapy, NOS",'--,d4bc755a-2585-4529-ae36-7e1d88bdecfe,1
+69,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,25506,Stage IB,8070/3,R0,'--,'--,d539844b-d65d-41e6-a8f0-fa884df118bc,1
+67,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,24594,Stage IIA,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,d566fa32-382b-499c-820a-c2bbb22501fb,1
+67,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,24674,Stage IA,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,d598c429-6027-44a1-88a9-e0c396490942,1
+60,male,white,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage III,8070/3,'--,"Pharmaceutical Therapy, NOS",'--,d5c24c76-2e98-41df-b17d-b53c0b5e7787,1
+67,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,24686,Stage IIIB,8070/3,R2,Chemotherapy,'--,d5e14ef5-1b78-4498-a2e2-77070c83eb7f,1
+72,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,26428,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,d5e94dcf-994f-48a0-b491-bbbf1c2a6783,1
+76,male,white,not reported,Alive,Squamous Cell Neoplasms,No,27938,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,d76c589c-6fab-493e-9cb0-0d6d06a1047e,1
+78,female,not reported,not reported,Dead,Squamous Cell Neoplasms,No,'--,Stage IIB,8070/3,R1,"Radiation, External Beam",'--,d81944a2-6cee-4773-912a-899fdf9eb1c4,1
+71,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26232,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,d856855f-3069-4169-a192-9113d8542cfb,1
+67,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,25508,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,d87e30a3-1b5a-41cf-bafe-27914a01c8d9,0
+59,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,22602,'--,8083/3,'--,"Surgery, NOS",'--,d8d53df1-42d6-4d8b-ac4c-6f3993ac247d,1
+70,male,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,25662,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,d92cda30-29e0-452a-9de1-1c00758bbb8e,1
+75,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,27707,Stage IIIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,d9b6a10e-ab02-47d9-a6c2-bb0c80238d29,1
+76,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,28072,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,da61857a-b00e-4a19-ab02-8fbb2ee56bea,1
+68,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,24897,Stage IIIB,8070/3,R0,'--,'--,da93a143-5799-4856-a5f4-3ff3b9284311,1
+68,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25042,Stage IA,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,dbece124-c042-4adc-8136-90e7940ee6ad,1
+58,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,21417,'--,8070/3,RX,Chemotherapy,'--,dc6ceece-efaa-4b9d-9e12-d35863d7a902,1
+71,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,26209,Stage IB,8070/3,R0,Chemotherapy,'--,dca4c540-897f-435b-9ee2-8f5b2e8734c6,1
+'--,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,'--,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,dce87821-a5cd-4415-ab0c-ac5ed2459929,1
+81,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,29657,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,dd5e3a1e-2adf-4eee-ac6b-c6efad97724a,1
+73,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26714,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,dd7eda40-9aae-46b2-914e-788b76b43087,1
+77,female,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,28211,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,ddac166a-425a-4fce-8df8-f945a2eaa198,1
+68,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IB,8070/3,R0,Chemotherapy,'--,ddf19eb8-c3fe-441e-b6cf-c4943b6789d9,1
+67,male,not reported,not reported,Dead,Squamous Cell Neoplasms,'--,24594,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,dea2269f-7e15-4ea1-88a4-2314a819c731,1
+64,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,24348,'--,Not Reported,'--,"Pharmaceutical Therapy, NOS",'--,df6a7005-92ed-4701-bd59-7b5f09715f9d,0
+61,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,22329,Stage IB,8070/3,R0,'--,'--,df7c9193-0bd2-4fd9-8ae1-1f9d341e92c5,1
+63,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,23348,Stage IB,8070/3,R0,'--,'--,df7cfd84-a36a-44a0-b39f-a9ea1e0fd500,1
+64,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,23653,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,dff43217-7857-42ca-b87b-058c774a6aa7,1
+'--,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,'--,Stage IIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,e171b02c-da2f-4452-a100-9ed989e73276,1
+57,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,21124,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,e1a2cccc-f0ce-4d23-bd58-e098009ebdac,1
+68,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,24969,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,e21964b8-47c7-4a5f-bfa7-7206222883d2,1
+65,male,not reported,not reported,Dead,Squamous Cell Neoplasms,No,24019,Stage IV,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,e28cbc9a-aa60-4bfb-8d89-8c33ee97f560,1
+60,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22069,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,e29f886a-1690-438b-b287-bfe9e9737b29,1
+77,male,white,not reported,Alive,Squamous Cell Neoplasms,No,28151,Stage IIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,e2e9a34a-8838-4e08-bb80-83f357704328,1
+56,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,20637,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,e487c72f-2cb4-4a88-bd69-cd006d5b4c1a,1
+64,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,24986,'--,Not Reported,'--,"Surgery, NOS",'--,e58e8850-154f-4695-bee0-005c76410327,0
+68,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,25065,Stage IB,8071/3,R0,"Radiation Therapy, NOS",Adjuvant,e5987342-bf04-457c-9785-74532ce26834,1
+73,female,white,not reported,Dead,Squamous Cell Neoplasms,'--,26925,Stage IB,8070/3,R0,'--,'--,e5e4ead7-f2d8-4d72-aedc-393ee002a081,1
+66,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,24287,Stage IIIA,8070/3,R0,"Radiation, External Beam",'--,e6b72c24-1607-43b9-8b8a-7bf83eea5895,1
+76,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27928,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,e6cf4b99-d0f9-432a-8977-3704fd38103c,1
+70,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,27770,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,e7020168-1afe-4361-800a-8979aafca12a,0
+68,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,24861,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,e731fed6-be23-4b19-8550-6e500613c468,1
+73,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,26735,Stage IIB,8083/3,'--,Chemotherapy,'--,e7d1b042-5b1c-4c29-b501-a5ef4810ecd2,1
+57,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,21182,Stage III,8070/3,'--,"Radiation Therapy, NOS",'--,e80a4625-1b5a-4abc-8ab9-978d1488b961,1
+69,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,25390,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,e88eb552-addc-4030-9c54-4bf7d381a703,1
+81,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,29890,Stage IIB,8070/3,R2,Chemotherapy,Adjuvant,e8bc2eea-dc6e-420b-abe8-e36989e75df8,1
+78,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,28844,Stage IB,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,ea34663c-f40e-4a3e-9ac0-65d5e9eef12b,1
+73,male,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,26802,Stage IB,8070/3,'--,"Pharmaceutical Therapy, NOS",Adjuvant,ea741488-5475-4a3d-b9fe-81722f129974,1
+59,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,21762,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,ec10dc91-2743-4e0c-af77-2f0105bf6a9e,1
+62,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22707,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,ec260f86-7186-4bf2-9de9-320b4ca155a4,1
+59,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,22232,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,eca4bfa2-5ba5-4708-959a-d901c1b61edd,0
+72,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,26355,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,edbff8e2-6e22-474c-a813-b3b258972a99,1
+72,male,not reported,not reported,Alive,Squamous Cell Neoplasms,No,26420,Stage IIB,8070/3,R0,Chemotherapy,'--,ede3e359-bc49-4899-abe5-92dc65588286,1
+46,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,16975,Stage IB,8070/3,RX,"Radiation Therapy, NOS",Adjuvant,ee54896d-0895-47fe-b432-ef922deba5d8,1
+56,male,white,not reported,Alive,Squamous Cell Neoplasms,No,20632,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,ee850103-6314-41a3-9734-8b520de95b40,1
+78,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,28826,'--,8070/3,R0,Chemotherapy,Adjuvant,eea9575a-c842-4a95-9e47-3a3b12533f25,1
+83,male,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,30623,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,ef6116ce-ae38-488c-b3cc-0e88ba0f1876,1
+74,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,27073,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,f03aacb8-5565-425f-a8d5-be1056f882e0,1
+56,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,21329,'--,8070/3,'--,"Pharmaceutical Therapy, NOS",'--,f18c47e1-516f-43f7-8d31-4e5012bd22f0,1
+63,female,not reported,not reported,Alive,Squamous Cell Neoplasms,No,23370,Stage IIIA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,f1a1bbf9-4751-4fb4-8a2b-19f8d4ba57bd,1
+75,male,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,28056,'--,Not Reported,'--,"Surgery, NOS",'--,f1aa75c3-13f3-4bd9-9e51-923c2f62c2f7,0
+79,male,not reported,not reported,Alive,Squamous Cell Neoplasms,'--,28945,Stage IB,8070/3,R0,'--,'--,f1b357e4-d67a-42c9-b0b7-12f69fa3da58,1
+70,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,25259,'--,8560/3,'--,"Radiation Therapy, NOS",'--,f2e35ffc-c87a-4e42-9c8d-e7e5d8b49d87,1
+73,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,26954,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,f30d81c6-d8d3-4547-b056-3942e390b936,1
+79,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,'--,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,f355cd59-eaa9-46c7-ab07-b90a7afc875c,0
+61,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,22592,Stage IIB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,f37f9827-9c3b-4aed-a2cb-5e905f1e2d2e,1
+51,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,18990,Stage IA,8070/3,RX,Chemotherapy,'--,f3e67161-1532-4b50-a9b5-0da80410c4d7,1
+60,male,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,22179,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,f400b427-954a-4f8a-a885-222e3e4c28ab,1
+57,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,20995,Stage IB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,f43b511b-93d1-4a6e-ab17-e84448a084b2,1
+64,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,24167,'--,Not Reported,'--,"Surgery, NOS",'--,f516991c-5139-4b3e-b605-5a3d90688209,0
+78,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,'--,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,f5ad138c-1714-41e9-9c2d-c88050bec407,0
+47,male,asian,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,17328,Stage IIIA,8070/3,RX,"Pharmaceutical Therapy, NOS",Adjuvant,f7287eb4-c77d-4c67-a768-87fcccd668f5,1
+73,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,26799,Stage IA,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,f728a4d9-53d4-43a5-abc1-4016d388efa8,1
+69,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,25321,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,f74b6db3-62af-4158-9310-a29b1180e469,1
+72,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,26525,Stage IA,8070/3,'--,"Radiation Therapy, NOS",Adjuvant,f8733921-44bc-4c62-8b2d-33a9b82ef665,1
+79,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,28916,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,f878c2c3-bf50-423b-9703-973efbfc071c,1
+'--,female,not reported,not reported,Alive,Squamous Cell Neoplasms,Yes,'--,Stage IIB,8070/3,RX,"Pharmaceutical Therapy, NOS",Adjuvant,f9fa6dfa-9dc5-4ba9-92cf-c821e423183a,1
+66,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,24382,Stage IA,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,fa019da0-068c-4d28-a8f6-28b8e79f3a5a,1
+40,male,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,14643,Stage IB,8070/3,R0,"Pharmaceutical Therapy, NOS",Adjuvant,fad202a4-11f2-467c-8311-aca60cecf16b,1
+64,male,white,not reported,Dead,Squamous Cell Neoplasms,No,23563,Stage IB,8070/3,R0,Chemotherapy,Adjuvant,fadd20a1-90ca-4d99-a128-9730d02a7bd6,1
+74,female,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,27049,Stage IIB,8071/3,RX,"Radiation Therapy, NOS",Adjuvant,fb2fc561-3870-439c-90e2-13ef9e47c013,1
+74,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,29008,'--,Not Reported,'--,"Surgery, NOS",'--,fc6fa488-f8e3-4336-97dc-bd8c087c70e6,0
+65,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,Yes,23782,Stage IB,8070/3,R0,'--,'--,fd881d58-c9c7-479b-b76b-1f3c2ab1b015,1
+70,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,25745,Stage IIA,8070/3,R0,Chemotherapy,'--,fd8a7339-cf34-4b91-bfc4-53ce60ffd737,1
+62,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,22800,Stage IIB,8070/3,RX,Chemotherapy,'--,fd9ee494-65fe-4de4-adff-7952a059b17f,1
+57,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,'--,21093,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,fde60f9f-5cff-405e-b0f6-e193195ebd53,1
+52,male,white,not hispanic or latino,Alive,Squamous Cell Neoplasms,No,19680,'--,8083/3,'--,"Surgery, NOS",'--,fe49127a-8402-4479-afff-801c6452de25,1
+45,female,white,not hispanic or latino,Dead,Squamous Cell Neoplasms,No,16765,Stage IIB,8070/3,R0,"Radiation Therapy, NOS",Adjuvant,ff7099e1-8ff9-48e4-842d-46e98076e7e6,1
+56,female,black or african american,not hispanic or latino,Dead,Squamous Cell Neoplasms,'--,20520,'--,8070/3,'--,"Surgery, NOS",'--,ffb53b81-c1ed-473c-bdcd-b325b02e22ae,1
+76,male,white,not reported,Dead,Squamous Cell Neoplasms,'--,'--,'--,Not Reported,'--,"Radiation Therapy, NOS",'--,ffb83f21-06d9-4e52-a2d0-e85c13f4037f,0

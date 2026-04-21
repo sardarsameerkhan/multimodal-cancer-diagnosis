@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large artifacts and datasets (GitHub push-safe)
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.npy
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.pkl
+
+# Project large folders
+images_data/
+manifest-*/
+final/dataset lung/lung_cancer_MRI_dataset/
+lung cancer image diagnosis/lung_cancer_images/
+multimodal/img final/
+multimodal/img\ final/
+multimodal/dataset/
+f22_3162_efficientnetb7/*.h5
+nlp imaging/*.h5

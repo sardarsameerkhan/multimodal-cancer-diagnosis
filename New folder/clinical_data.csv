@@ -1,0 +1,1123 @@
+Patient,histological_type,neoplasm_histologic_grade,tumor_tissue_site,laterality,tumor_location,gender,age_at_initial_pathologic,race,ethnicity,death01
+LNG001,Large cell carcinoma,G1,"Lung, lower lobe",Right,Central,Female,84,White,Not Hispanic or Latino,0
+LNG002,Large cell carcinoma,G3,"Lung, lower lobe",Right,Hilar,Male,66,Asian,Hispanic or Latino,1
+LNG003,Small cell lung carcinoma,G4,"Lung, upper lobe",Right,Peripheral,Male,47,Asian,Not Hispanic or Latino,0
+LNG004,Adenocarcinoma,G4,Main bronchus,Left,Peripheral,Female,42,Black or African American,Not Hispanic or Latino,0
+LNG005,Large cell carcinoma,G1,"Lung, lower lobe",Right,Peripheral,Male,68,Other,Not Hispanic or Latino,0
+LNG006,Large cell carcinoma,G4,"Lung, lower lobe",Right,Peripheral,Male,66,Black or African American,Not Hispanic or Latino,0
+LNG007,Adenocarcinoma,G1,Main bronchus,Left,Central,Male,70,Asian,Not Hispanic or Latino,1
+LNG008,Large cell carcinoma,G2,Main bronchus,Right,Peripheral,Male,51,Asian,Not Hispanic or Latino,1
+LNG009,Squamous cell carcinoma,G2,"Lung, lower lobe",Right,Central,Female,67,White,Hispanic or Latino,0
+LNG010,Squamous cell carcinoma,G1,"Lung, upper lobe",Right,Hilar,Male,55,Other,Not Hispanic or Latino,1
+LNG011,Squamous cell carcinoma,G2,"Lung, upper lobe",Right,Peripheral,Male,67,White,Not Hispanic or Latino,0
+LNG012,Squamous cell carcinoma,G4,"Lung, lower lobe",Right,Peripheral,Male,71,White,Hispanic or Latino,1
+LNG013,Large cell carcinoma,G1,"Lung, lower lobe",Right,Peripheral,Male,55,Asian,Not Hispanic or Latino,0
+LNG014,Small cell lung carcinoma,G1,Main bronchus,Right,Peripheral,Female,47,Other,Not Hispanic or Latino,1
+LNG015,Large cell carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Male,55,Asian,Hispanic or Latino,1
+LNG016,Large cell carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Male,81,Other,Not Hispanic or Latino,0
+LNG017,Adenocarcinoma,G3,"Lung, lower lobe",Right,Hilar,Female,65,Black or African American,Not Hispanic or Latino,1
+LNG018,Large cell carcinoma,G4,"Lung, upper lobe",Right,Hilar,Female,42,White,Hispanic or Latino,1
+LNG019,Squamous cell carcinoma,G1,Main bronchus,Left,Hilar,Male,41,Black or African American,Hispanic or Latino,0
+LNG020,Small cell lung carcinoma,G1,"Lung, lower lobe",Left,Hilar,Female,75,Asian,Hispanic or Latino,0
+LNG021,Small cell lung carcinoma,G3,"Lung, middle lobe",Left,Peripheral,Female,51,White,Hispanic or Latino,1
+LNG022,Adenocarcinoma,G2,Main bronchus,Right,Hilar,Female,44,Other,Not Hispanic or Latino,0
+LNG023,Small cell lung carcinoma,G2,Main bronchus,Right,Hilar,Female,43,White,Hispanic or Latino,0
+LNG024,Squamous cell carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Male,44,Asian,Hispanic or Latino,0
+LNG025,Small cell lung carcinoma,G1,Main bronchus,Left,Peripheral,Female,81,Asian,Not Hispanic or Latino,0
+LNG026,Small cell lung carcinoma,G1,"Lung, lower lobe",Left,Central,Male,39,White,Hispanic or Latino,0
+LNG027,Large cell carcinoma,G3,Main bronchus,Left,Peripheral,Female,81,Other,Not Hispanic or Latino,1
+LNG028,Adenocarcinoma,G1,"Lung, lower lobe",Right,Hilar,Male,76,White,Not Hispanic or Latino,0
+LNG029,Small cell lung carcinoma,G2,"Lung, upper lobe",Left,Central,Male,39,White,Hispanic or Latino,1
+LNG030,Large cell carcinoma,G4,"Lung, lower lobe",Right,Hilar,Female,38,Other,Not Hispanic or Latino,0
+LNG031,Squamous cell carcinoma,G3,"Lung, lower lobe",Left,Peripheral,Male,50,Other,Hispanic or Latino,1
+LNG032,Large cell carcinoma,G3,Main bronchus,Right,Peripheral,Male,44,Black or African American,Hispanic or Latino,0
+LNG033,Large cell carcinoma,G2,Main bronchus,Left,Central,Female,36,Black or African American,Not Hispanic or Latino,0
+LNG034,Adenocarcinoma,G4,"Lung, lower lobe",Left,Central,Male,52,Other,Hispanic or Latino,0
+LNG035,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Central,Female,69,Other,Hispanic or Latino,0
+LNG036,Adenocarcinoma,G2,Main bronchus,Right,Peripheral,Female,40,Other,Hispanic or Latino,1
+LNG037,Squamous cell carcinoma,G1,"Lung, lower lobe",Right,Peripheral,Male,74,Asian,Not Hispanic or Latino,1
+LNG038,Adenocarcinoma,G4,Main bronchus,Right,Peripheral,Female,70,Asian,Hispanic or Latino,1
+LNG039,Large cell carcinoma,G1,Main bronchus,Left,Central,Male,84,Other,Hispanic or Latino,0
+LNG040,Adenocarcinoma,G1,Main bronchus,Left,Central,Male,82,White,Hispanic or Latino,0
+LNG041,Squamous cell carcinoma,G3,Main bronchus,Right,Peripheral,Female,65,Asian,Hispanic or Latino,1
+LNG042,Large cell carcinoma,G2,"Lung, middle lobe",Left,Peripheral,Female,44,Asian,Hispanic or Latino,0
+LNG043,Small cell lung carcinoma,G2,"Lung, upper lobe",Right,Central,Female,81,White,Hispanic or Latino,0
+LNG044,Small cell lung carcinoma,G1,Main bronchus,Left,Central,Male,41,Asian,Hispanic or Latino,0
+LNG045,Large cell carcinoma,G4,"Lung, upper lobe",Right,Hilar,Male,66,Other,Not Hispanic or Latino,0
+LNG046,Small cell lung carcinoma,G3,"Lung, lower lobe",Right,Hilar,Male,79,Black or African American,Hispanic or Latino,0
+LNG047,Adenocarcinoma,G1,"Lung, upper lobe",Left,Hilar,Male,41,Black or African American,Hispanic or Latino,0
+LNG048,Squamous cell carcinoma,G2,"Lung, lower lobe",Right,Hilar,Male,75,Asian,Not Hispanic or Latino,1
+LNG049,Adenocarcinoma,G1,"Lung, lower lobe",Left,Peripheral,Female,49,Other,Not Hispanic or Latino,1
+LNG050,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Central,Male,69,Asian,Hispanic or Latino,0
+LNG051,Small cell lung carcinoma,G2,Main bronchus,Left,Peripheral,Female,38,Asian,Not Hispanic or Latino,1
+LNG052,Squamous cell carcinoma,G4,Main bronchus,Right,Central,Male,79,Asian,Not Hispanic or Latino,1
+LNG053,Adenocarcinoma,G2,"Lung, upper lobe",Right,Peripheral,Female,39,White,Not Hispanic or Latino,1
+LNG054,Small cell lung carcinoma,G2,Main bronchus,Right,Peripheral,Male,38,Asian,Hispanic or Latino,0
+LNG055,Small cell lung carcinoma,G3,"Lung, middle lobe",Left,Central,Female,79,Black or African American,Hispanic or Latino,0
+LNG056,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,83,Other,Not Hispanic or Latino,1
+LNG057,Large cell carcinoma,G4,"Lung, upper lobe",Right,Hilar,Female,61,Asian,Not Hispanic or Latino,1
+LNG058,Adenocarcinoma,G1,"Lung, lower lobe",Left,Hilar,Female,42,White,Hispanic or Latino,1
+LNG059,Squamous cell carcinoma,G3,Main bronchus,Left,Central,Female,38,Other,Not Hispanic or Latino,1
+LNG060,Adenocarcinoma,G4,"Lung, middle lobe",Right,Peripheral,Female,37,Black or African American,Hispanic or Latino,0
+LNG061,Adenocarcinoma,G3,"Lung, middle lobe",Left,Hilar,Male,45,White,Not Hispanic or Latino,0
+LNG062,Adenocarcinoma,G3,"Lung, middle lobe",Left,Hilar,Female,69,White,Not Hispanic or Latino,0
+LNG063,Squamous cell carcinoma,G2,"Lung, upper lobe",Left,Central,Male,60,Asian,Hispanic or Latino,1
+LNG064,Adenocarcinoma,G3,"Lung, middle lobe",Left,Peripheral,Female,64,Other,Hispanic or Latino,1
+LNG065,Squamous cell carcinoma,G3,"Lung, lower lobe",Left,Central,Male,40,White,Not Hispanic or Latino,0
+LNG066,Large cell carcinoma,G3,"Lung, middle lobe",Left,Central,Female,69,White,Hispanic or Latino,0
+LNG067,Squamous cell carcinoma,G2,Main bronchus,Right,Hilar,Female,40,Asian,Hispanic or Latino,0
+LNG068,Large cell carcinoma,G1,Main bronchus,Right,Peripheral,Male,44,Other,Not Hispanic or Latino,0
+LNG069,Large cell carcinoma,G4,"Lung, lower lobe",Left,Central,Female,58,Asian,Hispanic or Latino,1
+LNG070,Squamous cell carcinoma,G3,"Lung, upper lobe",Right,Peripheral,Female,80,Asian,Hispanic or Latino,0
+LNG071,Large cell carcinoma,G1,"Lung, lower lobe",Right,Hilar,Female,70,Other,Hispanic or Latino,0
+LNG072,Squamous cell carcinoma,G1,"Lung, lower lobe",Right,Hilar,Male,45,Other,Not Hispanic or Latino,0
+LNG073,Adenocarcinoma,G4,Main bronchus,Right,Peripheral,Female,62,White,Hispanic or Latino,1
+LNG074,Squamous cell carcinoma,G2,"Lung, lower lobe",Left,Central,Female,82,Asian,Not Hispanic or Latino,0
+LNG075,Large cell carcinoma,G1,Main bronchus,Left,Hilar,Female,68,Other,Not Hispanic or Latino,0
+LNG076,Large cell carcinoma,G3,Main bronchus,Right,Peripheral,Male,77,Other,Hispanic or Latino,1
+LNG077,Small cell lung carcinoma,G4,"Lung, upper lobe",Left,Peripheral,Female,79,White,Hispanic or Latino,0
+LNG078,Adenocarcinoma,G4,"Lung, upper lobe",Left,Central,Male,82,Other,Hispanic or Latino,1
+LNG079,Large cell carcinoma,G1,Main bronchus,Left,Hilar,Female,40,White,Not Hispanic or Latino,1
+LNG080,Small cell lung carcinoma,G3,"Lung, lower lobe",Left,Central,Female,43,Black or African American,Hispanic or Latino,0
+LNG081,Small cell lung carcinoma,G1,"Lung, middle lobe",Left,Central,Female,70,White,Not Hispanic or Latino,0
+LNG082,Squamous cell carcinoma,G4,Main bronchus,Left,Hilar,Female,74,Asian,Hispanic or Latino,0
+LNG083,Large cell carcinoma,G3,Main bronchus,Left,Central,Female,85,White,Hispanic or Latino,0
+LNG084,Squamous cell carcinoma,G3,"Lung, lower lobe",Left,Central,Male,73,White,Not Hispanic or Latino,0
+LNG085,Adenocarcinoma,G4,"Lung, middle lobe",Left,Central,Male,69,Black or African American,Not Hispanic or Latino,1
+LNG086,Small cell lung carcinoma,G3,"Lung, lower lobe",Left,Hilar,Male,49,Asian,Not Hispanic or Latino,0
+LNG087,Squamous cell carcinoma,G1,"Lung, middle lobe",Right,Central,Male,63,Other,Hispanic or Latino,1
+LNG088,Large cell carcinoma,G1,"Lung, middle lobe",Right,Hilar,Female,43,Black or African American,Not Hispanic or Latino,0
+LNG089,Large cell carcinoma,G2,"Lung, upper lobe",Right,Peripheral,Male,77,Black or African American,Hispanic or Latino,0
+LNG090,Large cell carcinoma,G1,"Lung, lower lobe",Right,Peripheral,Female,37,White,Not Hispanic or Latino,1
+LNG091,Adenocarcinoma,G4,"Lung, upper lobe",Left,Hilar,Female,78,Black or African American,Hispanic or Latino,0
+LNG092,Large cell carcinoma,G2,Main bronchus,Right,Central,Male,80,White,Hispanic or Latino,1
+LNG093,Adenocarcinoma,G2,"Lung, lower lobe",Left,Peripheral,Female,42,Asian,Hispanic or Latino,0
+LNG094,Squamous cell carcinoma,G2,Main bronchus,Right,Peripheral,Female,63,Other,Hispanic or Latino,1
+LNG095,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Male,46,Other,Not Hispanic or Latino,1
+LNG096,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,57,White,Hispanic or Latino,0
+LNG097,Large cell carcinoma,G2,"Lung, middle lobe",Right,Peripheral,Female,83,White,Not Hispanic or Latino,0
+LNG098,Small cell lung carcinoma,G1,"Lung, lower lobe",Left,Peripheral,Female,84,Asian,Not Hispanic or Latino,0
+LNG099,Adenocarcinoma,G4,Main bronchus,Left,Peripheral,Male,77,Asian,Not Hispanic or Latino,1
+LNG100,Adenocarcinoma,G2,"Lung, upper lobe",Right,Central,Male,59,Black or African American,Not Hispanic or Latino,1
+LNG1000,Adenocarcinoma,G2,"Lung, lower lobe",Right,Peripheral,Female,59,Black or African American,Not Hispanic or Latino,1
+LNG1001,Large cell carcinoma,G2,"Lung, lower lobe",Left,Peripheral,Male,65,White,Not Hispanic or Latino,1
+LNG1002,Large cell carcinoma,G1,"Lung, upper lobe",Left,Central,Female,36,Asian,Not Hispanic or Latino,1
+LNG1003,Adenocarcinoma,G2,"Lung, upper lobe",Left,Hilar,Female,36,White,Hispanic or Latino,0
+LNG1004,Large cell carcinoma,G2,Main bronchus,Left,Hilar,Male,46,Black or African American,Not Hispanic or Latino,1
+LNG1005,Adenocarcinoma,G1,"Lung, middle lobe",Right,Hilar,Female,78,Black or African American,Hispanic or Latino,0
+LNG1006,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,52,Other,Hispanic or Latino,0
+LNG1007,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Peripheral,Male,79,White,Hispanic or Latino,0
+LNG1008,Small cell lung carcinoma,G4,"Lung, upper lobe",Left,Hilar,Male,67,Black or African American,Hispanic or Latino,0
+LNG1009,Small cell lung carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,39,Asian,Not Hispanic or Latino,1
+LNG101,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,79,White,Hispanic or Latino,1
+LNG1010,Small cell lung carcinoma,G4,"Lung, upper lobe",Right,Central,Female,77,Black or African American,Not Hispanic or Latino,0
+LNG1011,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Peripheral,Female,82,Other,Hispanic or Latino,1
+LNG1012,Small cell lung carcinoma,G1,"Lung, middle lobe",Right,Peripheral,Male,60,Black or African American,Not Hispanic or Latino,0
+LNG1013,Adenocarcinoma,G1,"Lung, lower lobe",Right,Central,Male,58,Other,Not Hispanic or Latino,1
+LNG1014,Squamous cell carcinoma,G2,"Lung, middle lobe",Left,Peripheral,Male,58,Black or African American,Not Hispanic or Latino,0
+LNG1015,Adenocarcinoma,G3,"Lung, lower lobe",Left,Hilar,Male,54,Black or African American,Hispanic or Latino,1
+LNG1016,Large cell carcinoma,G4,Main bronchus,Right,Peripheral,Male,79,Other,Hispanic or Latino,0
+LNG1017,Adenocarcinoma,G3,"Lung, upper lobe",Right,Central,Female,40,Asian,Hispanic or Latino,1
+LNG1018,Small cell lung carcinoma,G3,"Lung, middle lobe",Left,Hilar,Female,38,White,Not Hispanic or Latino,0
+LNG1019,Small cell lung carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Male,42,White,Not Hispanic or Latino,1
+LNG102,Small cell lung carcinoma,G1,"Lung, upper lobe",Left,Hilar,Male,35,Black or African American,Not Hispanic or Latino,1
+LNG1020,Large cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,71,Other,Hispanic or Latino,1
+LNG1021,Squamous cell carcinoma,G3,"Lung, middle lobe",Left,Hilar,Female,48,Asian,Not Hispanic or Latino,1
+LNG1022,Adenocarcinoma,G4,"Lung, upper lobe",Left,Peripheral,Female,57,Other,Not Hispanic or Latino,0
+LNG1023,Adenocarcinoma,G2,"Lung, upper lobe",Left,Peripheral,Female,47,White,Not Hispanic or Latino,0
+LNG1024,Large cell carcinoma,G3,Main bronchus,Right,Central,Female,44,Other,Hispanic or Latino,1
+LNG1025,Adenocarcinoma,G3,"Lung, upper lobe",Right,Peripheral,Female,64,Asian,Hispanic or Latino,0
+LNG1026,Squamous cell carcinoma,G3,"Lung, middle lobe",Right,Peripheral,Female,55,Other,Not Hispanic or Latino,1
+LNG1027,Squamous cell carcinoma,G3,"Lung, lower lobe",Left,Hilar,Male,35,Asian,Not Hispanic or Latino,0
+LNG1028,Large cell carcinoma,G3,"Lung, lower lobe",Right,Central,Male,56,Asian,Hispanic or Latino,0
+LNG1029,Adenocarcinoma,G2,"Lung, middle lobe",Left,Central,Female,54,White,Hispanic or Latino,0
+LNG103,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Hilar,Female,51,Asian,Hispanic or Latino,0
+LNG1030,Small cell lung carcinoma,G3,"Lung, upper lobe",Right,Peripheral,Male,85,Other,Not Hispanic or Latino,0
+LNG1031,Large cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,71,Other,Hispanic or Latino,0
+LNG1032,Adenocarcinoma,G3,Main bronchus,Left,Peripheral,Female,67,Black or African American,Hispanic or Latino,0
+LNG1033,Large cell carcinoma,G3,"Lung, lower lobe",Right,Peripheral,Female,42,White,Hispanic or Latino,0
+LNG1034,Adenocarcinoma,G1,Main bronchus,Left,Hilar,Female,38,Black or African American,Hispanic or Latino,1
+LNG1035,Adenocarcinoma,G1,"Lung, lower lobe",Right,Hilar,Male,79,Other,Not Hispanic or Latino,1
+LNG1036,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Male,77,Other,Not Hispanic or Latino,0
+LNG1037,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Hilar,Female,68,Other,Hispanic or Latino,1
+LNG1038,Small cell lung carcinoma,G3,"Lung, middle lobe",Left,Hilar,Female,52,Other,Hispanic or Latino,0
+LNG1039,Small cell lung carcinoma,G4,"Lung, lower lobe",Left,Central,Female,84,White,Hispanic or Latino,0
+LNG104,Squamous cell carcinoma,G2,"Lung, middle lobe",Right,Central,Female,58,Black or African American,Not Hispanic or Latino,1
+LNG1040,Large cell carcinoma,G2,Main bronchus,Left,Hilar,Female,65,White,Not Hispanic or Latino,1
+LNG1041,Squamous cell carcinoma,G4,Main bronchus,Right,Central,Female,54,Other,Not Hispanic or Latino,0
+LNG1042,Adenocarcinoma,G4,"Lung, upper lobe",Right,Hilar,Male,47,White,Hispanic or Latino,1
+LNG1043,Large cell carcinoma,G1,"Lung, middle lobe",Right,Hilar,Female,54,Asian,Hispanic or Latino,0
+LNG1044,Small cell lung carcinoma,G2,"Lung, middle lobe",Left,Hilar,Male,73,Asian,Hispanic or Latino,0
+LNG1045,Squamous cell carcinoma,G4,Main bronchus,Left,Hilar,Male,45,Black or African American,Hispanic or Latino,1
+LNG1046,Small cell lung carcinoma,G2,"Lung, middle lobe",Left,Hilar,Male,66,Asian,Hispanic or Latino,1
+LNG1047,Squamous cell carcinoma,G2,"Lung, middle lobe",Right,Hilar,Female,75,Black or African American,Not Hispanic or Latino,1
+LNG1048,Small cell lung carcinoma,G4,"Lung, upper lobe",Right,Hilar,Female,35,Asian,Not Hispanic or Latino,1
+LNG1049,Adenocarcinoma,G4,Main bronchus,Right,Hilar,Female,48,White,Hispanic or Latino,1
+LNG105,Small cell lung carcinoma,G3,Main bronchus,Left,Central,Male,63,Other,Hispanic or Latino,0
+LNG1050,Squamous cell carcinoma,G1,"Lung, upper lobe",Right,Peripheral,Female,41,Black or African American,Hispanic or Latino,0
+LNG1051,Squamous cell carcinoma,G2,Main bronchus,Right,Peripheral,Male,37,Asian,Not Hispanic or Latino,0
+LNG1052,Squamous cell carcinoma,G3,"Lung, lower lobe",Right,Peripheral,Female,67,Other,Not Hispanic or Latino,1
+LNG1053,Adenocarcinoma,G1,"Lung, middle lobe",Right,Peripheral,Female,70,Black or African American,Hispanic or Latino,1
+LNG1054,Squamous cell carcinoma,G3,Main bronchus,Right,Peripheral,Male,68,Black or African American,Not Hispanic or Latino,0
+LNG1055,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Hilar,Female,39,White,Hispanic or Latino,0
+LNG1056,Squamous cell carcinoma,G2,"Lung, middle lobe",Right,Central,Female,64,Other,Not Hispanic or Latino,1
+LNG1057,Large cell carcinoma,G1,"Lung, lower lobe",Left,Central,Male,38,White,Not Hispanic or Latino,0
+LNG1058,Adenocarcinoma,G3,"Lung, middle lobe",Left,Peripheral,Male,59,Black or African American,Not Hispanic or Latino,0
+LNG1059,Large cell carcinoma,G4,"Lung, middle lobe",Right,Hilar,Male,83,White,Not Hispanic or Latino,0
+LNG106,Large cell carcinoma,G2,"Lung, upper lobe",Right,Hilar,Female,82,White,Not Hispanic or Latino,1
+LNG1060,Squamous cell carcinoma,G3,"Lung, middle lobe",Left,Peripheral,Male,79,Black or African American,Hispanic or Latino,0
+LNG1061,Large cell carcinoma,G3,"Lung, upper lobe",Right,Central,Male,50,Black or African American,Not Hispanic or Latino,1
+LNG1062,Squamous cell carcinoma,G1,"Lung, middle lobe",Left,Peripheral,Female,66,Other,Not Hispanic or Latino,0
+LNG1063,Small cell lung carcinoma,G4,"Lung, middle lobe",Right,Peripheral,Female,84,Asian,Not Hispanic or Latino,0
+LNG1064,Small cell lung carcinoma,G4,"Lung, lower lobe",Left,Hilar,Male,46,White,Not Hispanic or Latino,1
+LNG1065,Small cell lung carcinoma,G2,Main bronchus,Right,Central,Female,85,Other,Hispanic or Latino,1
+LNG1066,Adenocarcinoma,G3,"Lung, lower lobe",Right,Peripheral,Male,57,Asian,Not Hispanic or Latino,1
+LNG1067,Small cell lung carcinoma,G4,"Lung, upper lobe",Left,Central,Female,84,White,Not Hispanic or Latino,0
+LNG1068,Small cell lung carcinoma,G4,"Lung, upper lobe",Right,Peripheral,Male,79,Other,Hispanic or Latino,1
+LNG1069,Squamous cell carcinoma,G2,"Lung, upper lobe",Left,Peripheral,Female,56,Asian,Hispanic or Latino,1
+LNG107,Small cell lung carcinoma,G1,Main bronchus,Left,Hilar,Female,75,Other,Not Hispanic or Latino,0
+LNG1070,Large cell carcinoma,G3,"Lung, lower lobe",Right,Hilar,Male,54,Asian,Not Hispanic or Latino,0
+LNG1071,Adenocarcinoma,G3,"Lung, lower lobe",Right,Central,Male,75,White,Hispanic or Latino,0
+LNG1072,Adenocarcinoma,G3,Main bronchus,Left,Hilar,Male,41,Asian,Hispanic or Latino,1
+LNG1073,Large cell carcinoma,G1,"Lung, middle lobe",Right,Hilar,Female,44,Asian,Hispanic or Latino,0
+LNG1074,Squamous cell carcinoma,G2,"Lung, middle lobe",Left,Central,Male,77,White,Not Hispanic or Latino,1
+LNG1075,Large cell carcinoma,G1,"Lung, upper lobe",Right,Peripheral,Male,67,Black or African American,Hispanic or Latino,1
+LNG1076,Small cell lung carcinoma,G3,Main bronchus,Right,Central,Male,62,Asian,Not Hispanic or Latino,1
+LNG1077,Small cell lung carcinoma,G1,"Lung, middle lobe",Right,Peripheral,Male,57,Asian,Hispanic or Latino,0
+LNG1078,Squamous cell carcinoma,G4,Main bronchus,Right,Peripheral,Female,57,Asian,Not Hispanic or Latino,1
+LNG1079,Adenocarcinoma,G4,"Lung, middle lobe",Left,Peripheral,Female,60,Black or African American,Not Hispanic or Latino,0
+LNG108,Adenocarcinoma,G1,"Lung, upper lobe",Right,Central,Female,74,Asian,Hispanic or Latino,1
+LNG1080,Small cell lung carcinoma,G2,"Lung, middle lobe",Left,Peripheral,Female,51,Black or African American,Not Hispanic or Latino,0
+LNG1081,Small cell lung carcinoma,G1,"Lung, middle lobe",Right,Hilar,Male,47,Other,Not Hispanic or Latino,1
+LNG1082,Adenocarcinoma,G1,Main bronchus,Left,Hilar,Male,50,Other,Hispanic or Latino,1
+LNG1083,Adenocarcinoma,G3,"Lung, middle lobe",Left,Hilar,Female,69,Black or African American,Hispanic or Latino,0
+LNG1084,Squamous cell carcinoma,G4,"Lung, upper lobe",Left,Hilar,Female,46,White,Not Hispanic or Latino,1
+LNG1085,Large cell carcinoma,G2,Main bronchus,Left,Central,Female,38,Asian,Hispanic or Latino,0
+LNG1086,Large cell carcinoma,G4,"Lung, lower lobe",Right,Peripheral,Male,66,Black or African American,Not Hispanic or Latino,0
+LNG1087,Large cell carcinoma,G3,"Lung, middle lobe",Right,Central,Female,64,Other,Hispanic or Latino,1
+LNG1088,Squamous cell carcinoma,G4,"Lung, upper lobe",Right,Peripheral,Female,60,Asian,Not Hispanic or Latino,0
+LNG1089,Squamous cell carcinoma,G2,"Lung, lower lobe",Right,Hilar,Male,62,Other,Not Hispanic or Latino,0
+LNG109,Squamous cell carcinoma,G4,"Lung, upper lobe",Right,Peripheral,Male,54,Black or African American,Not Hispanic or Latino,0
+LNG1090,Large cell carcinoma,G4,"Lung, lower lobe",Left,Hilar,Male,54,Asian,Not Hispanic or Latino,1
+LNG1091,Adenocarcinoma,G3,"Lung, lower lobe",Right,Hilar,Male,45,Black or African American,Hispanic or Latino,1
+LNG1092,Adenocarcinoma,G2,"Lung, upper lobe",Left,Hilar,Male,64,Other,Hispanic or Latino,1
+LNG1093,Large cell carcinoma,G3,"Lung, middle lobe",Right,Central,Female,43,White,Hispanic or Latino,0
+LNG1094,Small cell lung carcinoma,G4,Main bronchus,Left,Peripheral,Male,71,Asian,Not Hispanic or Latino,1
+LNG1095,Adenocarcinoma,G1,"Lung, lower lobe",Left,Hilar,Male,41,Other,Hispanic or Latino,0
+LNG1096,Small cell lung carcinoma,G1,"Lung, lower lobe",Right,Hilar,Female,62,Other,Not Hispanic or Latino,0
+LNG1097,Squamous cell carcinoma,G4,"Lung, lower lobe",Right,Central,Female,76,White,Not Hispanic or Latino,0
+LNG1098,Large cell carcinoma,G3,"Lung, middle lobe",Right,Hilar,Female,35,White,Not Hispanic or Latino,1
+LNG1099,Large cell carcinoma,G2,"Lung, upper lobe",Left,Central,Female,58,Other,Not Hispanic or Latino,0
+LNG110,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Central,Male,72,Black or African American,Hispanic or Latino,0
+LNG1100,Adenocarcinoma,G4,"Lung, middle lobe",Right,Hilar,Male,39,White,Not Hispanic or Latino,1
+LNG1101,Adenocarcinoma,G4,"Lung, lower lobe",Left,Hilar,Female,36,White,Hispanic or Latino,0
+LNG1102,Squamous cell carcinoma,G4,"Lung, upper lobe",Left,Hilar,Male,71,Other,Not Hispanic or Latino,1
+LNG1103,Small cell lung carcinoma,G2,"Lung, middle lobe",Right,Central,Male,47,White,Not Hispanic or Latino,1
+LNG1104,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Central,Male,35,Asian,Hispanic or Latino,0
+LNG1105,Adenocarcinoma,G4,Main bronchus,Right,Peripheral,Male,79,White,Not Hispanic or Latino,1
+LNG1106,Small cell lung carcinoma,G3,"Lung, lower lobe",Right,Central,Female,78,Black or African American,Hispanic or Latino,1
+LNG1107,Squamous cell carcinoma,G1,Main bronchus,Left,Central,Male,51,Other,Hispanic or Latino,0
+LNG1108,Squamous cell carcinoma,G3,"Lung, lower lobe",Left,Hilar,Female,46,Black or African American,Hispanic or Latino,1
+LNG1109,Adenocarcinoma,G1,"Lung, lower lobe",Left,Central,Female,61,White,Hispanic or Latino,1
+LNG111,Small cell lung carcinoma,G1,"Lung, upper lobe",Right,Hilar,Female,72,Other,Not Hispanic or Latino,1
+LNG1110,Squamous cell carcinoma,G4,Main bronchus,Left,Peripheral,Male,69,Asian,Hispanic or Latino,1
+LNG1111,Adenocarcinoma,G2,"Lung, upper lobe",Right,Central,Female,56,White,Not Hispanic or Latino,0
+LNG1112,Small cell lung carcinoma,G3,Main bronchus,Left,Hilar,Female,41,White,Hispanic or Latino,1
+LNG1113,Large cell carcinoma,G4,"Lung, upper lobe",Right,Peripheral,Male,66,White,Hispanic or Latino,1
+LNG1114,Squamous cell carcinoma,G3,"Lung, lower lobe",Left,Hilar,Male,49,Asian,Hispanic or Latino,0
+LNG1115,Squamous cell carcinoma,G3,"Lung, middle lobe",Right,Peripheral,Female,61,Other,Hispanic or Latino,1
+LNG1116,Adenocarcinoma,G3,"Lung, upper lobe",Right,Hilar,Female,67,Asian,Not Hispanic or Latino,1
+LNG1117,Small cell lung carcinoma,G3,Main bronchus,Left,Hilar,Female,37,White,Not Hispanic or Latino,0
+LNG1118,Squamous cell carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Female,66,Black or African American,Not Hispanic or Latino,1
+LNG1119,Squamous cell carcinoma,G1,"Lung, upper lobe",Right,Hilar,Female,35,Other,Hispanic or Latino,0
+LNG112,Large cell carcinoma,G1,"Lung, middle lobe",Left,Hilar,Female,48,Other,Not Hispanic or Latino,1
+LNG1120,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Hilar,Female,47,Other,Hispanic or Latino,1
+LNG1121,Large cell carcinoma,G1,"Lung, middle lobe",Left,Peripheral,Male,56,Black or African American,Not Hispanic or Latino,1
+LNG1122,Small cell lung carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Male,76,Asian,Hispanic or Latino,1
+LNG113,Large cell carcinoma,G4,"Lung, lower lobe",Right,Peripheral,Male,61,Black or African American,Hispanic or Latino,0
+LNG114,Adenocarcinoma,G3,"Lung, lower lobe",Left,Peripheral,Male,41,White,Hispanic or Latino,1
+LNG115,Small cell lung carcinoma,G3,Main bronchus,Right,Central,Male,47,Black or African American,Not Hispanic or Latino,1
+LNG116,Large cell carcinoma,G2,"Lung, middle lobe",Left,Hilar,Male,41,Black or African American,Hispanic or Latino,0
+LNG117,Large cell carcinoma,G3,"Lung, upper lobe",Left,Hilar,Female,40,Black or African American,Not Hispanic or Latino,1
+LNG118,Large cell carcinoma,G2,Main bronchus,Right,Peripheral,Female,52,Asian,Not Hispanic or Latino,0
+LNG119,Squamous cell carcinoma,G1,Main bronchus,Left,Central,Female,68,White,Hispanic or Latino,0
+LNG120,Large cell carcinoma,G4,"Lung, middle lobe",Right,Peripheral,Male,83,Black or African American,Not Hispanic or Latino,1
+LNG121,Large cell carcinoma,G4,Main bronchus,Left,Central,Male,48,Black or African American,Not Hispanic or Latino,0
+LNG122,Small cell lung carcinoma,G4,"Lung, upper lobe",Left,Hilar,Male,64,White,Hispanic or Latino,1
+LNG123,Large cell carcinoma,G2,Main bronchus,Left,Hilar,Female,83,White,Not Hispanic or Latino,1
+LNG124,Squamous cell carcinoma,G3,"Lung, upper lobe",Right,Hilar,Male,72,White,Not Hispanic or Latino,0
+LNG125,Squamous cell carcinoma,G4,Main bronchus,Left,Peripheral,Male,68,Black or African American,Not Hispanic or Latino,0
+LNG126,Small cell lung carcinoma,G4,"Lung, upper lobe",Left,Hilar,Female,85,Other,Not Hispanic or Latino,0
+LNG127,Adenocarcinoma,G1,Main bronchus,Left,Central,Female,72,Other,Hispanic or Latino,0
+LNG128,Large cell carcinoma,G2,"Lung, upper lobe",Left,Hilar,Male,60,White,Hispanic or Latino,0
+LNG129,Large cell carcinoma,G2,"Lung, middle lobe",Right,Hilar,Male,80,Other,Hispanic or Latino,0
+LNG130,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Hilar,Female,61,Other,Not Hispanic or Latino,1
+LNG131,Squamous cell carcinoma,G3,"Lung, middle lobe",Left,Hilar,Male,42,Asian,Not Hispanic or Latino,1
+LNG132,Squamous cell carcinoma,G2,"Lung, middle lobe",Right,Peripheral,Female,59,Asian,Hispanic or Latino,1
+LNG133,Large cell carcinoma,G3,"Lung, middle lobe",Left,Central,Male,38,Black or African American,Hispanic or Latino,0
+LNG134,Large cell carcinoma,G1,"Lung, middle lobe",Left,Central,Male,43,Black or African American,Hispanic or Latino,1
+LNG135,Adenocarcinoma,G2,"Lung, middle lobe",Right,Hilar,Female,42,White,Not Hispanic or Latino,1
+LNG136,Adenocarcinoma,G2,Main bronchus,Right,Hilar,Female,36,White,Not Hispanic or Latino,1
+LNG137,Squamous cell carcinoma,G1,"Lung, middle lobe",Right,Peripheral,Male,37,Black or African American,Hispanic or Latino,1
+LNG138,Large cell carcinoma,G2,"Lung, upper lobe",Right,Central,Female,79,Black or African American,Not Hispanic or Latino,1
+LNG139,Squamous cell carcinoma,G3,"Lung, middle lobe",Right,Hilar,Female,36,Other,Hispanic or Latino,1
+LNG140,Small cell lung carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Male,57,Other,Not Hispanic or Latino,1
+LNG141,Large cell carcinoma,G1,"Lung, upper lobe",Left,Peripheral,Male,39,Asian,Not Hispanic or Latino,1
+LNG142,Squamous cell carcinoma,G4,Main bronchus,Right,Central,Female,73,White,Not Hispanic or Latino,0
+LNG143,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Peripheral,Female,75,White,Hispanic or Latino,1
+LNG144,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Central,Male,75,Other,Not Hispanic or Latino,1
+LNG145,Squamous cell carcinoma,G3,Main bronchus,Left,Central,Male,69,Black or African American,Not Hispanic or Latino,1
+LNG146,Large cell carcinoma,G3,Main bronchus,Right,Central,Male,36,Asian,Hispanic or Latino,0
+LNG147,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Peripheral,Male,49,Asian,Not Hispanic or Latino,0
+LNG148,Large cell carcinoma,G3,Main bronchus,Right,Central,Female,40,Asian,Hispanic or Latino,0
+LNG149,Adenocarcinoma,G1,"Lung, lower lobe",Right,Hilar,Female,75,Asian,Not Hispanic or Latino,1
+LNG150,Adenocarcinoma,G1,"Lung, middle lobe",Left,Central,Female,65,White,Not Hispanic or Latino,0
+LNG151,Small cell lung carcinoma,G4,"Lung, middle lobe",Left,Hilar,Female,81,Other,Not Hispanic or Latino,1
+LNG152,Adenocarcinoma,G3,"Lung, middle lobe",Right,Central,Female,78,Black or African American,Not Hispanic or Latino,1
+LNG153,Small cell lung carcinoma,G4,"Lung, middle lobe",Right,Hilar,Female,71,Asian,Hispanic or Latino,1
+LNG154,Small cell lung carcinoma,G2,"Lung, lower lobe",Left,Central,Male,80,Other,Hispanic or Latino,1
+LNG155,Small cell lung carcinoma,G1,"Lung, upper lobe",Right,Central,Female,81,White,Not Hispanic or Latino,0
+LNG156,Large cell carcinoma,G4,"Lung, middle lobe",Right,Hilar,Female,67,White,Hispanic or Latino,1
+LNG157,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Female,42,Other,Not Hispanic or Latino,1
+LNG158,Adenocarcinoma,G1,"Lung, middle lobe",Right,Peripheral,Male,52,Asian,Not Hispanic or Latino,1
+LNG159,Small cell lung carcinoma,G1,"Lung, upper lobe",Right,Hilar,Male,65,Other,Hispanic or Latino,0
+LNG160,Squamous cell carcinoma,G3,Main bronchus,Right,Central,Male,52,White,Not Hispanic or Latino,1
+LNG161,Adenocarcinoma,G1,"Lung, lower lobe",Left,Central,Female,78,White,Hispanic or Latino,1
+LNG162,Small cell lung carcinoma,G1,"Lung, lower lobe",Right,Hilar,Female,72,Other,Not Hispanic or Latino,1
+LNG163,Large cell carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Male,38,White,Hispanic or Latino,1
+LNG164,Large cell carcinoma,G3,Main bronchus,Left,Hilar,Male,69,Other,Not Hispanic or Latino,1
+LNG165,Adenocarcinoma,G2,Main bronchus,Left,Central,Male,55,White,Hispanic or Latino,0
+LNG166,Adenocarcinoma,G3,"Lung, middle lobe",Right,Hilar,Female,73,Asian,Hispanic or Latino,0
+LNG167,Squamous cell carcinoma,G2,"Lung, upper lobe",Left,Central,Male,61,Black or African American,Hispanic or Latino,0
+LNG168,Large cell carcinoma,G3,Main bronchus,Left,Central,Female,47,Asian,Hispanic or Latino,1
+LNG169,Squamous cell carcinoma,G3,"Lung, lower lobe",Right,Central,Female,46,Asian,Hispanic or Latino,0
+LNG170,Adenocarcinoma,G1,"Lung, middle lobe",Right,Hilar,Male,55,Black or African American,Hispanic or Latino,1
+LNG171,Small cell lung carcinoma,G4,"Lung, middle lobe",Right,Central,Female,75,Black or African American,Hispanic or Latino,1
+LNG172,Adenocarcinoma,G2,"Lung, lower lobe",Left,Hilar,Female,63,Other,Hispanic or Latino,0
+LNG173,Small cell lung carcinoma,G3,"Lung, lower lobe",Left,Central,Male,45,Black or African American,Hispanic or Latino,1
+LNG174,Squamous cell carcinoma,G3,"Lung, upper lobe",Right,Central,Male,57,Other,Hispanic or Latino,1
+LNG175,Adenocarcinoma,G1,Main bronchus,Left,Central,Male,70,White,Not Hispanic or Latino,1
+LNG176,Large cell carcinoma,G3,"Lung, lower lobe",Right,Central,Female,42,Asian,Not Hispanic or Latino,1
+LNG177,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Central,Female,59,Black or African American,Not Hispanic or Latino,1
+LNG178,Squamous cell carcinoma,G4,"Lung, upper lobe",Right,Peripheral,Female,57,White,Hispanic or Latino,1
+LNG179,Adenocarcinoma,G2,"Lung, upper lobe",Right,Peripheral,Female,57,White,Hispanic or Latino,0
+LNG180,Large cell carcinoma,G1,Main bronchus,Left,Peripheral,Female,49,Other,Not Hispanic or Latino,1
+LNG181,Small cell lung carcinoma,G3,Main bronchus,Left,Central,Female,45,Black or African American,Not Hispanic or Latino,1
+LNG182,Large cell carcinoma,G1,"Lung, middle lobe",Left,Hilar,Female,42,White,Hispanic or Latino,0
+LNG183,Squamous cell carcinoma,G4,"Lung, middle lobe",Left,Central,Female,66,Asian,Not Hispanic or Latino,0
+LNG184,Adenocarcinoma,G1,Main bronchus,Right,Hilar,Male,82,Asian,Hispanic or Latino,0
+LNG185,Squamous cell carcinoma,G3,"Lung, lower lobe",Left,Peripheral,Female,66,Asian,Not Hispanic or Latino,0
+LNG186,Large cell carcinoma,G4,"Lung, lower lobe",Right,Peripheral,Female,36,White,Hispanic or Latino,0
+LNG187,Squamous cell carcinoma,G2,"Lung, upper lobe",Left,Hilar,Female,46,Asian,Not Hispanic or Latino,0
+LNG188,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Male,47,Asian,Not Hispanic or Latino,0
+LNG189,Large cell carcinoma,G4,Main bronchus,Left,Central,Male,35,Black or African American,Hispanic or Latino,0
+LNG190,Large cell carcinoma,G2,Main bronchus,Left,Hilar,Male,70,White,Not Hispanic or Latino,0
+LNG191,Large cell carcinoma,G1,"Lung, lower lobe",Left,Hilar,Female,35,Asian,Hispanic or Latino,1
+LNG192,Large cell carcinoma,G3,"Lung, lower lobe",Left,Peripheral,Female,60,Asian,Hispanic or Latino,1
+LNG193,Small cell lung carcinoma,G1,"Lung, lower lobe",Right,Hilar,Female,63,White,Hispanic or Latino,1
+LNG194,Adenocarcinoma,G2,"Lung, upper lobe",Left,Hilar,Female,51,Other,Hispanic or Latino,0
+LNG195,Large cell carcinoma,G1,Main bronchus,Right,Peripheral,Female,47,Asian,Not Hispanic or Latino,0
+LNG196,Small cell lung carcinoma,G1,Main bronchus,Right,Peripheral,Male,59,Other,Hispanic or Latino,1
+LNG197,Squamous cell carcinoma,G4,Main bronchus,Left,Peripheral,Male,69,Other,Not Hispanic or Latino,1
+LNG198,Squamous cell carcinoma,G3,"Lung, upper lobe",Right,Central,Male,85,Asian,Hispanic or Latino,0
+LNG199,Squamous cell carcinoma,G1,Main bronchus,Right,Hilar,Female,80,Black or African American,Hispanic or Latino,1
+LNG200,Squamous cell carcinoma,G3,"Lung, upper lobe",Right,Peripheral,Female,76,Asian,Not Hispanic or Latino,1
+LNG201,Large cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,46,White,Hispanic or Latino,1
+LNG202,Adenocarcinoma,G1,"Lung, lower lobe",Left,Hilar,Female,58,Other,Hispanic or Latino,0
+LNG203,Squamous cell carcinoma,G1,"Lung, middle lobe",Left,Hilar,Male,62,White,Not Hispanic or Latino,1
+LNG204,Squamous cell carcinoma,G1,"Lung, upper lobe",Right,Peripheral,Female,50,Asian,Not Hispanic or Latino,0
+LNG205,Large cell carcinoma,G1,"Lung, lower lobe",Left,Central,Female,78,White,Hispanic or Latino,1
+LNG206,Large cell carcinoma,G3,"Lung, lower lobe",Left,Hilar,Male,71,Other,Hispanic or Latino,0
+LNG207,Adenocarcinoma,G3,"Lung, lower lobe",Right,Central,Male,49,Asian,Hispanic or Latino,1
+LNG208,Small cell lung carcinoma,G2,"Lung, upper lobe",Right,Hilar,Male,45,Asian,Hispanic or Latino,0
+LNG209,Squamous cell carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Female,69,White,Hispanic or Latino,1
+LNG210,Adenocarcinoma,G2,"Lung, upper lobe",Right,Hilar,Female,73,Black or African American,Not Hispanic or Latino,0
+LNG211,Small cell lung carcinoma,G2,"Lung, middle lobe",Right,Central,Male,60,White,Not Hispanic or Latino,1
+LNG212,Large cell carcinoma,G3,"Lung, middle lobe",Right,Peripheral,Male,71,White,Hispanic or Latino,0
+LNG213,Large cell carcinoma,G4,"Lung, lower lobe",Right,Hilar,Male,77,Asian,Not Hispanic or Latino,1
+LNG214,Small cell lung carcinoma,G3,"Lung, lower lobe",Right,Central,Male,48,Asian,Hispanic or Latino,0
+LNG215,Adenocarcinoma,G4,"Lung, upper lobe",Right,Hilar,Male,62,Other,Not Hispanic or Latino,1
+LNG216,Adenocarcinoma,G3,Main bronchus,Left,Peripheral,Female,63,Asian,Hispanic or Latino,0
+LNG217,Adenocarcinoma,G3,"Lung, lower lobe",Left,Hilar,Female,70,Black or African American,Not Hispanic or Latino,0
+LNG218,Squamous cell carcinoma,G4,"Lung, middle lobe",Right,Peripheral,Male,76,Asian,Hispanic or Latino,1
+LNG219,Large cell carcinoma,G2,Main bronchus,Right,Hilar,Male,83,White,Not Hispanic or Latino,0
+LNG220,Large cell carcinoma,G2,"Lung, lower lobe",Right,Central,Female,42,Other,Not Hispanic or Latino,1
+LNG221,Large cell carcinoma,G3,Main bronchus,Right,Central,Female,58,Other,Not Hispanic or Latino,1
+LNG222,Squamous cell carcinoma,G1,"Lung, lower lobe",Right,Central,Female,78,Black or African American,Not Hispanic or Latino,0
+LNG223,Large cell carcinoma,G2,"Lung, lower lobe",Left,Peripheral,Female,40,Other,Hispanic or Latino,1
+LNG224,Squamous cell carcinoma,G4,"Lung, upper lobe",Left,Central,Female,45,Black or African American,Not Hispanic or Latino,0
+LNG225,Large cell carcinoma,G1,Main bronchus,Left,Central,Male,77,Asian,Hispanic or Latino,0
+LNG226,Squamous cell carcinoma,G1,Main bronchus,Right,Hilar,Female,40,Black or African American,Not Hispanic or Latino,1
+LNG227,Adenocarcinoma,G3,Main bronchus,Left,Peripheral,Female,85,White,Hispanic or Latino,0
+LNG228,Small cell lung carcinoma,G3,"Lung, upper lobe",Right,Central,Male,70,Other,Hispanic or Latino,1
+LNG229,Small cell lung carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,64,Black or African American,Not Hispanic or Latino,1
+LNG230,Small cell lung carcinoma,G4,"Lung, middle lobe",Right,Hilar,Male,71,Black or African American,Hispanic or Latino,1
+LNG231,Small cell lung carcinoma,G3,"Lung, middle lobe",Left,Peripheral,Female,84,Asian,Not Hispanic or Latino,1
+LNG232,Squamous cell carcinoma,G2,Main bronchus,Left,Hilar,Male,55,Other,Not Hispanic or Latino,1
+LNG233,Small cell lung carcinoma,G2,"Lung, middle lobe",Right,Central,Female,61,Other,Hispanic or Latino,1
+LNG234,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Male,68,Other,Hispanic or Latino,1
+LNG235,Squamous cell carcinoma,G2,"Lung, lower lobe",Right,Central,Female,84,White,Hispanic or Latino,0
+LNG236,Small cell lung carcinoma,G4,Main bronchus,Left,Hilar,Male,52,White,Not Hispanic or Latino,1
+LNG237,Small cell lung carcinoma,G2,Main bronchus,Right,Hilar,Male,78,Black or African American,Hispanic or Latino,0
+LNG238,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Central,Male,53,White,Not Hispanic or Latino,0
+LNG239,Large cell carcinoma,G2,Main bronchus,Left,Central,Female,62,Other,Hispanic or Latino,1
+LNG240,Small cell lung carcinoma,G3,"Lung, lower lobe",Left,Central,Male,77,White,Not Hispanic or Latino,1
+LNG241,Large cell carcinoma,G2,"Lung, lower lobe",Left,Peripheral,Male,51,Other,Hispanic or Latino,1
+LNG242,Squamous cell carcinoma,G2,"Lung, middle lobe",Right,Peripheral,Male,39,White,Not Hispanic or Latino,1
+LNG243,Large cell carcinoma,G2,"Lung, middle lobe",Right,Peripheral,Female,68,Black or African American,Hispanic or Latino,0
+LNG244,Adenocarcinoma,G1,"Lung, upper lobe",Right,Peripheral,Male,43,Asian,Hispanic or Latino,0
+LNG245,Large cell carcinoma,G4,"Lung, lower lobe",Left,Hilar,Male,85,Asian,Hispanic or Latino,1
+LNG246,Large cell carcinoma,G2,"Lung, lower lobe",Left,Central,Female,54,Black or African American,Not Hispanic or Latino,0
+LNG247,Small cell lung carcinoma,G3,Main bronchus,Left,Central,Male,57,Black or African American,Not Hispanic or Latino,1
+LNG248,Small cell lung carcinoma,G4,"Lung, upper lobe",Right,Hilar,Female,36,White,Hispanic or Latino,0
+LNG249,Small cell lung carcinoma,G3,Main bronchus,Right,Hilar,Male,80,Asian,Hispanic or Latino,1
+LNG250,Adenocarcinoma,G1,"Lung, upper lobe",Left,Peripheral,Male,40,Black or African American,Hispanic or Latino,0
+LNG251,Squamous cell carcinoma,G2,Main bronchus,Right,Peripheral,Female,59,Black or African American,Not Hispanic or Latino,0
+LNG252,Small cell lung carcinoma,G2,"Lung, middle lobe",Left,Central,Female,60,Asian,Hispanic or Latino,0
+LNG253,Small cell lung carcinoma,G2,"Lung, upper lobe",Left,Central,Female,52,White,Not Hispanic or Latino,1
+LNG254,Adenocarcinoma,G3,"Lung, upper lobe",Left,Central,Male,80,Black or African American,Not Hispanic or Latino,0
+LNG255,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Hilar,Male,53,Asian,Hispanic or Latino,0
+LNG256,Small cell lung carcinoma,G4,Main bronchus,Right,Central,Female,73,White,Not Hispanic or Latino,1
+LNG257,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Hilar,Female,67,Asian,Hispanic or Latino,0
+LNG258,Large cell carcinoma,G2,Main bronchus,Left,Peripheral,Male,81,Black or African American,Hispanic or Latino,1
+LNG259,Small cell lung carcinoma,G4,"Lung, middle lobe",Right,Peripheral,Male,63,Other,Not Hispanic or Latino,0
+LNG260,Squamous cell carcinoma,G1,"Lung, middle lobe",Left,Peripheral,Female,85,Black or African American,Hispanic or Latino,0
+LNG261,Large cell carcinoma,G3,"Lung, upper lobe",Right,Peripheral,Female,75,Black or African American,Not Hispanic or Latino,0
+LNG262,Large cell carcinoma,G1,"Lung, lower lobe",Left,Central,Female,81,Asian,Hispanic or Latino,0
+LNG263,Adenocarcinoma,G2,"Lung, middle lobe",Left,Peripheral,Male,65,Black or African American,Not Hispanic or Latino,1
+LNG264,Small cell lung carcinoma,G2,Main bronchus,Left,Central,Female,73,Asian,Hispanic or Latino,0
+LNG265,Squamous cell carcinoma,G4,"Lung, upper lobe",Right,Central,Male,60,Other,Not Hispanic or Latino,1
+LNG266,Squamous cell carcinoma,G2,"Lung, middle lobe",Left,Hilar,Female,70,Other,Hispanic or Latino,0
+LNG267,Squamous cell carcinoma,G1,"Lung, middle lobe",Left,Hilar,Male,46,White,Not Hispanic or Latino,0
+LNG268,Large cell carcinoma,G2,"Lung, lower lobe",Left,Hilar,Male,82,White,Not Hispanic or Latino,1
+LNG269,Squamous cell carcinoma,G1,"Lung, middle lobe",Right,Hilar,Female,43,Asian,Hispanic or Latino,1
+LNG270,Squamous cell carcinoma,G2,Main bronchus,Right,Central,Female,55,Asian,Not Hispanic or Latino,1
+LNG271,Small cell lung carcinoma,G1,"Lung, lower lobe",Left,Peripheral,Female,63,White,Not Hispanic or Latino,1
+LNG272,Adenocarcinoma,G1,"Lung, middle lobe",Left,Central,Female,47,Asian,Hispanic or Latino,0
+LNG273,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Hilar,Male,36,Asian,Not Hispanic or Latino,1
+LNG274,Adenocarcinoma,G1,"Lung, lower lobe",Right,Central,Male,53,White,Hispanic or Latino,1
+LNG275,Large cell carcinoma,G3,Main bronchus,Right,Peripheral,Female,75,Other,Hispanic or Latino,1
+LNG276,Large cell carcinoma,G3,"Lung, upper lobe",Left,Central,Female,70,Other,Hispanic or Latino,1
+LNG277,Large cell carcinoma,G1,"Lung, upper lobe",Right,Peripheral,Female,51,Asian,Not Hispanic or Latino,0
+LNG278,Large cell carcinoma,G2,Main bronchus,Right,Hilar,Male,61,Black or African American,Not Hispanic or Latino,0
+LNG279,Squamous cell carcinoma,G2,"Lung, middle lobe",Right,Peripheral,Male,70,White,Hispanic or Latino,1
+LNG280,Squamous cell carcinoma,G3,"Lung, lower lobe",Left,Peripheral,Male,41,Black or African American,Not Hispanic or Latino,1
+LNG281,Large cell carcinoma,G4,"Lung, lower lobe",Right,Peripheral,Male,77,White,Not Hispanic or Latino,0
+LNG282,Adenocarcinoma,G1,"Lung, upper lobe",Left,Peripheral,Male,49,Other,Not Hispanic or Latino,0
+LNG283,Squamous cell carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Male,47,Other,Hispanic or Latino,0
+LNG284,Squamous cell carcinoma,G2,"Lung, upper lobe",Right,Hilar,Male,40,White,Hispanic or Latino,0
+LNG285,Adenocarcinoma,G2,"Lung, upper lobe",Right,Central,Male,42,Asian,Hispanic or Latino,0
+LNG286,Large cell carcinoma,G1,Main bronchus,Left,Hilar,Female,46,Asian,Hispanic or Latino,0
+LNG287,Adenocarcinoma,G3,Main bronchus,Right,Hilar,Female,61,Asian,Not Hispanic or Latino,0
+LNG288,Small cell lung carcinoma,G2,"Lung, upper lobe",Right,Peripheral,Male,40,Black or African American,Not Hispanic or Latino,0
+LNG289,Small cell lung carcinoma,G2,"Lung, lower lobe",Left,Hilar,Male,61,Other,Not Hispanic or Latino,0
+LNG290,Small cell lung carcinoma,G4,"Lung, upper lobe",Left,Hilar,Male,38,Other,Hispanic or Latino,0
+LNG291,Squamous cell carcinoma,G4,"Lung, upper lobe",Left,Hilar,Female,67,Asian,Not Hispanic or Latino,1
+LNG292,Adenocarcinoma,G3,"Lung, middle lobe",Left,Hilar,Female,39,Asian,Not Hispanic or Latino,0
+LNG293,Adenocarcinoma,G2,"Lung, upper lobe",Left,Peripheral,Female,55,White,Hispanic or Latino,0
+LNG294,Small cell lung carcinoma,G1,"Lung, upper lobe",Left,Peripheral,Female,84,Other,Not Hispanic or Latino,0
+LNG295,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Hilar,Female,77,Other,Not Hispanic or Latino,0
+LNG296,Adenocarcinoma,G1,"Lung, upper lobe",Right,Central,Male,84,White,Hispanic or Latino,0
+LNG297,Squamous cell carcinoma,G3,"Lung, upper lobe",Left,Hilar,Female,64,Other,Hispanic or Latino,0
+LNG298,Adenocarcinoma,G3,Main bronchus,Left,Hilar,Female,75,Black or African American,Hispanic or Latino,1
+LNG299,Large cell carcinoma,G2,"Lung, lower lobe",Right,Peripheral,Male,66,White,Not Hispanic or Latino,0
+LNG300,Squamous cell carcinoma,G2,Main bronchus,Left,Peripheral,Female,64,Black or African American,Hispanic or Latino,0
+LNG301,Adenocarcinoma,G3,"Lung, lower lobe",Left,Hilar,Female,64,Asian,Hispanic or Latino,0
+LNG302,Adenocarcinoma,G4,"Lung, upper lobe",Left,Peripheral,Male,70,Asian,Not Hispanic or Latino,0
+LNG303,Adenocarcinoma,G4,"Lung, lower lobe",Right,Peripheral,Male,36,Other,Hispanic or Latino,0
+LNG304,Squamous cell carcinoma,G2,"Lung, upper lobe",Right,Hilar,Female,59,Asian,Hispanic or Latino,0
+LNG305,Adenocarcinoma,G1,"Lung, upper lobe",Left,Central,Female,51,Asian,Not Hispanic or Latino,0
+LNG306,Adenocarcinoma,G3,"Lung, lower lobe",Right,Peripheral,Male,75,Asian,Not Hispanic or Latino,0
+LNG307,Large cell carcinoma,G2,"Lung, middle lobe",Left,Peripheral,Male,42,Black or African American,Hispanic or Latino,0
+LNG308,Large cell carcinoma,G2,Main bronchus,Left,Hilar,Male,47,Other,Not Hispanic or Latino,1
+LNG309,Large cell carcinoma,G3,"Lung, middle lobe",Left,Hilar,Female,79,Asian,Hispanic or Latino,1
+LNG310,Large cell carcinoma,G3,Main bronchus,Right,Central,Male,64,Asian,Not Hispanic or Latino,1
+LNG311,Adenocarcinoma,G1,"Lung, middle lobe",Left,Peripheral,Male,77,Other,Not Hispanic or Latino,0
+LNG312,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Male,46,Black or African American,Not Hispanic or Latino,0
+LNG313,Adenocarcinoma,G3,Main bronchus,Left,Hilar,Female,50,White,Not Hispanic or Latino,0
+LNG314,Large cell carcinoma,G2,Main bronchus,Left,Hilar,Male,55,Black or African American,Not Hispanic or Latino,1
+LNG315,Squamous cell carcinoma,G4,"Lung, middle lobe",Left,Hilar,Male,81,Other,Not Hispanic or Latino,1
+LNG316,Small cell lung carcinoma,G4,"Lung, upper lobe",Left,Hilar,Female,62,Asian,Not Hispanic or Latino,1
+LNG317,Squamous cell carcinoma,G1,"Lung, middle lobe",Left,Central,Female,67,Black or African American,Not Hispanic or Latino,1
+LNG318,Adenocarcinoma,G3,"Lung, upper lobe",Left,Hilar,Female,60,Other,Hispanic or Latino,0
+LNG319,Adenocarcinoma,G2,"Lung, upper lobe",Left,Central,Female,64,Black or African American,Not Hispanic or Latino,0
+LNG320,Small cell lung carcinoma,G4,Main bronchus,Right,Hilar,Male,49,Asian,Hispanic or Latino,1
+LNG321,Large cell carcinoma,G3,"Lung, middle lobe",Left,Central,Male,64,Other,Not Hispanic or Latino,0
+LNG322,Adenocarcinoma,G3,"Lung, middle lobe",Right,Central,Male,47,Other,Not Hispanic or Latino,0
+LNG323,Squamous cell carcinoma,G2,"Lung, upper lobe",Right,Central,Male,67,Asian,Hispanic or Latino,0
+LNG324,Squamous cell carcinoma,G2,"Lung, lower lobe",Left,Peripheral,Female,66,Asian,Hispanic or Latino,1
+LNG325,Large cell carcinoma,G1,"Lung, upper lobe",Right,Peripheral,Male,61,White,Not Hispanic or Latino,0
+LNG326,Large cell carcinoma,G4,"Lung, upper lobe",Right,Central,Female,47,White,Hispanic or Latino,0
+LNG327,Small cell lung carcinoma,G2,"Lung, upper lobe",Left,Peripheral,Male,75,White,Hispanic or Latino,0
+LNG328,Small cell lung carcinoma,G2,"Lung, middle lobe",Right,Hilar,Female,72,Asian,Hispanic or Latino,0
+LNG329,Squamous cell carcinoma,G1,Main bronchus,Left,Central,Female,73,Asian,Not Hispanic or Latino,1
+LNG330,Large cell carcinoma,G2,Main bronchus,Right,Central,Male,64,Asian,Hispanic or Latino,1
+LNG331,Large cell carcinoma,G1,Main bronchus,Left,Peripheral,Female,83,White,Not Hispanic or Latino,0
+LNG332,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Central,Male,71,White,Not Hispanic or Latino,0
+LNG333,Adenocarcinoma,G1,Main bronchus,Left,Hilar,Female,67,Asian,Not Hispanic or Latino,1
+LNG334,Small cell lung carcinoma,G3,"Lung, lower lobe",Left,Hilar,Male,65,Asian,Not Hispanic or Latino,1
+LNG335,Large cell carcinoma,G3,Main bronchus,Left,Central,Male,75,Asian,Hispanic or Latino,0
+LNG336,Small cell lung carcinoma,G4,"Lung, upper lobe",Left,Hilar,Male,47,Asian,Not Hispanic or Latino,1
+LNG337,Adenocarcinoma,G2,Main bronchus,Right,Hilar,Male,62,Other,Hispanic or Latino,1
+LNG338,Adenocarcinoma,G2,"Lung, lower lobe",Left,Central,Female,83,Asian,Hispanic or Latino,1
+LNG339,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Peripheral,Male,60,Asian,Hispanic or Latino,0
+LNG340,Adenocarcinoma,G3,"Lung, middle lobe",Left,Central,Female,54,Black or African American,Not Hispanic or Latino,1
+LNG341,Adenocarcinoma,G4,"Lung, middle lobe",Left,Central,Female,53,Asian,Hispanic or Latino,0
+LNG342,Adenocarcinoma,G1,Main bronchus,Right,Peripheral,Male,77,Black or African American,Not Hispanic or Latino,1
+LNG343,Squamous cell carcinoma,G1,Main bronchus,Left,Hilar,Female,65,White,Hispanic or Latino,1
+LNG344,Small cell lung carcinoma,G4,Main bronchus,Left,Peripheral,Male,79,Other,Hispanic or Latino,0
+LNG345,Small cell lung carcinoma,G1,"Lung, lower lobe",Left,Central,Male,84,White,Not Hispanic or Latino,1
+LNG346,Adenocarcinoma,G1,Main bronchus,Right,Central,Male,79,Other,Not Hispanic or Latino,1
+LNG347,Adenocarcinoma,G2,"Lung, lower lobe",Left,Hilar,Male,40,Asian,Hispanic or Latino,0
+LNG348,Adenocarcinoma,G4,"Lung, upper lobe",Right,Central,Female,81,Asian,Not Hispanic or Latino,1
+LNG349,Small cell lung carcinoma,G1,"Lung, lower lobe",Left,Central,Female,50,White,Hispanic or Latino,0
+LNG350,Adenocarcinoma,G3,"Lung, middle lobe",Left,Peripheral,Female,55,White,Not Hispanic or Latino,0
+LNG351,Squamous cell carcinoma,G3,"Lung, upper lobe",Left,Hilar,Male,42,Asian,Not Hispanic or Latino,0
+LNG352,Squamous cell carcinoma,G2,"Lung, upper lobe",Right,Hilar,Male,69,Other,Hispanic or Latino,1
+LNG353,Large cell carcinoma,G3,"Lung, lower lobe",Right,Hilar,Female,82,Asian,Not Hispanic or Latino,0
+LNG354,Large cell carcinoma,G4,"Lung, lower lobe",Left,Hilar,Female,72,White,Hispanic or Latino,0
+LNG355,Squamous cell carcinoma,G3,"Lung, middle lobe",Left,Peripheral,Male,52,Asian,Hispanic or Latino,1
+LNG356,Adenocarcinoma,G4,"Lung, lower lobe",Right,Central,Male,50,Asian,Not Hispanic or Latino,1
+LNG357,Adenocarcinoma,G2,Main bronchus,Left,Hilar,Male,57,Other,Hispanic or Latino,1
+LNG358,Squamous cell carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Female,59,White,Hispanic or Latino,1
+LNG359,Adenocarcinoma,G4,Main bronchus,Left,Peripheral,Female,45,Asian,Hispanic or Latino,0
+LNG360,Squamous cell carcinoma,G2,"Lung, middle lobe",Right,Hilar,Male,57,White,Hispanic or Latino,0
+LNG361,Squamous cell carcinoma,G1,"Lung, middle lobe",Right,Hilar,Female,47,Other,Hispanic or Latino,1
+LNG362,Large cell carcinoma,G1,"Lung, upper lobe",Left,Peripheral,Female,54,Asian,Hispanic or Latino,1
+LNG363,Large cell carcinoma,G1,"Lung, upper lobe",Left,Peripheral,Female,36,Asian,Hispanic or Latino,0
+LNG364,Large cell carcinoma,G2,"Lung, middle lobe",Right,Peripheral,Female,59,Black or African American,Not Hispanic or Latino,1
+LNG365,Adenocarcinoma,G2,"Lung, middle lobe",Right,Central,Female,39,Black or African American,Hispanic or Latino,1
+LNG366,Squamous cell carcinoma,G4,Main bronchus,Left,Hilar,Male,47,White,Not Hispanic or Latino,1
+LNG367,Squamous cell carcinoma,G1,"Lung, upper lobe",Right,Peripheral,Male,85,Black or African American,Hispanic or Latino,1
+LNG368,Squamous cell carcinoma,G2,"Lung, upper lobe",Left,Central,Female,38,White,Hispanic or Latino,0
+LNG369,Small cell lung carcinoma,G4,Main bronchus,Left,Central,Female,61,Other,Not Hispanic or Latino,1
+LNG370,Small cell lung carcinoma,G2,Main bronchus,Left,Hilar,Male,57,Asian,Not Hispanic or Latino,1
+LNG371,Small cell lung carcinoma,G1,"Lung, lower lobe",Right,Central,Female,45,Other,Not Hispanic or Latino,1
+LNG372,Large cell carcinoma,G3,"Lung, middle lobe",Left,Central,Female,59,White,Not Hispanic or Latino,1
+LNG373,Adenocarcinoma,G1,"Lung, lower lobe",Left,Peripheral,Male,35,Black or African American,Hispanic or Latino,0
+LNG374,Adenocarcinoma,G3,"Lung, lower lobe",Right,Peripheral,Female,64,White,Hispanic or Latino,0
+LNG375,Small cell lung carcinoma,G2,"Lung, middle lobe",Right,Peripheral,Male,56,Black or African American,Hispanic or Latino,0
+LNG376,Squamous cell carcinoma,G4,"Lung, middle lobe",Right,Central,Female,54,Other,Hispanic or Latino,0
+LNG377,Small cell lung carcinoma,G1,"Lung, lower lobe",Right,Central,Male,70,White,Not Hispanic or Latino,0
+LNG378,Large cell carcinoma,G2,"Lung, lower lobe",Right,Hilar,Male,74,White,Hispanic or Latino,1
+LNG379,Small cell lung carcinoma,G1,"Lung, middle lobe",Right,Hilar,Female,73,Other,Not Hispanic or Latino,1
+LNG380,Adenocarcinoma,G3,"Lung, upper lobe",Left,Central,Male,77,Asian,Not Hispanic or Latino,0
+LNG381,Small cell lung carcinoma,G1,"Lung, lower lobe",Right,Central,Male,71,White,Hispanic or Latino,0
+LNG382,Adenocarcinoma,G3,"Lung, upper lobe",Right,Hilar,Male,73,Other,Hispanic or Latino,1
+LNG383,Small cell lung carcinoma,G1,Main bronchus,Left,Central,Female,69,White,Not Hispanic or Latino,0
+LNG384,Large cell carcinoma,G4,"Lung, upper lobe",Left,Peripheral,Female,80,Black or African American,Not Hispanic or Latino,1
+LNG385,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Hilar,Male,72,Black or African American,Hispanic or Latino,0
+LNG386,Adenocarcinoma,G1,"Lung, middle lobe",Left,Peripheral,Male,60,Other,Not Hispanic or Latino,0
+LNG387,Squamous cell carcinoma,G3,Main bronchus,Left,Hilar,Female,57,Asian,Not Hispanic or Latino,1
+LNG388,Adenocarcinoma,G2,"Lung, upper lobe",Right,Peripheral,Female,47,Asian,Hispanic or Latino,1
+LNG389,Large cell carcinoma,G3,Main bronchus,Right,Hilar,Male,79,Black or African American,Hispanic or Latino,1
+LNG390,Large cell carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Female,56,Other,Hispanic or Latino,1
+LNG391,Adenocarcinoma,G1,"Lung, middle lobe",Left,Central,Female,57,Asian,Not Hispanic or Latino,0
+LNG392,Adenocarcinoma,G1,"Lung, upper lobe",Left,Hilar,Male,51,Other,Hispanic or Latino,1
+LNG393,Large cell carcinoma,G2,"Lung, middle lobe",Right,Peripheral,Female,47,Other,Not Hispanic or Latino,1
+LNG394,Adenocarcinoma,G4,Main bronchus,Left,Central,Male,53,Black or African American,Not Hispanic or Latino,0
+LNG395,Small cell lung carcinoma,G3,Main bronchus,Right,Hilar,Male,43,White,Hispanic or Latino,0
+LNG396,Large cell carcinoma,G1,"Lung, lower lobe",Right,Peripheral,Male,44,Black or African American,Hispanic or Latino,1
+LNG397,Adenocarcinoma,G3,"Lung, upper lobe",Right,Central,Male,72,Other,Hispanic or Latino,1
+LNG398,Squamous cell carcinoma,G1,"Lung, middle lobe",Left,Peripheral,Female,79,White,Not Hispanic or Latino,1
+LNG399,Adenocarcinoma,G3,"Lung, middle lobe",Right,Hilar,Male,70,Asian,Not Hispanic or Latino,0
+LNG400,Large cell carcinoma,G3,"Lung, middle lobe",Right,Central,Female,69,Asian,Not Hispanic or Latino,1
+LNG401,Adenocarcinoma,G1,"Lung, upper lobe",Right,Hilar,Female,79,Black or African American,Not Hispanic or Latino,1
+LNG402,Large cell carcinoma,G1,"Lung, lower lobe",Left,Central,Female,41,Other,Hispanic or Latino,1
+LNG403,Small cell lung carcinoma,G1,"Lung, middle lobe",Right,Hilar,Female,53,Black or African American,Not Hispanic or Latino,0
+LNG404,Squamous cell carcinoma,G2,"Lung, upper lobe",Left,Central,Male,53,Other,Hispanic or Latino,1
+LNG405,Large cell carcinoma,G2,"Lung, upper lobe",Left,Central,Female,84,Asian,Hispanic or Latino,0
+LNG406,Large cell carcinoma,G2,"Lung, middle lobe",Left,Central,Female,47,Black or African American,Hispanic or Latino,0
+LNG407,Adenocarcinoma,G1,"Lung, middle lobe",Left,Peripheral,Male,47,Asian,Hispanic or Latino,1
+LNG408,Small cell lung carcinoma,G3,"Lung, lower lobe",Right,Hilar,Female,39,Black or African American,Hispanic or Latino,1
+LNG409,Large cell carcinoma,G2,Main bronchus,Left,Hilar,Male,58,Black or African American,Not Hispanic or Latino,1
+LNG410,Large cell carcinoma,G1,"Lung, lower lobe",Right,Central,Female,64,White,Hispanic or Latino,0
+LNG411,Small cell lung carcinoma,G4,"Lung, upper lobe",Left,Hilar,Male,49,Asian,Hispanic or Latino,1
+LNG412,Large cell carcinoma,G4,Main bronchus,Right,Hilar,Male,61,White,Not Hispanic or Latino,1
+LNG413,Squamous cell carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Male,42,White,Not Hispanic or Latino,0
+LNG414,Small cell lung carcinoma,G1,Main bronchus,Right,Peripheral,Male,70,Other,Hispanic or Latino,1
+LNG415,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Hilar,Male,85,White,Hispanic or Latino,0
+LNG416,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Hilar,Male,73,Other,Hispanic or Latino,0
+LNG417,Large cell carcinoma,G4,"Lung, upper lobe",Right,Peripheral,Female,53,Other,Not Hispanic or Latino,1
+LNG418,Large cell carcinoma,G1,"Lung, upper lobe",Right,Hilar,Female,78,Black or African American,Not Hispanic or Latino,1
+LNG419,Adenocarcinoma,G3,"Lung, upper lobe",Left,Hilar,Female,85,Black or African American,Hispanic or Latino,1
+LNG420,Adenocarcinoma,G3,"Lung, middle lobe",Right,Hilar,Female,70,Black or African American,Not Hispanic or Latino,0
+LNG421,Large cell carcinoma,G3,"Lung, middle lobe",Left,Peripheral,Male,82,Asian,Not Hispanic or Latino,0
+LNG422,Squamous cell carcinoma,G4,Main bronchus,Right,Peripheral,Male,45,Black or African American,Hispanic or Latino,0
+LNG423,Small cell lung carcinoma,G4,"Lung, upper lobe",Left,Central,Female,69,Black or African American,Hispanic or Latino,1
+LNG424,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Peripheral,Female,67,White,Hispanic or Latino,1
+LNG425,Small cell lung carcinoma,G4,"Lung, middle lobe",Left,Hilar,Male,53,Black or African American,Hispanic or Latino,0
+LNG426,Squamous cell carcinoma,G4,Main bronchus,Right,Hilar,Male,84,Black or African American,Not Hispanic or Latino,0
+LNG427,Adenocarcinoma,G3,Main bronchus,Left,Hilar,Female,73,Asian,Not Hispanic or Latino,1
+LNG428,Squamous cell carcinoma,G3,"Lung, upper lobe",Left,Central,Male,54,Asian,Hispanic or Latino,0
+LNG429,Large cell carcinoma,G2,Main bronchus,Right,Central,Male,35,Asian,Hispanic or Latino,1
+LNG430,Small cell lung carcinoma,G3,"Lung, lower lobe",Left,Peripheral,Male,79,Other,Hispanic or Latino,0
+LNG431,Small cell lung carcinoma,G3,"Lung, lower lobe",Right,Hilar,Female,70,Asian,Hispanic or Latino,0
+LNG432,Squamous cell carcinoma,G3,Main bronchus,Left,Peripheral,Female,46,Other,Not Hispanic or Latino,1
+LNG433,Large cell carcinoma,G2,"Lung, lower lobe",Left,Central,Male,79,White,Not Hispanic or Latino,1
+LNG434,Squamous cell carcinoma,G3,Main bronchus,Right,Peripheral,Female,43,Black or African American,Hispanic or Latino,0
+LNG435,Small cell lung carcinoma,G4,"Lung, middle lobe",Right,Peripheral,Male,52,Other,Hispanic or Latino,1
+LNG436,Adenocarcinoma,G4,"Lung, middle lobe",Left,Peripheral,Male,58,Black or African American,Hispanic or Latino,1
+LNG437,Adenocarcinoma,G2,"Lung, middle lobe",Right,Peripheral,Female,49,Other,Not Hispanic or Latino,1
+LNG438,Squamous cell carcinoma,G1,Main bronchus,Right,Peripheral,Male,54,Asian,Hispanic or Latino,0
+LNG439,Adenocarcinoma,G1,"Lung, lower lobe",Right,Central,Male,61,Asian,Not Hispanic or Latino,1
+LNG440,Adenocarcinoma,G1,"Lung, upper lobe",Left,Central,Female,83,Black or African American,Hispanic or Latino,0
+LNG441,Squamous cell carcinoma,G4,"Lung, middle lobe",Left,Central,Male,44,Other,Not Hispanic or Latino,0
+LNG442,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Hilar,Female,70,Black or African American,Hispanic or Latino,1
+LNG443,Large cell carcinoma,G2,Main bronchus,Right,Central,Male,85,White,Not Hispanic or Latino,0
+LNG444,Large cell carcinoma,G2,"Lung, lower lobe",Right,Hilar,Male,64,Other,Hispanic or Latino,1
+LNG445,Large cell carcinoma,G2,"Lung, upper lobe",Left,Central,Female,79,Asian,Hispanic or Latino,0
+LNG446,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Hilar,Female,49,Other,Hispanic or Latino,1
+LNG447,Small cell lung carcinoma,G2,"Lung, upper lobe",Left,Hilar,Female,75,Black or African American,Not Hispanic or Latino,1
+LNG448,Large cell carcinoma,G4,"Lung, lower lobe",Right,Central,Female,42,Asian,Not Hispanic or Latino,1
+LNG449,Small cell lung carcinoma,G4,Main bronchus,Left,Peripheral,Male,72,White,Not Hispanic or Latino,1
+LNG450,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Hilar,Female,49,White,Not Hispanic or Latino,1
+LNG451,Adenocarcinoma,G2,"Lung, middle lobe",Left,Hilar,Male,55,Asian,Not Hispanic or Latino,1
+LNG452,Squamous cell carcinoma,G3,"Lung, middle lobe",Left,Hilar,Female,80,Other,Hispanic or Latino,0
+LNG453,Adenocarcinoma,G4,"Lung, lower lobe",Left,Hilar,Female,61,Asian,Not Hispanic or Latino,0
+LNG454,Large cell carcinoma,G4,"Lung, upper lobe",Left,Hilar,Female,76,Black or African American,Not Hispanic or Latino,0
+LNG455,Adenocarcinoma,G4,Main bronchus,Right,Peripheral,Female,54,White,Hispanic or Latino,0
+LNG456,Small cell lung carcinoma,G4,"Lung, middle lobe",Right,Central,Male,65,White,Not Hispanic or Latino,1
+LNG457,Small cell lung carcinoma,G3,Main bronchus,Right,Central,Female,74,Asian,Not Hispanic or Latino,1
+LNG458,Adenocarcinoma,G2,"Lung, middle lobe",Right,Central,Male,41,Asian,Not Hispanic or Latino,0
+LNG459,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Hilar,Male,83,Black or African American,Hispanic or Latino,0
+LNG460,Small cell lung carcinoma,G2,"Lung, lower lobe",Left,Hilar,Female,54,White,Not Hispanic or Latino,0
+LNG461,Squamous cell carcinoma,G4,"Lung, upper lobe",Left,Central,Male,74,Black or African American,Hispanic or Latino,1
+LNG462,Small cell lung carcinoma,G1,"Lung, upper lobe",Left,Peripheral,Male,35,Black or African American,Hispanic or Latino,1
+LNG463,Adenocarcinoma,G3,Main bronchus,Right,Hilar,Male,71,White,Hispanic or Latino,0
+LNG464,Small cell lung carcinoma,G2,"Lung, upper lobe",Left,Hilar,Male,70,Asian,Not Hispanic or Latino,0
+LNG465,Adenocarcinoma,G1,"Lung, lower lobe",Right,Central,Female,48,Black or African American,Not Hispanic or Latino,0
+LNG466,Squamous cell carcinoma,G2,"Lung, upper lobe",Left,Hilar,Male,44,White,Not Hispanic or Latino,1
+LNG467,Adenocarcinoma,G4,"Lung, lower lobe",Left,Peripheral,Male,52,Black or African American,Hispanic or Latino,0
+LNG468,Squamous cell carcinoma,G3,"Lung, middle lobe",Right,Hilar,Female,62,Asian,Not Hispanic or Latino,1
+LNG469,Squamous cell carcinoma,G2,Main bronchus,Left,Peripheral,Male,72,Black or African American,Hispanic or Latino,0
+LNG470,Large cell carcinoma,G1,Main bronchus,Right,Peripheral,Male,57,White,Not Hispanic or Latino,1
+LNG471,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Central,Male,74,White,Hispanic or Latino,1
+LNG472,Small cell lung carcinoma,G2,"Lung, upper lobe",Left,Peripheral,Female,43,Other,Not Hispanic or Latino,0
+LNG473,Large cell carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Female,74,Other,Not Hispanic or Latino,1
+LNG474,Squamous cell carcinoma,G4,"Lung, upper lobe",Left,Peripheral,Male,54,Black or African American,Not Hispanic or Latino,0
+LNG475,Adenocarcinoma,G1,"Lung, middle lobe",Left,Peripheral,Female,48,Other,Hispanic or Latino,1
+LNG476,Small cell lung carcinoma,G1,Main bronchus,Left,Hilar,Female,85,Asian,Hispanic or Latino,0
+LNG477,Adenocarcinoma,G2,"Lung, lower lobe",Right,Central,Male,53,Other,Hispanic or Latino,0
+LNG478,Large cell carcinoma,G4,Main bronchus,Right,Central,Female,43,Other,Hispanic or Latino,1
+LNG479,Adenocarcinoma,G2,Main bronchus,Right,Central,Female,52,Asian,Hispanic or Latino,1
+LNG480,Small cell lung carcinoma,G2,Main bronchus,Left,Peripheral,Male,45,Asian,Not Hispanic or Latino,0
+LNG481,Adenocarcinoma,G4,"Lung, middle lobe",Right,Hilar,Male,84,Asian,Not Hispanic or Latino,1
+LNG482,Small cell lung carcinoma,G2,Main bronchus,Left,Peripheral,Female,67,Other,Not Hispanic or Latino,1
+LNG483,Adenocarcinoma,G1,"Lung, middle lobe",Left,Peripheral,Male,41,Asian,Hispanic or Latino,0
+LNG484,Adenocarcinoma,G1,Main bronchus,Left,Peripheral,Female,35,Other,Not Hispanic or Latino,1
+LNG485,Small cell lung carcinoma,G3,"Lung, lower lobe",Left,Hilar,Male,36,Other,Not Hispanic or Latino,0
+LNG486,Large cell carcinoma,G4,"Lung, lower lobe",Right,Peripheral,Female,81,White,Not Hispanic or Latino,0
+LNG487,Squamous cell carcinoma,G1,"Lung, middle lobe",Right,Central,Female,61,White,Hispanic or Latino,0
+LNG488,Adenocarcinoma,G2,"Lung, middle lobe",Left,Hilar,Female,53,Other,Not Hispanic or Latino,0
+LNG489,Squamous cell carcinoma,G3,"Lung, lower lobe",Right,Central,Female,38,Black or African American,Hispanic or Latino,1
+LNG490,Small cell lung carcinoma,G3,"Lung, lower lobe",Left,Central,Female,43,Asian,Not Hispanic or Latino,1
+LNG491,Squamous cell carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Male,62,Other,Not Hispanic or Latino,1
+LNG492,Squamous cell carcinoma,G3,"Lung, lower lobe",Right,Central,Female,36,Other,Not Hispanic or Latino,0
+LNG493,Small cell lung carcinoma,G4,Main bronchus,Right,Peripheral,Male,74,White,Hispanic or Latino,1
+LNG494,Small cell lung carcinoma,G4,Main bronchus,Right,Peripheral,Female,58,Asian,Not Hispanic or Latino,1
+LNG495,Squamous cell carcinoma,G1,Main bronchus,Left,Hilar,Female,35,Asian,Not Hispanic or Latino,0
+LNG496,Large cell carcinoma,G4,Main bronchus,Left,Peripheral,Male,44,Other,Not Hispanic or Latino,0
+LNG497,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Male,76,Black or African American,Not Hispanic or Latino,0
+LNG498,Adenocarcinoma,G4,Main bronchus,Left,Peripheral,Female,68,White,Not Hispanic or Latino,1
+LNG499,Small cell lung carcinoma,G1,Main bronchus,Right,Peripheral,Male,62,White,Not Hispanic or Latino,0
+LNG500,Squamous cell carcinoma,G3,"Lung, lower lobe",Right,Hilar,Female,50,Asian,Hispanic or Latino,0
+LNG501,Small cell lung carcinoma,G4,"Lung, middle lobe",Right,Hilar,Male,55,Asian,Not Hispanic or Latino,1
+LNG502,Large cell carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Female,64,Black or African American,Not Hispanic or Latino,1
+LNG503,Squamous cell carcinoma,G1,"Lung, upper lobe",Left,Central,Female,73,Black or African American,Not Hispanic or Latino,0
+LNG504,Large cell carcinoma,G1,"Lung, lower lobe",Left,Central,Female,72,White,Hispanic or Latino,1
+LNG505,Squamous cell carcinoma,G3,"Lung, lower lobe",Right,Peripheral,Female,71,White,Not Hispanic or Latino,0
+LNG506,Large cell carcinoma,G3,Main bronchus,Right,Hilar,Female,46,Other,Hispanic or Latino,1
+LNG507,Large cell carcinoma,G1,"Lung, upper lobe",Right,Central,Male,52,White,Hispanic or Latino,1
+LNG508,Adenocarcinoma,G3,Main bronchus,Left,Central,Male,70,Black or African American,Hispanic or Latino,1
+LNG509,Small cell lung carcinoma,G3,"Lung, upper lobe",Right,Peripheral,Male,63,Black or African American,Not Hispanic or Latino,0
+LNG510,Squamous cell carcinoma,G4,"Lung, upper lobe",Left,Peripheral,Male,40,Asian,Hispanic or Latino,0
+LNG511,Squamous cell carcinoma,G1,"Lung, middle lobe",Right,Hilar,Male,45,Other,Hispanic or Latino,1
+LNG512,Large cell carcinoma,G3,Main bronchus,Left,Hilar,Female,55,Black or African American,Hispanic or Latino,1
+LNG513,Large cell carcinoma,G2,"Lung, middle lobe",Left,Hilar,Male,57,Black or African American,Hispanic or Latino,1
+LNG514,Large cell carcinoma,G3,"Lung, lower lobe",Left,Hilar,Female,81,White,Not Hispanic or Latino,0
+LNG515,Large cell carcinoma,G2,"Lung, upper lobe",Right,Central,Male,85,Other,Not Hispanic or Latino,0
+LNG516,Small cell lung carcinoma,G1,Main bronchus,Left,Central,Male,65,Other,Hispanic or Latino,0
+LNG517,Adenocarcinoma,G3,"Lung, upper lobe",Left,Hilar,Male,67,Black or African American,Hispanic or Latino,1
+LNG518,Squamous cell carcinoma,G1,Main bronchus,Left,Peripheral,Female,78,Black or African American,Hispanic or Latino,0
+LNG519,Adenocarcinoma,G1,Main bronchus,Right,Peripheral,Female,85,White,Not Hispanic or Latino,1
+LNG520,Small cell lung carcinoma,G2,Main bronchus,Left,Peripheral,Female,84,Other,Hispanic or Latino,0
+LNG521,Adenocarcinoma,G2,"Lung, middle lobe",Left,Peripheral,Male,35,White,Not Hispanic or Latino,0
+LNG522,Squamous cell carcinoma,G3,Main bronchus,Right,Peripheral,Male,61,White,Hispanic or Latino,1
+LNG523,Squamous cell carcinoma,G2,"Lung, middle lobe",Left,Central,Female,58,Black or African American,Not Hispanic or Latino,1
+LNG524,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Male,85,White,Hispanic or Latino,0
+LNG525,Adenocarcinoma,G1,"Lung, upper lobe",Left,Peripheral,Male,41,Asian,Hispanic or Latino,1
+LNG526,Large cell carcinoma,G4,Main bronchus,Left,Peripheral,Male,47,White,Not Hispanic or Latino,1
+LNG527,Large cell carcinoma,G1,"Lung, upper lobe",Right,Hilar,Female,79,Black or African American,Hispanic or Latino,1
+LNG528,Small cell lung carcinoma,G4,"Lung, lower lobe",Right,Central,Male,66,White,Not Hispanic or Latino,1
+LNG529,Adenocarcinoma,G2,"Lung, lower lobe",Right,Central,Female,70,White,Not Hispanic or Latino,0
+LNG530,Small cell lung carcinoma,G3,"Lung, middle lobe",Left,Peripheral,Female,50,White,Not Hispanic or Latino,0
+LNG531,Adenocarcinoma,G3,Main bronchus,Right,Central,Male,75,Black or African American,Hispanic or Latino,1
+LNG532,Adenocarcinoma,G4,"Lung, lower lobe",Right,Central,Female,43,Black or African American,Hispanic or Latino,1
+LNG533,Large cell carcinoma,G3,"Lung, middle lobe",Right,Central,Male,42,White,Hispanic or Latino,0
+LNG534,Squamous cell carcinoma,G3,"Lung, lower lobe",Right,Hilar,Female,83,Other,Hispanic or Latino,1
+LNG535,Adenocarcinoma,G2,"Lung, middle lobe",Left,Central,Female,77,White,Hispanic or Latino,1
+LNG536,Squamous cell carcinoma,G1,"Lung, middle lobe",Right,Peripheral,Female,48,Black or African American,Not Hispanic or Latino,1
+LNG537,Large cell carcinoma,G3,"Lung, upper lobe",Left,Central,Male,49,Other,Not Hispanic or Latino,0
+LNG538,Large cell carcinoma,G4,"Lung, upper lobe",Left,Central,Female,44,White,Hispanic or Latino,0
+LNG539,Adenocarcinoma,G1,Main bronchus,Right,Peripheral,Female,57,Black or African American,Hispanic or Latino,1
+LNG540,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Hilar,Female,57,Asian,Hispanic or Latino,0
+LNG541,Adenocarcinoma,G2,"Lung, upper lobe",Left,Central,Male,58,White,Not Hispanic or Latino,1
+LNG542,Large cell carcinoma,G1,"Lung, middle lobe",Left,Hilar,Male,56,White,Hispanic or Latino,0
+LNG543,Small cell lung carcinoma,G3,"Lung, lower lobe",Right,Hilar,Female,39,Black or African American,Not Hispanic or Latino,0
+LNG544,Small cell lung carcinoma,G3,"Lung, middle lobe",Left,Peripheral,Male,80,Black or African American,Not Hispanic or Latino,1
+LNG545,Small cell lung carcinoma,G2,"Lung, lower lobe",Left,Hilar,Female,77,Other,Not Hispanic or Latino,0
+LNG546,Small cell lung carcinoma,G1,"Lung, lower lobe",Right,Hilar,Female,80,Other,Hispanic or Latino,0
+LNG547,Adenocarcinoma,G4,"Lung, middle lobe",Left,Hilar,Female,76,Asian,Not Hispanic or Latino,0
+LNG548,Adenocarcinoma,G2,"Lung, upper lobe",Left,Central,Male,41,White,Hispanic or Latino,1
+LNG549,Adenocarcinoma,G2,"Lung, upper lobe",Right,Peripheral,Male,37,Asian,Not Hispanic or Latino,1
+LNG550,Squamous cell carcinoma,G4,"Lung, upper lobe",Left,Hilar,Male,84,Asian,Not Hispanic or Latino,1
+LNG551,Adenocarcinoma,G4,Main bronchus,Left,Hilar,Male,58,Black or African American,Not Hispanic or Latino,1
+LNG552,Large cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,58,Other,Not Hispanic or Latino,0
+LNG553,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Peripheral,Male,58,Asian,Not Hispanic or Latino,1
+LNG554,Squamous cell carcinoma,G1,"Lung, upper lobe",Left,Peripheral,Male,76,Other,Hispanic or Latino,1
+LNG555,Squamous cell carcinoma,G1,"Lung, upper lobe",Left,Hilar,Male,65,White,Hispanic or Latino,0
+LNG556,Small cell lung carcinoma,G4,"Lung, middle lobe",Right,Peripheral,Male,73,Asian,Hispanic or Latino,0
+LNG557,Squamous cell carcinoma,G1,"Lung, lower lobe",Right,Hilar,Male,77,Asian,Hispanic or Latino,0
+LNG558,Large cell carcinoma,G4,"Lung, upper lobe",Right,Hilar,Male,40,Black or African American,Not Hispanic or Latino,0
+LNG559,Large cell carcinoma,G3,"Lung, middle lobe",Right,Central,Female,84,Black or African American,Hispanic or Latino,0
+LNG560,Squamous cell carcinoma,G1,"Lung, middle lobe",Right,Hilar,Female,67,White,Not Hispanic or Latino,0
+LNG561,Squamous cell carcinoma,G1,"Lung, middle lobe",Right,Peripheral,Female,41,Black or African American,Not Hispanic or Latino,1
+LNG562,Squamous cell carcinoma,G4,"Lung, middle lobe",Left,Hilar,Male,67,Other,Not Hispanic or Latino,1
+LNG563,Squamous cell carcinoma,G1,"Lung, lower lobe",Right,Hilar,Male,53,Black or African American,Not Hispanic or Latino,0
+LNG564,Squamous cell carcinoma,G2,"Lung, upper lobe",Left,Central,Male,78,White,Not Hispanic or Latino,0
+LNG565,Adenocarcinoma,G1,"Lung, lower lobe",Right,Hilar,Male,55,White,Hispanic or Latino,1
+LNG566,Large cell carcinoma,G3,"Lung, lower lobe",Left,Hilar,Male,64,White,Not Hispanic or Latino,0
+LNG567,Large cell carcinoma,G3,"Lung, middle lobe",Right,Hilar,Male,65,White,Not Hispanic or Latino,1
+LNG568,Small cell lung carcinoma,G1,Main bronchus,Right,Central,Female,48,Black or African American,Hispanic or Latino,0
+LNG569,Adenocarcinoma,G2,"Lung, middle lobe",Right,Hilar,Female,69,Other,Not Hispanic or Latino,0
+LNG570,Large cell carcinoma,G1,Main bronchus,Right,Central,Male,46,Asian,Hispanic or Latino,1
+LNG571,Squamous cell carcinoma,G3,"Lung, lower lobe",Right,Hilar,Male,35,Asian,Hispanic or Latino,1
+LNG572,Squamous cell carcinoma,G1,"Lung, upper lobe",Right,Central,Male,45,Other,Not Hispanic or Latino,0
+LNG573,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Male,42,Black or African American,Hispanic or Latino,1
+LNG574,Large cell carcinoma,G4,"Lung, lower lobe",Right,Central,Female,50,White,Not Hispanic or Latino,1
+LNG575,Squamous cell carcinoma,G1,Main bronchus,Left,Hilar,Male,83,Black or African American,Not Hispanic or Latino,0
+LNG576,Small cell lung carcinoma,G1,"Lung, lower lobe",Right,Central,Male,78,White,Not Hispanic or Latino,0
+LNG577,Adenocarcinoma,G2,Main bronchus,Left,Central,Female,58,Other,Not Hispanic or Latino,1
+LNG578,Large cell carcinoma,G3,"Lung, middle lobe",Right,Hilar,Male,41,Black or African American,Not Hispanic or Latino,0
+LNG579,Large cell carcinoma,G1,"Lung, upper lobe",Left,Central,Female,49,White,Not Hispanic or Latino,0
+LNG580,Adenocarcinoma,G2,"Lung, upper lobe",Right,Central,Female,84,Black or African American,Not Hispanic or Latino,1
+LNG581,Large cell carcinoma,G4,"Lung, lower lobe",Left,Hilar,Male,59,Asian,Not Hispanic or Latino,0
+LNG582,Adenocarcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,40,White,Hispanic or Latino,1
+LNG583,Small cell lung carcinoma,G3,"Lung, lower lobe",Right,Hilar,Male,46,Black or African American,Hispanic or Latino,0
+LNG584,Squamous cell carcinoma,G2,Main bronchus,Right,Central,Female,42,White,Not Hispanic or Latino,0
+LNG585,Large cell carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Male,84,Asian,Not Hispanic or Latino,1
+LNG586,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Peripheral,Male,82,White,Not Hispanic or Latino,1
+LNG587,Small cell lung carcinoma,G3,Main bronchus,Left,Central,Female,67,Other,Hispanic or Latino,0
+LNG588,Large cell carcinoma,G3,"Lung, middle lobe",Left,Central,Male,43,Other,Hispanic or Latino,0
+LNG589,Adenocarcinoma,G1,"Lung, middle lobe",Left,Hilar,Female,40,Black or African American,Hispanic or Latino,1
+LNG590,Squamous cell carcinoma,G3,"Lung, middle lobe",Left,Central,Female,71,Other,Hispanic or Latino,1
+LNG591,Squamous cell carcinoma,G1,Main bronchus,Right,Hilar,Female,78,Black or African American,Not Hispanic or Latino,0
+LNG592,Squamous cell carcinoma,G2,"Lung, middle lobe",Left,Peripheral,Female,76,Black or African American,Hispanic or Latino,0
+LNG593,Small cell lung carcinoma,G2,Main bronchus,Right,Hilar,Male,62,Black or African American,Not Hispanic or Latino,1
+LNG594,Small cell lung carcinoma,G2,"Lung, middle lobe",Left,Hilar,Male,46,White,Not Hispanic or Latino,1
+LNG595,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Peripheral,Female,74,Black or African American,Hispanic or Latino,0
+LNG596,Adenocarcinoma,G1,Main bronchus,Left,Central,Male,76,Other,Not Hispanic or Latino,1
+LNG597,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Central,Male,37,White,Hispanic or Latino,1
+LNG598,Squamous cell carcinoma,G4,"Lung, upper lobe",Left,Hilar,Female,51,Other,Hispanic or Latino,0
+LNG599,Squamous cell carcinoma,G3,"Lung, upper lobe",Right,Central,Male,67,Black or African American,Hispanic or Latino,0
+LNG600,Adenocarcinoma,G1,"Lung, middle lobe",Right,Central,Male,56,White,Not Hispanic or Latino,1
+LNG601,Small cell lung carcinoma,G2,"Lung, upper lobe",Right,Central,Male,57,Black or African American,Hispanic or Latino,1
+LNG602,Adenocarcinoma,G4,"Lung, lower lobe",Right,Hilar,Male,53,Black or African American,Hispanic or Latino,1
+LNG603,Squamous cell carcinoma,G2,Main bronchus,Left,Peripheral,Female,54,Asian,Not Hispanic or Latino,1
+LNG604,Adenocarcinoma,G1,"Lung, lower lobe",Right,Hilar,Female,59,White,Not Hispanic or Latino,0
+LNG605,Small cell lung carcinoma,G3,"Lung, lower lobe",Left,Central,Male,55,Black or African American,Hispanic or Latino,0
+LNG606,Adenocarcinoma,G2,"Lung, lower lobe",Right,Central,Male,66,Other,Not Hispanic or Latino,0
+LNG607,Squamous cell carcinoma,G2,"Lung, middle lobe",Left,Central,Female,47,White,Hispanic or Latino,0
+LNG608,Squamous cell carcinoma,G1,"Lung, middle lobe",Left,Central,Male,52,Black or African American,Not Hispanic or Latino,1
+LNG609,Squamous cell carcinoma,G4,Main bronchus,Right,Hilar,Male,52,White,Not Hispanic or Latino,0
+LNG610,Small cell lung carcinoma,G3,Main bronchus,Left,Hilar,Female,83,White,Hispanic or Latino,0
+LNG611,Large cell carcinoma,G1,"Lung, lower lobe",Right,Hilar,Female,82,Asian,Not Hispanic or Latino,1
+LNG612,Small cell lung carcinoma,G1,Main bronchus,Left,Peripheral,Male,51,Asian,Not Hispanic or Latino,1
+LNG613,Large cell carcinoma,G4,Main bronchus,Right,Hilar,Female,60,Other,Not Hispanic or Latino,0
+LNG614,Small cell lung carcinoma,G1,"Lung, upper lobe",Left,Hilar,Male,43,Black or African American,Hispanic or Latino,0
+LNG615,Large cell carcinoma,G3,"Lung, upper lobe",Left,Central,Female,35,White,Hispanic or Latino,0
+LNG616,Small cell lung carcinoma,G4,"Lung, upper lobe",Right,Central,Female,67,Asian,Hispanic or Latino,0
+LNG617,Large cell carcinoma,G4,"Lung, middle lobe",Left,Hilar,Male,44,Asian,Hispanic or Latino,1
+LNG618,Large cell carcinoma,G2,Main bronchus,Left,Peripheral,Male,52,Black or African American,Not Hispanic or Latino,0
+LNG619,Adenocarcinoma,G1,"Lung, lower lobe",Right,Peripheral,Female,69,Asian,Not Hispanic or Latino,0
+LNG620,Small cell lung carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Male,56,White,Hispanic or Latino,0
+LNG621,Squamous cell carcinoma,G3,Main bronchus,Right,Peripheral,Male,46,White,Not Hispanic or Latino,1
+LNG622,Small cell lung carcinoma,G3,"Lung, lower lobe",Right,Hilar,Female,46,White,Not Hispanic or Latino,1
+LNG623,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Hilar,Male,40,Other,Not Hispanic or Latino,0
+LNG624,Squamous cell carcinoma,G1,"Lung, upper lobe",Left,Peripheral,Female,69,Asian,Hispanic or Latino,0
+LNG625,Adenocarcinoma,G4,"Lung, middle lobe",Left,Peripheral,Male,64,White,Hispanic or Latino,0
+LNG626,Small cell lung carcinoma,G1,Main bronchus,Right,Hilar,Male,72,Other,Not Hispanic or Latino,0
+LNG627,Large cell carcinoma,G3,"Lung, middle lobe",Left,Central,Male,82,White,Not Hispanic or Latino,1
+LNG628,Large cell carcinoma,G2,"Lung, upper lobe",Left,Central,Male,41,Asian,Hispanic or Latino,0
+LNG629,Small cell lung carcinoma,G2,"Lung, middle lobe",Left,Hilar,Male,47,Asian,Not Hispanic or Latino,1
+LNG630,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Hilar,Male,42,Other,Hispanic or Latino,0
+LNG631,Small cell lung carcinoma,G3,Main bronchus,Right,Hilar,Male,79,Black or African American,Not Hispanic or Latino,1
+LNG632,Small cell lung carcinoma,G2,"Lung, middle lobe",Left,Hilar,Male,54,Black or African American,Not Hispanic or Latino,0
+LNG633,Large cell carcinoma,G2,"Lung, lower lobe",Right,Hilar,Male,62,White,Hispanic or Latino,0
+LNG634,Squamous cell carcinoma,G3,"Lung, lower lobe",Left,Central,Female,40,Black or African American,Hispanic or Latino,0
+LNG635,Large cell carcinoma,G2,Main bronchus,Left,Peripheral,Male,62,Other,Not Hispanic or Latino,1
+LNG636,Adenocarcinoma,G1,"Lung, upper lobe",Left,Hilar,Female,85,Other,Not Hispanic or Latino,0
+LNG637,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Central,Male,78,White,Hispanic or Latino,0
+LNG638,Adenocarcinoma,G2,Main bronchus,Right,Peripheral,Male,36,Black or African American,Not Hispanic or Latino,0
+LNG639,Adenocarcinoma,G2,Main bronchus,Right,Hilar,Female,78,Asian,Hispanic or Latino,1
+LNG640,Squamous cell carcinoma,G1,"Lung, middle lobe",Left,Peripheral,Male,58,Other,Hispanic or Latino,1
+LNG641,Adenocarcinoma,G1,"Lung, middle lobe",Right,Peripheral,Male,83,Asian,Hispanic or Latino,1
+LNG642,Small cell lung carcinoma,G4,"Lung, upper lobe",Left,Central,Male,62,Other,Not Hispanic or Latino,0
+LNG643,Adenocarcinoma,G4,Main bronchus,Left,Hilar,Female,75,White,Not Hispanic or Latino,1
+LNG644,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Hilar,Male,66,Asian,Hispanic or Latino,0
+LNG645,Adenocarcinoma,G1,"Lung, middle lobe",Right,Central,Male,81,Black or African American,Not Hispanic or Latino,1
+LNG646,Large cell carcinoma,G4,"Lung, upper lobe",Right,Central,Female,51,Black or African American,Hispanic or Latino,0
+LNG647,Small cell lung carcinoma,G2,Main bronchus,Right,Peripheral,Male,36,Black or African American,Hispanic or Latino,1
+LNG648,Small cell lung carcinoma,G3,Main bronchus,Right,Central,Female,73,Black or African American,Not Hispanic or Latino,1
+LNG649,Adenocarcinoma,G2,"Lung, middle lobe",Left,Hilar,Female,42,Black or African American,Hispanic or Latino,1
+LNG650,Small cell lung carcinoma,G4,Main bronchus,Left,Peripheral,Female,57,Other,Not Hispanic or Latino,1
+LNG651,Squamous cell carcinoma,G2,"Lung, middle lobe",Right,Peripheral,Female,41,Asian,Not Hispanic or Latino,0
+LNG652,Small cell lung carcinoma,G2,"Lung, lower lobe",Left,Hilar,Female,75,White,Hispanic or Latino,0
+LNG653,Large cell carcinoma,G4,Main bronchus,Left,Central,Male,73,Black or African American,Hispanic or Latino,1
+LNG654,Large cell carcinoma,G1,"Lung, middle lobe",Right,Peripheral,Female,59,White,Hispanic or Latino,0
+LNG655,Large cell carcinoma,G2,"Lung, lower lobe",Right,Peripheral,Male,35,White,Hispanic or Latino,1
+LNG656,Large cell carcinoma,G2,"Lung, lower lobe",Left,Peripheral,Female,83,Other,Not Hispanic or Latino,0
+LNG657,Adenocarcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,42,Black or African American,Hispanic or Latino,1
+LNG658,Large cell carcinoma,G2,Main bronchus,Left,Central,Male,78,Black or African American,Hispanic or Latino,1
+LNG659,Large cell carcinoma,G4,"Lung, upper lobe",Right,Peripheral,Male,54,Asian,Hispanic or Latino,1
+LNG660,Squamous cell carcinoma,G2,"Lung, lower lobe",Right,Central,Male,78,Black or African American,Not Hispanic or Latino,0
+LNG661,Adenocarcinoma,G1,"Lung, upper lobe",Right,Peripheral,Female,53,Other,Not Hispanic or Latino,0
+LNG662,Small cell lung carcinoma,G1,"Lung, middle lobe",Left,Hilar,Male,45,Asian,Not Hispanic or Latino,0
+LNG663,Adenocarcinoma,G4,"Lung, upper lobe",Left,Hilar,Female,60,Black or African American,Not Hispanic or Latino,0
+LNG664,Small cell lung carcinoma,G4,"Lung, middle lobe",Right,Hilar,Male,66,Black or African American,Hispanic or Latino,1
+LNG665,Small cell lung carcinoma,G4,"Lung, lower lobe",Right,Hilar,Female,36,White,Hispanic or Latino,1
+LNG666,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Hilar,Female,73,Black or African American,Hispanic or Latino,1
+LNG667,Large cell carcinoma,G2,"Lung, upper lobe",Left,Hilar,Male,68,Other,Not Hispanic or Latino,0
+LNG668,Small cell lung carcinoma,G2,Main bronchus,Right,Peripheral,Female,69,Asian,Hispanic or Latino,0
+LNG669,Squamous cell carcinoma,G1,"Lung, middle lobe",Right,Peripheral,Female,61,Black or African American,Not Hispanic or Latino,1
+LNG670,Large cell carcinoma,G4,Main bronchus,Right,Hilar,Female,49,Black or African American,Not Hispanic or Latino,1
+LNG671,Squamous cell carcinoma,G2,"Lung, lower lobe",Left,Peripheral,Male,61,Black or African American,Not Hispanic or Latino,0
+LNG672,Large cell carcinoma,G3,"Lung, lower lobe",Left,Hilar,Male,59,Black or African American,Not Hispanic or Latino,1
+LNG673,Large cell carcinoma,G3,"Lung, middle lobe",Left,Central,Male,80,Other,Hispanic or Latino,1
+LNG674,Small cell lung carcinoma,G2,"Lung, upper lobe",Right,Central,Male,42,Black or African American,Hispanic or Latino,1
+LNG675,Squamous cell carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Female,70,Black or African American,Hispanic or Latino,1
+LNG676,Large cell carcinoma,G1,Main bronchus,Left,Hilar,Male,39,White,Hispanic or Latino,1
+LNG677,Squamous cell carcinoma,G3,Main bronchus,Right,Central,Female,62,Black or African American,Not Hispanic or Latino,0
+LNG678,Large cell carcinoma,G3,"Lung, upper lobe",Right,Hilar,Female,76,White,Hispanic or Latino,1
+LNG679,Large cell carcinoma,G1,"Lung, upper lobe",Right,Central,Female,85,Other,Hispanic or Latino,1
+LNG680,Adenocarcinoma,G2,Main bronchus,Right,Central,Female,43,Other,Not Hispanic or Latino,1
+LNG681,Small cell lung carcinoma,G1,"Lung, lower lobe",Right,Hilar,Male,75,Black or African American,Not Hispanic or Latino,1
+LNG682,Adenocarcinoma,G1,"Lung, middle lobe",Left,Central,Male,46,Asian,Hispanic or Latino,1
+LNG683,Small cell lung carcinoma,G4,"Lung, middle lobe",Left,Central,Female,58,Asian,Not Hispanic or Latino,0
+LNG684,Adenocarcinoma,G3,"Lung, upper lobe",Left,Peripheral,Female,85,White,Not Hispanic or Latino,1
+LNG685,Squamous cell carcinoma,G2,Main bronchus,Left,Hilar,Female,56,White,Not Hispanic or Latino,1
+LNG686,Squamous cell carcinoma,G2,"Lung, upper lobe",Right,Peripheral,Male,62,White,Hispanic or Latino,1
+LNG687,Small cell lung carcinoma,G1,"Lung, upper lobe",Right,Hilar,Female,79,White,Not Hispanic or Latino,1
+LNG688,Small cell lung carcinoma,G1,"Lung, upper lobe",Right,Central,Female,46,Asian,Hispanic or Latino,0
+LNG689,Large cell carcinoma,G3,"Lung, lower lobe",Left,Central,Female,54,Black or African American,Hispanic or Latino,1
+LNG690,Squamous cell carcinoma,G2,"Lung, upper lobe",Right,Central,Female,68,Black or African American,Not Hispanic or Latino,0
+LNG691,Small cell lung carcinoma,G4,"Lung, upper lobe",Right,Central,Male,55,Asian,Hispanic or Latino,0
+LNG692,Small cell lung carcinoma,G2,"Lung, upper lobe",Left,Hilar,Male,79,White,Not Hispanic or Latino,0
+LNG693,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Central,Female,53,Asian,Not Hispanic or Latino,0
+LNG694,Large cell carcinoma,G4,"Lung, upper lobe",Right,Hilar,Female,72,White,Hispanic or Latino,0
+LNG695,Squamous cell carcinoma,G1,"Lung, upper lobe",Left,Central,Male,41,Black or African American,Not Hispanic or Latino,0
+LNG696,Large cell carcinoma,G1,"Lung, upper lobe",Right,Peripheral,Male,85,White,Hispanic or Latino,0
+LNG697,Adenocarcinoma,G2,"Lung, upper lobe",Left,Peripheral,Female,67,Asian,Hispanic or Latino,0
+LNG698,Large cell carcinoma,G4,"Lung, lower lobe",Left,Hilar,Female,69,Other,Not Hispanic or Latino,0
+LNG699,Squamous cell carcinoma,G4,"Lung, middle lobe",Right,Peripheral,Female,49,White,Hispanic or Latino,1
+LNG700,Adenocarcinoma,G3,Main bronchus,Left,Peripheral,Male,63,Asian,Hispanic or Latino,0
+LNG701,Small cell lung carcinoma,G1,"Lung, middle lobe",Right,Peripheral,Female,59,Asian,Not Hispanic or Latino,0
+LNG702,Adenocarcinoma,G4,"Lung, middle lobe",Left,Peripheral,Female,49,White,Not Hispanic or Latino,1
+LNG703,Large cell carcinoma,G3,Main bronchus,Left,Central,Male,36,White,Hispanic or Latino,0
+LNG704,Squamous cell carcinoma,G2,"Lung, lower lobe",Right,Central,Male,48,White,Not Hispanic or Latino,1
+LNG705,Small cell lung carcinoma,G1,"Lung, upper lobe",Left,Peripheral,Male,68,Other,Not Hispanic or Latino,0
+LNG706,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Male,57,Other,Hispanic or Latino,0
+LNG707,Squamous cell carcinoma,G3,Main bronchus,Left,Peripheral,Male,84,White,Hispanic or Latino,0
+LNG708,Large cell carcinoma,G2,"Lung, middle lobe",Left,Peripheral,Male,64,Asian,Hispanic or Latino,0
+LNG709,Large cell carcinoma,G3,Main bronchus,Left,Central,Male,58,White,Not Hispanic or Latino,1
+LNG710,Small cell lung carcinoma,G4,"Lung, middle lobe",Right,Hilar,Male,51,Black or African American,Hispanic or Latino,1
+LNG711,Large cell carcinoma,G4,"Lung, middle lobe",Right,Central,Male,54,Other,Not Hispanic or Latino,1
+LNG712,Squamous cell carcinoma,G1,"Lung, upper lobe",Left,Peripheral,Male,74,Other,Hispanic or Latino,0
+LNG713,Adenocarcinoma,G3,"Lung, middle lobe",Left,Hilar,Male,63,Other,Not Hispanic or Latino,1
+LNG714,Adenocarcinoma,G2,"Lung, middle lobe",Left,Hilar,Female,75,Black or African American,Hispanic or Latino,0
+LNG715,Adenocarcinoma,G2,"Lung, middle lobe",Left,Peripheral,Female,70,White,Not Hispanic or Latino,1
+LNG716,Adenocarcinoma,G4,Main bronchus,Left,Central,Male,41,Black or African American,Hispanic or Latino,0
+LNG717,Small cell lung carcinoma,G1,Main bronchus,Right,Peripheral,Male,82,Asian,Hispanic or Latino,1
+LNG718,Adenocarcinoma,G3,"Lung, lower lobe",Right,Peripheral,Female,42,White,Hispanic or Latino,0
+LNG719,Adenocarcinoma,G1,"Lung, middle lobe",Right,Peripheral,Female,46,Black or African American,Hispanic or Latino,1
+LNG720,Small cell lung carcinoma,G2,"Lung, lower lobe",Left,Hilar,Male,66,Other,Hispanic or Latino,0
+LNG721,Squamous cell carcinoma,G2,Main bronchus,Left,Hilar,Male,49,Other,Not Hispanic or Latino,1
+LNG722,Large cell carcinoma,G2,Main bronchus,Right,Central,Female,81,Other,Not Hispanic or Latino,1
+LNG723,Squamous cell carcinoma,G2,Main bronchus,Left,Central,Female,74,Asian,Hispanic or Latino,1
+LNG724,Adenocarcinoma,G2,"Lung, upper lobe",Left,Central,Female,37,Black or African American,Not Hispanic or Latino,0
+LNG725,Squamous cell carcinoma,G2,"Lung, upper lobe",Right,Peripheral,Male,72,Asian,Not Hispanic or Latino,0
+LNG726,Adenocarcinoma,G4,"Lung, middle lobe",Right,Peripheral,Female,84,Other,Not Hispanic or Latino,0
+LNG727,Squamous cell carcinoma,G2,Main bronchus,Right,Peripheral,Female,84,Other,Hispanic or Latino,0
+LNG728,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Central,Female,61,Asian,Not Hispanic or Latino,0
+LNG729,Large cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,38,Other,Hispanic or Latino,0
+LNG730,Adenocarcinoma,G2,Main bronchus,Left,Central,Female,35,Black or African American,Not Hispanic or Latino,1
+LNG731,Adenocarcinoma,G1,"Lung, upper lobe",Right,Central,Male,60,Black or African American,Not Hispanic or Latino,1
+LNG732,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Central,Male,79,Other,Hispanic or Latino,1
+LNG733,Adenocarcinoma,G1,"Lung, middle lobe",Left,Hilar,Female,79,Other,Hispanic or Latino,0
+LNG734,Small cell lung carcinoma,G3,"Lung, lower lobe",Right,Hilar,Male,81,Asian,Hispanic or Latino,0
+LNG735,Adenocarcinoma,G3,Main bronchus,Left,Hilar,Male,66,White,Hispanic or Latino,0
+LNG736,Adenocarcinoma,G4,Main bronchus,Left,Central,Male,82,Other,Hispanic or Latino,0
+LNG737,Adenocarcinoma,G4,"Lung, middle lobe",Right,Peripheral,Female,69,Asian,Not Hispanic or Latino,0
+LNG738,Adenocarcinoma,G4,"Lung, lower lobe",Left,Hilar,Female,36,Asian,Hispanic or Latino,0
+LNG739,Small cell lung carcinoma,G2,Main bronchus,Left,Hilar,Female,45,Black or African American,Not Hispanic or Latino,1
+LNG740,Large cell carcinoma,G4,"Lung, lower lobe",Right,Central,Male,47,Black or African American,Hispanic or Latino,1
+LNG741,Adenocarcinoma,G4,Main bronchus,Right,Peripheral,Male,39,Black or African American,Not Hispanic or Latino,1
+LNG742,Squamous cell carcinoma,G3,"Lung, middle lobe",Left,Central,Female,68,Black or African American,Hispanic or Latino,1
+LNG743,Small cell lung carcinoma,G2,"Lung, middle lobe",Right,Hilar,Male,68,Asian,Not Hispanic or Latino,1
+LNG744,Large cell carcinoma,G4,"Lung, middle lobe",Left,Central,Male,47,Black or African American,Not Hispanic or Latino,0
+LNG745,Large cell carcinoma,G2,"Lung, middle lobe",Right,Hilar,Male,39,Other,Hispanic or Latino,0
+LNG746,Adenocarcinoma,G1,"Lung, upper lobe",Left,Central,Female,64,Black or African American,Not Hispanic or Latino,1
+LNG747,Large cell carcinoma,G4,"Lung, upper lobe",Left,Peripheral,Male,41,Asian,Not Hispanic or Latino,1
+LNG748,Small cell lung carcinoma,G2,"Lung, lower lobe",Left,Hilar,Female,55,Asian,Not Hispanic or Latino,0
+LNG749,Large cell carcinoma,G1,"Lung, upper lobe",Right,Central,Female,77,Asian,Not Hispanic or Latino,1
+LNG750,Large cell carcinoma,G1,"Lung, upper lobe",Left,Peripheral,Male,46,Asian,Hispanic or Latino,0
+LNG751,Squamous cell carcinoma,G3,Main bronchus,Right,Central,Female,51,Black or African American,Hispanic or Latino,0
+LNG752,Adenocarcinoma,G4,Main bronchus,Right,Peripheral,Female,70,Asian,Not Hispanic or Latino,1
+LNG753,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Peripheral,Male,62,Other,Not Hispanic or Latino,1
+LNG754,Adenocarcinoma,G4,Main bronchus,Left,Hilar,Male,78,Other,Hispanic or Latino,0
+LNG755,Large cell carcinoma,G2,"Lung, upper lobe",Left,Peripheral,Male,53,Asian,Not Hispanic or Latino,1
+LNG756,Adenocarcinoma,G1,"Lung, upper lobe",Left,Central,Female,62,Black or African American,Not Hispanic or Latino,1
+LNG757,Small cell lung carcinoma,G4,"Lung, lower lobe",Right,Hilar,Male,60,Other,Not Hispanic or Latino,0
+LNG758,Adenocarcinoma,G3,"Lung, upper lobe",Right,Peripheral,Female,73,Other,Hispanic or Latino,1
+LNG759,Small cell lung carcinoma,G3,"Lung, lower lobe",Left,Central,Female,83,Black or African American,Not Hispanic or Latino,1
+LNG760,Adenocarcinoma,G2,"Lung, middle lobe",Right,Peripheral,Male,62,Black or African American,Not Hispanic or Latino,1
+LNG761,Large cell carcinoma,G2,"Lung, upper lobe",Right,Hilar,Male,41,Black or African American,Hispanic or Latino,0
+LNG762,Squamous cell carcinoma,G2,"Lung, upper lobe",Right,Central,Male,65,Black or African American,Hispanic or Latino,1
+LNG763,Squamous cell carcinoma,G4,Main bronchus,Left,Central,Female,35,Asian,Not Hispanic or Latino,0
+LNG764,Adenocarcinoma,G4,"Lung, lower lobe",Left,Peripheral,Male,59,Black or African American,Not Hispanic or Latino,1
+LNG765,Squamous cell carcinoma,G1,"Lung, middle lobe",Left,Hilar,Female,65,White,Hispanic or Latino,1
+LNG766,Large cell carcinoma,G4,"Lung, lower lobe",Right,Hilar,Female,62,Asian,Hispanic or Latino,1
+LNG767,Small cell lung carcinoma,G2,"Lung, upper lobe",Left,Peripheral,Male,66,Other,Hispanic or Latino,0
+LNG768,Small cell lung carcinoma,G3,"Lung, middle lobe",Left,Central,Female,57,White,Not Hispanic or Latino,0
+LNG769,Adenocarcinoma,G1,"Lung, lower lobe",Left,Peripheral,Male,62,Asian,Hispanic or Latino,0
+LNG770,Adenocarcinoma,G4,"Lung, upper lobe",Right,Hilar,Male,74,Black or African American,Hispanic or Latino,1
+LNG771,Squamous cell carcinoma,G2,"Lung, upper lobe",Right,Central,Female,55,Asian,Hispanic or Latino,0
+LNG772,Large cell carcinoma,G1,Main bronchus,Left,Central,Male,70,Black or African American,Not Hispanic or Latino,1
+LNG773,Large cell carcinoma,G2,Main bronchus,Right,Central,Male,76,White,Hispanic or Latino,1
+LNG774,Small cell lung carcinoma,G2,"Lung, lower lobe",Left,Peripheral,Female,51,Asian,Not Hispanic or Latino,0
+LNG775,Large cell carcinoma,G3,"Lung, lower lobe",Left,Central,Male,66,Black or African American,Not Hispanic or Latino,0
+LNG776,Small cell lung carcinoma,G3,Main bronchus,Right,Hilar,Female,80,Black or African American,Hispanic or Latino,1
+LNG777,Adenocarcinoma,G1,"Lung, middle lobe",Right,Hilar,Male,76,White,Not Hispanic or Latino,1
+LNG778,Squamous cell carcinoma,G4,"Lung, upper lobe",Right,Peripheral,Female,64,Other,Hispanic or Latino,0
+LNG779,Squamous cell carcinoma,G4,Main bronchus,Right,Hilar,Female,62,White,Hispanic or Latino,0
+LNG780,Adenocarcinoma,G3,Main bronchus,Right,Hilar,Female,58,Black or African American,Hispanic or Latino,1
+LNG781,Adenocarcinoma,G1,"Lung, upper lobe",Left,Peripheral,Female,56,Asian,Not Hispanic or Latino,1
+LNG782,Squamous cell carcinoma,G2,"Lung, middle lobe",Left,Hilar,Male,71,Black or African American,Not Hispanic or Latino,1
+LNG783,Small cell lung carcinoma,G1,"Lung, upper lobe",Left,Hilar,Female,59,Black or African American,Not Hispanic or Latino,1
+LNG784,Large cell carcinoma,G2,Main bronchus,Left,Peripheral,Male,82,Black or African American,Hispanic or Latino,1
+LNG785,Small cell lung carcinoma,G1,"Lung, upper lobe",Left,Hilar,Male,72,Other,Hispanic or Latino,0
+LNG786,Squamous cell carcinoma,G3,"Lung, middle lobe",Right,Peripheral,Male,77,Black or African American,Hispanic or Latino,0
+LNG787,Squamous cell carcinoma,G3,"Lung, middle lobe",Right,Central,Male,74,Other,Not Hispanic or Latino,1
+LNG788,Large cell carcinoma,G1,Main bronchus,Right,Hilar,Female,73,White,Hispanic or Latino,1
+LNG789,Large cell carcinoma,G2,Main bronchus,Right,Hilar,Male,81,Black or African American,Hispanic or Latino,0
+LNG790,Large cell carcinoma,G3,"Lung, upper lobe",Left,Central,Male,46,Other,Not Hispanic or Latino,0
+LNG791,Squamous cell carcinoma,G2,Main bronchus,Left,Hilar,Male,47,Asian,Not Hispanic or Latino,0
+LNG792,Small cell lung carcinoma,G2,Main bronchus,Left,Peripheral,Male,82,White,Hispanic or Latino,1
+LNG793,Squamous cell carcinoma,G4,Main bronchus,Right,Peripheral,Male,59,Asian,Hispanic or Latino,0
+LNG794,Small cell lung carcinoma,G4,"Lung, middle lobe",Left,Central,Male,35,Asian,Hispanic or Latino,1
+LNG795,Large cell carcinoma,G2,"Lung, middle lobe",Right,Peripheral,Male,79,Black or African American,Not Hispanic or Latino,1
+LNG796,Large cell carcinoma,G4,"Lung, upper lobe",Right,Peripheral,Female,44,Other,Hispanic or Latino,1
+LNG797,Small cell lung carcinoma,G2,"Lung, middle lobe",Right,Hilar,Female,74,White,Not Hispanic or Latino,0
+LNG798,Adenocarcinoma,G2,"Lung, upper lobe",Right,Hilar,Male,60,Asian,Not Hispanic or Latino,0
+LNG799,Squamous cell carcinoma,G2,"Lung, lower lobe",Right,Peripheral,Male,51,White,Hispanic or Latino,0
+LNG800,Large cell carcinoma,G4,"Lung, lower lobe",Left,Hilar,Female,48,White,Not Hispanic or Latino,0
+LNG801,Large cell carcinoma,G3,"Lung, lower lobe",Right,Hilar,Male,37,Black or African American,Not Hispanic or Latino,0
+LNG802,Large cell carcinoma,G1,"Lung, lower lobe",Right,Hilar,Female,54,Black or African American,Not Hispanic or Latino,1
+LNG803,Adenocarcinoma,G1,"Lung, upper lobe",Left,Hilar,Male,52,Asian,Not Hispanic or Latino,0
+LNG804,Large cell carcinoma,G4,"Lung, lower lobe",Right,Peripheral,Male,77,Asian,Not Hispanic or Latino,0
+LNG805,Squamous cell carcinoma,G4,"Lung, upper lobe",Left,Peripheral,Female,46,Black or African American,Not Hispanic or Latino,1
+LNG806,Large cell carcinoma,G2,"Lung, lower lobe",Left,Central,Female,45,Other,Hispanic or Latino,1
+LNG807,Adenocarcinoma,G3,Main bronchus,Right,Peripheral,Female,74,White,Not Hispanic or Latino,0
+LNG808,Adenocarcinoma,G3,Main bronchus,Left,Peripheral,Male,46,Other,Hispanic or Latino,0
+LNG809,Adenocarcinoma,G4,"Lung, lower lobe",Left,Central,Male,66,Asian,Hispanic or Latino,0
+LNG810,Small cell lung carcinoma,G1,"Lung, lower lobe",Left,Hilar,Female,74,White,Hispanic or Latino,0
+LNG811,Large cell carcinoma,G3,"Lung, lower lobe",Left,Central,Female,44,White,Not Hispanic or Latino,0
+LNG812,Large cell carcinoma,G4,Main bronchus,Right,Central,Female,51,Asian,Not Hispanic or Latino,1
+LNG813,Large cell carcinoma,G2,Main bronchus,Left,Peripheral,Male,49,Other,Not Hispanic or Latino,1
+LNG814,Large cell carcinoma,G4,"Lung, lower lobe",Left,Hilar,Female,82,Asian,Not Hispanic or Latino,1
+LNG815,Squamous cell carcinoma,G1,"Lung, lower lobe",Right,Peripheral,Female,83,Other,Hispanic or Latino,1
+LNG816,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Male,38,Asian,Hispanic or Latino,1
+LNG817,Squamous cell carcinoma,G3,"Lung, upper lobe",Right,Central,Female,79,White,Not Hispanic or Latino,0
+LNG818,Adenocarcinoma,G1,"Lung, middle lobe",Right,Peripheral,Female,81,White,Not Hispanic or Latino,0
+LNG819,Adenocarcinoma,G3,Main bronchus,Right,Central,Male,75,Other,Hispanic or Latino,0
+LNG820,Small cell lung carcinoma,G2,Main bronchus,Left,Peripheral,Male,73,White,Not Hispanic or Latino,1
+LNG821,Adenocarcinoma,G2,"Lung, upper lobe",Left,Central,Female,42,Asian,Hispanic or Latino,0
+LNG822,Large cell carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Male,46,Black or African American,Hispanic or Latino,0
+LNG823,Small cell lung carcinoma,G2,Main bronchus,Right,Hilar,Male,42,Asian,Not Hispanic or Latino,0
+LNG824,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Peripheral,Male,74,White,Not Hispanic or Latino,1
+LNG825,Squamous cell carcinoma,G2,"Lung, upper lobe",Left,Hilar,Male,75,Other,Hispanic or Latino,0
+LNG826,Squamous cell carcinoma,G1,"Lung, lower lobe",Right,Central,Female,53,Other,Not Hispanic or Latino,1
+LNG827,Large cell carcinoma,G1,"Lung, upper lobe",Right,Central,Female,66,White,Not Hispanic or Latino,0
+LNG828,Squamous cell carcinoma,G2,Main bronchus,Left,Central,Female,46,White,Not Hispanic or Latino,0
+LNG829,Squamous cell carcinoma,G1,Main bronchus,Left,Peripheral,Male,67,Black or African American,Hispanic or Latino,0
+LNG830,Large cell carcinoma,G3,Main bronchus,Left,Hilar,Female,37,Black or African American,Not Hispanic or Latino,0
+LNG831,Small cell lung carcinoma,G2,Main bronchus,Left,Hilar,Male,75,Black or African American,Hispanic or Latino,0
+LNG832,Squamous cell carcinoma,G4,"Lung, upper lobe",Right,Peripheral,Female,50,Other,Hispanic or Latino,1
+LNG833,Small cell lung carcinoma,G3,"Lung, upper lobe",Left,Central,Male,52,Asian,Hispanic or Latino,1
+LNG834,Large cell carcinoma,G1,"Lung, lower lobe",Right,Hilar,Male,38,Black or African American,Hispanic or Latino,0
+LNG835,Squamous cell carcinoma,G3,"Lung, upper lobe",Left,Peripheral,Female,65,Other,Hispanic or Latino,1
+LNG836,Large cell carcinoma,G3,"Lung, middle lobe",Left,Hilar,Female,83,Asian,Hispanic or Latino,1
+LNG837,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Peripheral,Male,71,White,Not Hispanic or Latino,0
+LNG838,Large cell carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Male,84,Other,Not Hispanic or Latino,0
+LNG839,Adenocarcinoma,G2,Main bronchus,Left,Hilar,Male,42,Black or African American,Hispanic or Latino,1
+LNG840,Adenocarcinoma,G4,"Lung, upper lobe",Left,Central,Female,38,Other,Not Hispanic or Latino,0
+LNG841,Small cell lung carcinoma,G2,Main bronchus,Left,Central,Male,54,Other,Not Hispanic or Latino,1
+LNG842,Small cell lung carcinoma,G2,"Lung, lower lobe",Left,Peripheral,Female,70,White,Hispanic or Latino,0
+LNG843,Large cell carcinoma,G3,"Lung, lower lobe",Left,Central,Female,50,Black or African American,Hispanic or Latino,0
+LNG844,Large cell carcinoma,G2,"Lung, lower lobe",Right,Peripheral,Male,43,Black or African American,Not Hispanic or Latino,1
+LNG845,Small cell lung carcinoma,G3,"Lung, upper lobe",Right,Hilar,Male,66,Black or African American,Hispanic or Latino,1
+LNG846,Adenocarcinoma,G4,"Lung, lower lobe",Right,Hilar,Male,76,White,Not Hispanic or Latino,0
+LNG847,Adenocarcinoma,G2,Main bronchus,Left,Central,Male,78,Black or African American,Hispanic or Latino,0
+LNG848,Squamous cell carcinoma,G4,"Lung, upper lobe",Right,Central,Female,53,Asian,Hispanic or Latino,0
+LNG849,Large cell carcinoma,G3,Main bronchus,Left,Central,Male,51,White,Not Hispanic or Latino,0
+LNG850,Adenocarcinoma,G2,Main bronchus,Left,Hilar,Female,38,Other,Not Hispanic or Latino,1
+LNG851,Squamous cell carcinoma,G2,"Lung, upper lobe",Left,Central,Female,81,White,Not Hispanic or Latino,0
+LNG852,Adenocarcinoma,G1,"Lung, upper lobe",Left,Hilar,Male,70,White,Hispanic or Latino,1
+LNG853,Squamous cell carcinoma,G3,"Lung, lower lobe",Left,Central,Male,75,Other,Hispanic or Latino,0
+LNG854,Adenocarcinoma,G2,"Lung, middle lobe",Left,Central,Female,58,Other,Hispanic or Latino,1
+LNG855,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Male,72,Asian,Hispanic or Latino,1
+LNG856,Small cell lung carcinoma,G1,Main bronchus,Right,Hilar,Male,47,Black or African American,Hispanic or Latino,0
+LNG857,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Peripheral,Female,47,Other,Hispanic or Latino,1
+LNG858,Large cell carcinoma,G1,"Lung, upper lobe",Left,Hilar,Female,66,White,Not Hispanic or Latino,1
+LNG859,Small cell lung carcinoma,G1,"Lung, upper lobe",Left,Hilar,Male,64,White,Not Hispanic or Latino,1
+LNG860,Large cell carcinoma,G1,"Lung, middle lobe",Right,Peripheral,Male,85,Other,Hispanic or Latino,1
+LNG861,Small cell lung carcinoma,G1,"Lung, upper lobe",Right,Hilar,Male,47,White,Hispanic or Latino,1
+LNG862,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Hilar,Female,58,Asian,Hispanic or Latino,0
+LNG863,Adenocarcinoma,G2,"Lung, upper lobe",Left,Peripheral,Male,67,Other,Not Hispanic or Latino,0
+LNG864,Small cell lung carcinoma,G2,"Lung, middle lobe",Left,Hilar,Male,58,White,Hispanic or Latino,0
+LNG865,Small cell lung carcinoma,G3,"Lung, upper lobe",Right,Central,Female,53,Other,Hispanic or Latino,0
+LNG866,Large cell carcinoma,G4,"Lung, lower lobe",Right,Hilar,Female,80,Asian,Not Hispanic or Latino,1
+LNG867,Large cell carcinoma,G3,"Lung, middle lobe",Left,Hilar,Female,50,Asian,Not Hispanic or Latino,0
+LNG868,Adenocarcinoma,G3,"Lung, lower lobe",Left,Central,Male,69,White,Hispanic or Latino,0
+LNG869,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Peripheral,Male,76,Asian,Hispanic or Latino,1
+LNG870,Adenocarcinoma,G4,"Lung, middle lobe",Right,Hilar,Male,66,Asian,Not Hispanic or Latino,0
+LNG871,Small cell lung carcinoma,G1,"Lung, lower lobe",Left,Peripheral,Male,71,Asian,Not Hispanic or Latino,1
+LNG872,Squamous cell carcinoma,G1,Main bronchus,Right,Central,Male,78,White,Hispanic or Latino,1
+LNG873,Adenocarcinoma,G4,Main bronchus,Right,Hilar,Female,72,Black or African American,Hispanic or Latino,0
+LNG874,Squamous cell carcinoma,G4,Main bronchus,Right,Central,Female,66,Black or African American,Hispanic or Latino,0
+LNG875,Adenocarcinoma,G1,"Lung, middle lobe",Right,Hilar,Male,80,Asian,Hispanic or Latino,1
+LNG876,Squamous cell carcinoma,G3,"Lung, middle lobe",Right,Hilar,Male,57,Other,Hispanic or Latino,1
+LNG877,Large cell carcinoma,G4,"Lung, upper lobe",Left,Central,Female,85,Asian,Not Hispanic or Latino,1
+LNG878,Small cell lung carcinoma,G3,Main bronchus,Right,Central,Male,79,Other,Not Hispanic or Latino,1
+LNG879,Small cell lung carcinoma,G1,Main bronchus,Left,Peripheral,Female,81,Black or African American,Hispanic or Latino,0
+LNG880,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Female,63,Asian,Not Hispanic or Latino,0
+LNG881,Large cell carcinoma,G1,"Lung, lower lobe",Right,Central,Male,48,Black or African American,Not Hispanic or Latino,1
+LNG882,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Central,Female,46,White,Not Hispanic or Latino,0
+LNG883,Small cell lung carcinoma,G3,Main bronchus,Left,Hilar,Male,51,White,Not Hispanic or Latino,1
+LNG884,Adenocarcinoma,G1,"Lung, upper lobe",Left,Central,Female,35,Black or African American,Not Hispanic or Latino,1
+LNG885,Adenocarcinoma,G2,"Lung, upper lobe",Left,Peripheral,Female,71,Other,Not Hispanic or Latino,0
+LNG886,Adenocarcinoma,G1,"Lung, lower lobe",Left,Central,Male,72,Asian,Hispanic or Latino,0
+LNG887,Small cell lung carcinoma,G4,"Lung, lower lobe",Right,Peripheral,Male,65,Black or African American,Hispanic or Latino,0
+LNG888,Adenocarcinoma,G3,"Lung, lower lobe",Left,Hilar,Female,50,Asian,Not Hispanic or Latino,0
+LNG889,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Central,Male,39,Black or African American,Not Hispanic or Latino,0
+LNG890,Small cell lung carcinoma,G2,"Lung, lower lobe",Right,Peripheral,Female,83,Other,Hispanic or Latino,0
+LNG891,Adenocarcinoma,G3,"Lung, upper lobe",Left,Central,Male,84,White,Hispanic or Latino,1
+LNG892,Large cell carcinoma,G1,Main bronchus,Left,Hilar,Female,44,Other,Hispanic or Latino,1
+LNG893,Adenocarcinoma,G3,Main bronchus,Right,Hilar,Male,64,Other,Hispanic or Latino,0
+LNG894,Adenocarcinoma,G2,Main bronchus,Right,Central,Female,63,Black or African American,Not Hispanic or Latino,1
+LNG895,Small cell lung carcinoma,G4,Main bronchus,Left,Central,Male,67,Black or African American,Hispanic or Latino,0
+LNG896,Large cell carcinoma,G3,Main bronchus,Left,Hilar,Male,67,White,Hispanic or Latino,1
+LNG897,Small cell lung carcinoma,G1,"Lung, lower lobe",Left,Hilar,Male,67,White,Not Hispanic or Latino,0
+LNG898,Large cell carcinoma,G1,"Lung, lower lobe",Right,Central,Male,72,Asian,Hispanic or Latino,1
+LNG899,Adenocarcinoma,G4,"Lung, upper lobe",Left,Hilar,Female,62,Asian,Not Hispanic or Latino,1
+LNG900,Squamous cell carcinoma,G2,"Lung, upper lobe",Right,Peripheral,Female,40,Other,Not Hispanic or Latino,1
+LNG901,Large cell carcinoma,G4,"Lung, lower lobe",Left,Central,Male,64,Asian,Not Hispanic or Latino,1
+LNG902,Small cell lung carcinoma,G2,"Lung, lower lobe",Left,Peripheral,Male,71,Black or African American,Hispanic or Latino,0
+LNG903,Adenocarcinoma,G1,"Lung, middle lobe",Left,Hilar,Female,60,Asian,Not Hispanic or Latino,1
+LNG904,Squamous cell carcinoma,G4,Main bronchus,Left,Peripheral,Male,48,Other,Not Hispanic or Latino,1
+LNG905,Adenocarcinoma,G4,Main bronchus,Left,Peripheral,Male,81,Asian,Not Hispanic or Latino,0
+LNG906,Small cell lung carcinoma,G1,"Lung, lower lobe",Right,Hilar,Male,62,Other,Not Hispanic or Latino,0
+LNG907,Large cell carcinoma,G2,"Lung, middle lobe",Left,Central,Male,37,White,Not Hispanic or Latino,0
+LNG908,Large cell carcinoma,G2,Main bronchus,Left,Peripheral,Female,83,Black or African American,Not Hispanic or Latino,0
+LNG909,Adenocarcinoma,G1,Main bronchus,Right,Central,Female,81,Other,Hispanic or Latino,0
+LNG910,Squamous cell carcinoma,G2,"Lung, lower lobe",Right,Hilar,Female,43,Asian,Not Hispanic or Latino,1
+LNG911,Squamous cell carcinoma,G4,"Lung, lower lobe",Left,Central,Male,57,Other,Not Hispanic or Latino,1
+LNG912,Large cell carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Male,59,Asian,Not Hispanic or Latino,1
+LNG913,Adenocarcinoma,G3,"Lung, middle lobe",Left,Hilar,Male,75,Black or African American,Hispanic or Latino,1
+LNG914,Squamous cell carcinoma,G2,Main bronchus,Right,Peripheral,Female,84,White,Not Hispanic or Latino,1
+LNG915,Adenocarcinoma,G2,"Lung, lower lobe",Left,Peripheral,Male,41,Black or African American,Hispanic or Latino,1
+LNG916,Squamous cell carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Male,77,Other,Hispanic or Latino,1
+LNG917,Large cell carcinoma,G1,"Lung, middle lobe",Left,Central,Female,53,Other,Not Hispanic or Latino,0
+LNG918,Large cell carcinoma,G3,"Lung, upper lobe",Right,Central,Female,51,White,Not Hispanic or Latino,1
+LNG919,Large cell carcinoma,G3,Main bronchus,Left,Central,Female,59,Asian,Not Hispanic or Latino,0
+LNG920,Small cell lung carcinoma,G2,"Lung, upper lobe",Right,Peripheral,Female,39,Black or African American,Not Hispanic or Latino,0
+LNG921,Squamous cell carcinoma,G1,Main bronchus,Left,Central,Female,59,Asian,Hispanic or Latino,1
+LNG922,Adenocarcinoma,G1,"Lung, middle lobe",Left,Hilar,Male,78,White,Not Hispanic or Latino,1
+LNG923,Large cell carcinoma,G1,"Lung, lower lobe",Left,Peripheral,Female,71,Asian,Hispanic or Latino,1
+LNG924,Adenocarcinoma,G4,Main bronchus,Right,Peripheral,Female,35,Black or African American,Hispanic or Latino,0
+LNG925,Small cell lung carcinoma,G2,Main bronchus,Left,Central,Male,41,Other,Not Hispanic or Latino,1
+LNG926,Small cell lung carcinoma,G4,"Lung, middle lobe",Left,Hilar,Male,45,Asian,Not Hispanic or Latino,0
+LNG927,Large cell carcinoma,G3,Main bronchus,Right,Central,Male,55,Black or African American,Hispanic or Latino,1
+LNG928,Large cell carcinoma,G3,Main bronchus,Left,Hilar,Male,71,Black or African American,Not Hispanic or Latino,0
+LNG929,Small cell lung carcinoma,G2,Main bronchus,Right,Peripheral,Female,73,White,Hispanic or Latino,0
+LNG930,Small cell lung carcinoma,G1,"Lung, middle lobe",Right,Hilar,Female,67,White,Hispanic or Latino,1
+LNG931,Large cell carcinoma,G3,Main bronchus,Right,Peripheral,Male,66,Asian,Hispanic or Latino,0
+LNG932,Large cell carcinoma,G4,Main bronchus,Left,Hilar,Female,46,Other,Hispanic or Latino,0
+LNG933,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Peripheral,Female,81,White,Hispanic or Latino,1
+LNG934,Adenocarcinoma,G1,"Lung, upper lobe",Right,Peripheral,Female,59,Black or African American,Not Hispanic or Latino,1
+LNG935,Squamous cell carcinoma,G2,Main bronchus,Right,Hilar,Female,60,Other,Hispanic or Latino,0
+LNG936,Large cell carcinoma,G4,Main bronchus,Right,Hilar,Female,49,Other,Not Hispanic or Latino,0
+LNG937,Squamous cell carcinoma,G2,Main bronchus,Left,Hilar,Female,68,White,Not Hispanic or Latino,0
+LNG938,Small cell lung carcinoma,G3,Main bronchus,Left,Hilar,Male,49,White,Hispanic or Latino,1
+LNG939,Small cell lung carcinoma,G4,"Lung, lower lobe",Right,Hilar,Female,51,White,Not Hispanic or Latino,1
+LNG940,Large cell carcinoma,G3,"Lung, upper lobe",Right,Central,Female,51,Asian,Hispanic or Latino,0
+LNG941,Squamous cell carcinoma,G1,"Lung, lower lobe",Left,Peripheral,Male,53,Asian,Not Hispanic or Latino,0
+LNG942,Large cell carcinoma,G4,"Lung, middle lobe",Right,Peripheral,Female,49,Other,Not Hispanic or Latino,0
+LNG943,Small cell lung carcinoma,G1,Main bronchus,Left,Central,Female,70,Other,Hispanic or Latino,0
+LNG944,Small cell lung carcinoma,G2,Main bronchus,Left,Central,Female,61,Other,Not Hispanic or Latino,0
+LNG945,Adenocarcinoma,G2,Main bronchus,Right,Peripheral,Male,59,White,Hispanic or Latino,1
+LNG946,Large cell carcinoma,G1,"Lung, middle lobe",Right,Central,Female,45,Black or African American,Not Hispanic or Latino,0
+LNG947,Adenocarcinoma,G1,Main bronchus,Right,Central,Female,46,Other,Not Hispanic or Latino,0
+LNG948,Squamous cell carcinoma,G2,"Lung, lower lobe",Left,Peripheral,Female,65,Other,Hispanic or Latino,0
+LNG949,Large cell carcinoma,G2,Main bronchus,Left,Peripheral,Male,75,Other,Hispanic or Latino,1
+LNG950,Adenocarcinoma,G3,"Lung, middle lobe",Left,Hilar,Female,48,Asian,Not Hispanic or Latino,1
+LNG951,Large cell carcinoma,G1,"Lung, upper lobe",Left,Hilar,Female,41,Asian,Hispanic or Latino,1
+LNG952,Large cell carcinoma,G3,"Lung, middle lobe",Left,Peripheral,Male,58,Other,Hispanic or Latino,1
+LNG953,Small cell lung carcinoma,G3,"Lung, middle lobe",Right,Hilar,Female,35,Asian,Not Hispanic or Latino,0
+LNG954,Squamous cell carcinoma,G1,"Lung, upper lobe",Right,Hilar,Male,61,Other,Not Hispanic or Latino,1
+LNG955,Large cell carcinoma,G1,"Lung, middle lobe",Right,Central,Female,79,White,Not Hispanic or Latino,0
+LNG956,Large cell carcinoma,G1,"Lung, upper lobe",Right,Hilar,Male,61,Black or African American,Not Hispanic or Latino,1
+LNG957,Squamous cell carcinoma,G3,"Lung, upper lobe",Right,Hilar,Female,53,Asian,Hispanic or Latino,0
+LNG958,Squamous cell carcinoma,G3,"Lung, middle lobe",Right,Hilar,Male,49,Black or African American,Hispanic or Latino,0
+LNG959,Large cell carcinoma,G4,"Lung, upper lobe",Right,Central,Male,45,Asian,Not Hispanic or Latino,0
+LNG960,Squamous cell carcinoma,G4,"Lung, upper lobe",Left,Hilar,Male,46,Asian,Hispanic or Latino,0
+LNG961,Adenocarcinoma,G4,"Lung, lower lobe",Left,Peripheral,Male,61,Black or African American,Hispanic or Latino,0
+LNG962,Squamous cell carcinoma,G2,"Lung, upper lobe",Right,Hilar,Female,71,White,Hispanic or Latino,0
+LNG963,Adenocarcinoma,G3,"Lung, upper lobe",Right,Central,Male,41,Asian,Hispanic or Latino,1
+LNG964,Large cell carcinoma,G3,Main bronchus,Right,Peripheral,Male,51,Black or African American,Hispanic or Latino,1
+LNG965,Squamous cell carcinoma,G4,Main bronchus,Right,Peripheral,Male,61,Other,Hispanic or Latino,0
+LNG966,Adenocarcinoma,G3,"Lung, lower lobe",Right,Central,Male,72,Other,Not Hispanic or Latino,1
+LNG967,Small cell lung carcinoma,G3,Main bronchus,Left,Central,Female,59,Other,Not Hispanic or Latino,1
+LNG968,Small cell lung carcinoma,G1,"Lung, upper lobe",Right,Central,Female,57,Other,Hispanic or Latino,1
+LNG969,Large cell carcinoma,G4,"Lung, lower lobe",Left,Peripheral,Male,69,Asian,Hispanic or Latino,0
+LNG970,Squamous cell carcinoma,G3,"Lung, upper lobe",Right,Central,Male,56,Black or African American,Hispanic or Latino,0
+LNG971,Large cell carcinoma,G4,"Lung, middle lobe",Left,Peripheral,Female,60,Asian,Hispanic or Latino,0
+LNG972,Squamous cell carcinoma,G4,Main bronchus,Left,Hilar,Male,74,White,Not Hispanic or Latino,0
+LNG973,Large cell carcinoma,G3,"Lung, upper lobe",Left,Hilar,Male,50,Black or African American,Not Hispanic or Latino,0
+LNG974,Large cell carcinoma,G4,"Lung, middle lobe",Right,Peripheral,Male,40,Asian,Not Hispanic or Latino,1
+LNG975,Adenocarcinoma,G1,"Lung, upper lobe",Left,Peripheral,Female,46,White,Not Hispanic or Latino,0
+LNG976,Squamous cell carcinoma,G3,"Lung, middle lobe",Right,Hilar,Female,39,Asian,Hispanic or Latino,1
+LNG977,Adenocarcinoma,G2,"Lung, middle lobe",Left,Central,Male,75,White,Not Hispanic or Latino,1
+LNG978,Squamous cell carcinoma,G4,Main bronchus,Left,Hilar,Female,41,White,Not Hispanic or Latino,1
+LNG979,Adenocarcinoma,G1,"Lung, middle lobe",Left,Hilar,Male,78,Asian,Hispanic or Latino,1
+LNG980,Adenocarcinoma,G3,"Lung, middle lobe",Right,Peripheral,Female,64,Other,Hispanic or Latino,1
+LNG981,Large cell carcinoma,G1,"Lung, lower lobe",Right,Peripheral,Female,80,Other,Hispanic or Latino,0
+LNG982,Large cell carcinoma,G2,"Lung, middle lobe",Right,Hilar,Female,54,White,Hispanic or Latino,1
+LNG983,Squamous cell carcinoma,G4,Main bronchus,Right,Peripheral,Female,45,White,Not Hispanic or Latino,0
+LNG984,Adenocarcinoma,G2,Main bronchus,Right,Central,Female,71,White,Hispanic or Latino,1
+LNG985,Squamous cell carcinoma,G4,"Lung, middle lobe",Right,Hilar,Male,36,Other,Hispanic or Latino,1
+LNG986,Large cell carcinoma,G4,"Lung, lower lobe",Right,Hilar,Female,79,Black or African American,Not Hispanic or Latino,1
+LNG987,Squamous cell carcinoma,G4,"Lung, lower lobe",Right,Peripheral,Male,47,Black or African American,Not Hispanic or Latino,1
+LNG988,Small cell lung carcinoma,G3,Main bronchus,Left,Hilar,Female,74,Other,Not Hispanic or Latino,1
+LNG989,Large cell carcinoma,G3,"Lung, upper lobe",Right,Central,Female,46,Asian,Hispanic or Latino,1
+LNG990,Small cell lung carcinoma,G4,"Lung, middle lobe",Right,Central,Male,44,Other,Not Hispanic or Latino,0
+LNG991,Large cell carcinoma,G4,"Lung, upper lobe",Right,Peripheral,Male,83,Asian,Not Hispanic or Latino,1
+LNG992,Large cell carcinoma,G2,"Lung, upper lobe",Right,Central,Male,47,White,Hispanic or Latino,0
+LNG993,Large cell carcinoma,G1,"Lung, middle lobe",Right,Central,Female,69,Asian,Not Hispanic or Latino,1
+LNG994,Large cell carcinoma,G4,"Lung, lower lobe",Right,Hilar,Female,66,Asian,Not Hispanic or Latino,1
+LNG995,Adenocarcinoma,G4,Main bronchus,Right,Central,Male,49,Black or African American,Hispanic or Latino,0
+LNG996,Squamous cell carcinoma,G2,"Lung, middle lobe",Left,Hilar,Female,62,Asian,Hispanic or Latino,0
+LNG997,Adenocarcinoma,G4,"Lung, middle lobe",Left,Peripheral,Female,76,Other,Not Hispanic or Latino,1
+LNG998,Small cell lung carcinoma,G2,"Lung, upper lobe",Left,Hilar,Male,60,Asian,Hispanic or Latino,0
+LNG999,Small cell lung carcinoma,G4,"Lung, upper lobe",Right,Central,Female,40,Black or African American,Hispanic or Latino,0
